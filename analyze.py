@@ -65,7 +65,7 @@ def main():
         print(f"[-] Error: PCAP file not found at {pcap_path}")
         sys.exit(1)
         
-    # 1. 规范化 PCAP 存储 (可选：如果不在 data/pcaps 下，可以考虑拷贝过去)
+    # 规范化 PCAP 存储 (可选：如果不在 data/pcaps 下，考虑拷贝过去)
     pcap_store_dir = Path("data/pcaps")
     pcap_store_dir.mkdir(parents=True, exist_ok=True)
     if pcap_path.parent != pcap_store_dir:
@@ -75,14 +75,14 @@ def main():
             shutil.copy(pcap_path, target_pcap)
         pcap_path = target_pcap
 
-    # 2. 创建本次分析的独立目录 (时间戳 + 文件名)
+    # 创建本次分析的独立目录 (时间戳 + 文件名)
     timestamp_folder = datetime.now().strftime("%Y%m%d-%H%M") + "-" + pcap_path.stem
     output_dir = Path(args.out_base) / timestamp_folder
     output_dir.mkdir(parents=True, exist_ok=True)
     
     print(f"[*] Analysis started. Output directory: {output_dir}")
     
-    # 3. 运行流量引擎 (Zeek, Suricata)
+    # 运行流量引擎 (Zeek, Suricata)
     engine = TrafficEngineWrapper(output_dir=str(output_dir))
     try:
         print("[*] Running Zeek...")
@@ -96,11 +96,11 @@ def main():
     except Exception as e:
         print(f"[!] Suricata execution failed: {e}")
 
-    # 4. 提取行为基元
+    # 提取行为基元
     print("[*] Extracting behavior primitives...")
     loader = LogLoader(log_dir=str(output_dir))
     extractor = PrimitiveExtractor(loader)
-    # 直接在提取阶段进行过滤，以降低日志加载和计算开销
+    # 在提取阶段进行过滤，降低日志加载和计算开销
     filtered_primitives = extractor.extract_all(filter_type=args.type)
         
     # 保存 JSON 结果

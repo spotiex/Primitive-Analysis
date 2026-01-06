@@ -16,7 +16,7 @@ class LogLoader:
         """
         file_path = self.log_dir / f"{log_name}.log"
         if not file_path.exists():
-            # 某些协议日志不存在是正常现象，不再打印警告，直接返回空结果
+            # 某些协议日志不存在，不再打印警告，直接返回空结果
             return pd.DataFrame()
 
         try:
@@ -30,7 +30,7 @@ class LogLoader:
             if 'ts' in df.columns:
                 df['ts'] = pd.to_datetime(df['ts'], unit='s')
 
-            # 标准化处理：统一点分字段名，方便后续 primitives 调用
+            # 标准化处理：统一点分字段名，后续 primitives 调用
             # 某些环境下的字段名可能是 id_orig_h 而非 id.orig_h
             df.columns = [c.replace('.', '_') for c in df.columns]
 

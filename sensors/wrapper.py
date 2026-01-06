@@ -16,14 +16,14 @@ class TrafficEngineWrapper:
         调用 Zeek 分析 PCAP 并强制输出 JSON 格式
         """
         pcap_path = str(Path(pcap_path).absolute())
-        # 命令解释：-r 读取文件，local 加载本地配置，后接脚本参数改为 JSON
+        # 命令：-r 读取文件，local 加载本地配置，后接脚本参数改为 JSON
         cmd = [
             "zeek", "-r", pcap_path,
             "tuning/json-logs"
         ]
 
         try:
-            # Zeek 默认在当前工作目录生成日志，我们需要切到输出目录运行
+            # Zeek 默认在当前工作目录生成日志，切到输出目录运行
             subprocess.run(cmd, cwd=self.output_dir,
                            check=True, capture_output=True)
             print(f"[+] Zeek logs generated in {self.output_dir}")

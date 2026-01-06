@@ -8,12 +8,12 @@ from typing import List, Dict, Any, Optional
 from datetime import timedelta
 
 def is_private(ip_str):
+    # 检验是否为私有IP (10.0.0.0/8, 172.16.0.0/12, 192.168.0.0/16)
     if not ip_str or not isinstance(ip_str, str): return False
     try:
         ip_obj = ipaddress.ip_address(ip_str)
         return ip_obj.is_private
     except ValueError:
-        # 兼容简易逻辑
         if ip_str.startswith('10.') or ip_str.startswith('192.168.') or ip_str.startswith('172.'):
             return True
         return False
@@ -29,7 +29,7 @@ class PrimitiveExtractor:
         "HIGH_ERROR_RATE": ("_rule_high_error_rate", ["http"]),
         "SENSITIVE_URI_HIT": ("_rule_sensitive_uri_hit", ["http"]),
         "HTTP_CRAWLER_BEHAVIOR": ("_rule_http_crawler_behavior", ["http"]),
-        "SUSPICIOUS_SMTP_LINK": ("_rule_suspicious_smtp_link", ["smtp", "http"]),
+        "SUSPICIOUS_SMTP_LINK": ("_rule_suspicious_smtp_link", ["smtp", "suricata"]),
         "HTTP_REDIRECT_CHAIN": ("_rule_http_redirect_chain", ["http"]),
         "MALWARE_STRING_SURICATA": ("_rule_malware_string_suricata", ["suricata"]),
         "FILE_DOWNLOAD_EXECUTABLE": ("_rule_file_download_executable", ["http", "files"]),
@@ -83,6 +83,7 @@ class PrimitiveExtractor:
 
     @staticmethod
     def get_supported_types() -> List[str]:
+        # 返回所有支持的基元类型
         return sorted(list(PrimitiveExtractor.RULE_MAP.keys()) + list(PrimitiveExtractor.STAGE_MAP.keys()))
 
     def __init__(self, loader):
@@ -92,6 +93,7 @@ class PrimitiveExtractor:
 
     def _add_primitive(self, p_type: str, src: str, dst: Optional[str] = None, 
                        ts: Any = None, rule: str = "", source: str = "", evidence: Dict[str, Any] = None):
+        # 添加基元
         self.primitives.append({
             "type": p_type,
             "src_ip": src,
@@ -103,6 +105,7 @@ class PrimitiveExtractor:
         })
 
     def extract_all(self, filter_type: Optional[str] = None) -> List[Dict[str, Any]]:
+        # 提取所有基元
         self.primitives = []
         filter_type = filter_type.upper() if filter_type else None
         active_rules = []
@@ -141,15 +144,23 @@ class PrimitiveExtractor:
 
     def _rule_zeek_scan_inference(self, scan_df, conn_df):
         if not scan_df.empty:
+            # 检查 zeek scan.log 是否有记录
             for _, row in scan_df.iterrows():
+                # 遍历日志，记录 zeek_scan_inference 基元
+                # row.get('id_orig_h') 为源 IP，row.get('ts') 为时间戳，row.get('uid') 为 zeek 的唯一 ID
                 self._add_primitive("ZEEK_SCAN_INFERENCE", row.get('id_orig_h'), ts=row.get('ts'),
-                                    rule="scan.log detection hit", source=f"{self.log_dir}/scan.log")
+                                    rule="scan.log detection hit", source=f"{self.log_dir}/scan.log",
+                                    evidence={"id": row.get('uid')})
         elif not conn_df.empty:
+            # 如果没有 scan.log 记录
+            # 聚合 conn.log 手动分析，若单一源 IP 在 60s 内连接超过 20 个不同 IP 或 端口，判定为扫描
             if 'ts' not in conn_df.columns: return
-            temp_df = conn_df.set_index('ts')
+            temp_df = conn_df.set_index('ts') # 将时间戳设置为索引
             for src_ip, group in temp_df.groupby('id_orig_h'):
+                # 按源 IP 分组，观察每一个 IP
                 for ts, window in group.resample('60s'):
-                    count = window['id_resp_h'].nunique() + window['id_resp_p'].nunique() if 'id_resp_h' in window.columns else 0
+                    # 将该 IP 的记录按照 60s 切分为窗口
+                    count = window['id_resp_h'].nunique() + window['id_resp_p'].nunique() if 'id_resp_h' in window.columns else 0 # 统计窗口内连接的不同目标 IP 和端口数量
                     if count > 20:
                         self._add_primitive("ZEEK_SCAN_INFERENCE", src_ip, ts=ts, 
                                             rule="conn.log: >20 unique targets within 60s",
@@ -159,38 +170,81 @@ class PrimitiveExtractor:
     def _rule_short_fail_burst(self, conn_df):
         if conn_df.empty or 'proto' not in conn_df.columns: return
         failed = conn_df[(conn_df['proto'] == 'tcp') & (conn_df['history'].isin(['S', 'Sr'])) & (conn_df.get('duration', 0) < 1.0)]
-        for src_ip, group in failed.set_index('ts').groupby('id_orig_h'):
-            for ts, count in group.resample('60s')['id_resp_h'].count().items():
-                if count > 20:
+        # 定义短时间失败：TCP协议 & 特定的连接状态（SYN/SYN-ACK）& 连接时长小于1秒
+        for src_ip, group in failed.set_index('ts').groupby('id_orig_h'): # 按源 IP 分组
+            for ts, count in group.resample('60s')['id_resp_h'].count().items(): # 按 60s 切分窗口
+                if count > 20: # 统计窗口内失败次数
                     self._add_primitive("SHORT_FAIL_BURST", src_ip, ts=ts,
                                         rule="conn.log: >20 TCP short failures within 60s",
                                         source=f"{self.log_dir}/conn.log",
                                         evidence={"fail_count": int(count)})
+    # 恶意域名黑名单 (威胁情报示例)
+    THREAT_INTEL_DOMAINS = {
+        "malicious-site.com",
+        "phishing-portal.net",
+        "update-service.cc",
+        "secure-login-verify.org"
+    }
 
     def _rule_scanner_fingerprint(self, http_df, ssl_df):
+        # 定义已知扫描器的 User-Agent 关键词
         scanners = ["Nmap", "Masscan", "ZMap", "Nessus", "OpenVAS", "Sqlmap"]
+        
+        # 定义已知扫描器或自动化工具的 JA3 指纹黑名单
+        # 哈希值是示例，实际中维护一个动态更新的库
+        known_scanner_ja3 = {
+            "6734f374316331ad3006f359d1ad6447": "Nmap (Standard)",
+            "bb1f6764ee3296c096c466487959080b": "Nmap (Aggressive)",
+            "de350849203685324328394467ec6a11": "Go-http-client (Common in scanners)",
+            "7c1266205cf525492193b2169661501c": "Sqlmap / Python Requests",
+        }
+
         if not http_df.empty and 'user_agent' in http_df.columns:
-            match = http_df[http_df['user_agent'].str.contains(r'(?:' + '|'.join(scanners) + ')', na=False, case=False)]
-            for _, row in match.iterrows():
+            ua_pattern = r'(?:' + '|'.join(scanners) + ')'
+            match_http = http_df[http_df['user_agent'].str.contains(ua_pattern, na=False, case=False)] # 正则匹配，查找 http.log，匹配 User-Agent 字段
+            
+            for _, row in match_http.iterrows():
                 self._add_primitive("SCANNER_FINGERPRINT", row['id_orig_h'], ts=row['ts'],
-                                    rule="http.log: scanner user-agent detected", source=f"{self.log_dir}/http.log",
+                                    rule="http.log: scanner user-agent detected", 
+                                    source=f"{self.log_dir}/http.log",
                                     evidence={"ua": row['user_agent']})
+
+        if not ssl_df.empty and 'ja3' in ssl_df.columns:
+            # 过滤出匹配已知黑名单的记录
+            match_ssl = ssl_df[ssl_df['ja3'].isin(known_scanner_ja3.keys())]
+            
+            for _, row in match_ssl.iterrows():
+                scanner_name = known_scanner_ja3.get(row['ja3'], "Unknown Scanner")
+                self._add_primitive("SCANNER_FINGERPRINT", row['id_orig_h'], ts=row['ts'],
+                                    rule=f"ssl.log: scanner ja3 fingerprint detected ({scanner_name})", 
+                                    source=f"{self.log_dir}/ssl.log",
+                                    evidence={
+                                        "ja3": row['ja3'],
+                                        "server_name": row.get('server_name', 'unknown') # 记录 SNI 增加证据链
+                                    })
 
     def _rule_suricata_exploit_alert(self, suricata_df):
         if suricata_df.empty: return
         for _, row in suricata_df.iterrows():
+            # 读取 suricata 日志 eve.json 的信息
             alert = row.get('alert', {})
             if "Exploit" in alert.get('category', '') or "Attempted" in alert.get('category', ''):
+                # 筛选 Exploit 和 Attempted 告警
+                # 同时记录攻击者和受害者 ip
                 self._add_primitive("SURICATA_EXPLOIT_ALERT", row.get('src_ip'), row.get('dest_ip'), ts=row.get('timestamp'),
                                     rule=f"eve.json: {alert.get('signature')}", source=f"{self.log_dir}/eve.json",
                                     evidence=alert)
 
     def _rule_high_error_rate(self, http_df):
+        # 应用层 http 分析
         if http_df.empty or 'status_code' not in http_df.columns: return
         for src_ip, group in http_df.set_index('ts').groupby('id_orig_h'):
+            # 时间戳为索引，按源 IP 分组
             for ts, window in group.resample('60s'):
+                # 60s 滑动窗口切分
                 total = len(window)
                 errors = (window['status_code'] >= 400).sum()
+                # 统计窗口内错误代码为 4xx 和 5xx 的比例
                 if total > 10 and errors / total > 0.7:
                     self._add_primitive("HIGH_ERROR_RATE", src_ip, ts=ts, 
                                         rule="http.log: Error rate > 70% within 60s",
@@ -199,9 +253,10 @@ class PrimitiveExtractor:
 
     def _rule_sensitive_uri_hit(self, http_df):
         if http_df.empty or 'uri' not in http_df.columns: return
-        pattern = r"/(?:admin|config|setup|phpmyadmin|git|env|passwd|shadow)"
+        pattern = r"/(?:admin|config|setup|phpmyadmin|git|env|passwd|shadow)" # 管理后台/安装包/敏感文件/版本控制
         match = http_df[http_df['uri'].str.contains(pattern, na=False, case=False)]
         for _, row in match.iterrows():
+            # 逐条触发
             self._add_primitive("SENSITIVE_URI_HIT", row['id_orig_h'], ts=row['ts'],
                                 rule="http.log: Access to sensitive URI", source=f"{self.log_dir}/http.log",
                                 evidence={"uri": row['uri']})
@@ -209,6 +264,7 @@ class PrimitiveExtractor:
     def _rule_http_crawler_behavior(self, http_df):
         if http_df.empty: return
         for src_ip, group in http_df.set_index('ts').groupby('id_orig_h'):
+            # 时间窗口聚合，高频采样 10s，按源 IP 分组
             for ts, window in group.resample('10s'):
                 if len(window) > 30:
                     self._add_primitive("HTTP_CRAWLER_BEHAVIOR", src_ip, ts=ts,
@@ -216,13 +272,46 @@ class PrimitiveExtractor:
                                         source=f"{self.log_dir}/http.log",
                                         evidence={"req_count": len(window)})
 
-    def _rule_suspicious_smtp_link(self, smtp_df, http_df):
-        if smtp_df.empty: return
-        for _, row in smtp_df.iterrows():
-             self._add_primitive("SUSPICIOUS_SMTP_LINK", row.get('id_orig_h', 'Unknown'), ts=row['ts'],
-                                 rule="smtp.log: Phishing/Suspicious activity detected",
-                                 source=f"{self.log_dir}/smtp.log",
-                                 evidence={"subj": row.get('subject')})
+    def _rule_suspicious_smtp_link(self, smtp_df, suricata_df):
+        # 检查 Zeek smtp.log 中的恶意链接 (需配合 SMTPURL 脚本)
+        if not smtp_df.empty:
+            # 尝试从 urls 或 link 字段提取域名进行匹配
+            for _, row in smtp_df.iterrows():
+                found_malicious = []
+                # 检查几个可能的字段名
+                for field in ['urls', 'link', 'url']:
+                    val = row.get(field)
+                    if not val: continue
+                    
+                    # 处理列表或字符串
+                    urls = val if isinstance(val, list) else [val]
+                    for url in urls:
+                        try:
+                            # 提取域名：简单正则提取
+                            domain_match = re.search(r'https?://([^/:\s]+)', str(url))
+                            if domain_match:
+                                domain = domain_match.group(1).lower()
+                                if domain in self.THREAT_INTEL_DOMAINS:
+                                    found_malicious.append(domain)
+                        except Exception:
+                            continue
+                
+                if found_malicious:
+                    self._add_primitive("SUSPICIOUS_SMTP_LINK", row.get('id_orig_h', 'Unknown'), ts=row['ts'],
+                                        rule=f"smtp.log: Malicious domain(s) detected: {', '.join(found_malicious)}",
+                                        source=f"{self.log_dir}/smtp.log",
+                                        evidence={"malicious_domains": found_malicious, "subject": row.get('subject')})
+
+        # 检查 Suricata 告警是否包含 Phishing 或 Malicious Link
+        if not suricata_df.empty:
+            for _, row in suricata_df.iterrows():
+                alert = row.get('alert', {})
+                sig = alert.get('signature', '')
+                if "Phishing" in sig or "Malicious Link" in sig:
+                    self._add_primitive("SUSPICIOUS_SMTP_LINK", row.get('src_ip'), row.get('dest_ip'), ts=row.get('timestamp'),
+                                        rule=f"eve.json: Suricata {sig}",
+                                        source=f"{self.log_dir}/eve.json",
+                                        evidence=alert)
 
     def _rule_http_redirect_chain(self, http_df):
         if http_df.empty or 'status_code' not in http_df.columns: return
@@ -323,7 +412,8 @@ class PrimitiveExtractor:
             for _, row in match.iterrows():
                 self._add_primitive("UNSOLICITED_RESPONSE_FLOOD", row.get('id_orig_h'), ts=row['ts'],
                                     rule="notice.log: Unsolicited ARP response detected",
-                                    source=f"{self.log_dir}/notice.log")
+                                    source=f"{self.log_dir}/notice.log",
+                                    evidence={"msg": row.get('msg')})
 
     def _rule_smb_outbound_anomaly(self, conn_df):
         if conn_df.empty: return
@@ -393,7 +483,8 @@ class PrimitiveExtractor:
             if len(group) > 50:
                 self._add_primitive("BEACONING_PERIODIC", src, dst, ts=group.iloc[0]['ts'],
                                     rule="conn.log: Periodic beaconing detected (High flow count)",
-                                    source=f"{self.log_dir}/conn.log")
+                                    source=f"{self.log_dir}/conn.log",
+                                    evidence={"flow_count": len(group)})
 
     def _rule_high_entropy_non_image(self, http_df):
         if http_df.empty or 'resp_mime_types' not in http_df.columns: return
@@ -402,7 +493,8 @@ class PrimitiveExtractor:
         for _, row in match.iterrows():
              self._add_primitive("HIGH_ENTROPY_NON_IMAGE", row['id_orig_h'], ts=row['ts'],
                                  rule="http.log: High volume binary download (potential encrypted C2)",
-                                 source=f"{self.log_dir}/http.log")
+                                 source=f"{self.log_dir}/http.log",
+                                 evidence={"bytes": row.get('resp_bytes'), "mime": row.get('resp_mime_types')})
 
     def _rule_sni_host_mismatch(self, ssl_df, http_df):
         # Cross refernce ssl server_name vs http host (if available for same session)
@@ -426,7 +518,8 @@ class PrimitiveExtractor:
         for _, row in match.iterrows():
             self._add_primitive("DOH_TRAFFIC_SHAPE", row['id_orig_h'], row['id_resp_h'], ts=row['ts'],
                                 rule="conn.log: Connection to known DoH provider",
-                                source=f"{self.log_dir}/conn.log")
+                                source=f"{self.log_dir}/conn.log",
+                                evidence={"resp_h": row['id_resp_h'], "port": row['id_resp_p']})
 
     def _rule_non_std_port_traffic(self, conn_df):
         if conn_df.empty or 'service' not in conn_df.columns: return
@@ -455,7 +548,8 @@ class PrimitiveExtractor:
         for _, row in match.iterrows():
             self._add_primitive("SELF_SIGNED_CERT", row['id_orig_h'], ts=row['ts'],
                                 rule="ssl.log: Self-signed certificate detected",
-                                source=f"{self.log_dir}/ssl.log")
+                                source=f"{self.log_dir}/ssl.log",
+                                evidence={"subject": row.get('subject'), "issuer": row.get('issuer')})
 
     def _rule_dns_nxdomain_high_rate(self, dns_df):
         if dns_df.empty or 'rcode_name' not in dns_df.columns: return
@@ -497,7 +591,8 @@ class PrimitiveExtractor:
         for _, row in match.iterrows():
              self._add_primitive("C2_DESTINATION_REUSE", row['id_orig_h'], row['id_resp_h'], ts=row['ts'],
                                  rule="conn.log: Shared destination IP across multiple hosts",
-                                 source=f"{self.log_dir}/conn.log")
+                                 source=f"{self.log_dir}/conn.log",
+                                 evidence={"shared_target": row['id_resp_h']})
 
     def _rule_c2_byte_spike(self, conn_df):
         if conn_df.empty or 'orig_bytes' not in conn_df.columns: return
@@ -505,7 +600,8 @@ class PrimitiveExtractor:
         for _, row in match.iterrows():
              self._add_primitive("C2_BYTE_SPIKE", row['id_orig_h'], ts=row['ts'],
                                  rule="conn.log: Abrupt byte spike in flow",
-                                 source=f"{self.log_dir}/conn.log")
+                                 source=f"{self.log_dir}/conn.log",
+                                 evidence={"bytes": row['orig_bytes']})
 
     def _rule_fixed_size_upload_seq(self, conn_df):
         if conn_df.empty or 'orig_bytes' not in conn_df.columns: return
@@ -525,7 +621,8 @@ class PrimitiveExtractor:
             if (ts.hour >= 20 or ts.hour < 8 or ts.weekday() >= 5) and row.get('orig_bytes', 0) > 100 * 1024 * 1024:
                 self._add_primitive("OFF_HOURS_LARGE_UPLOAD", row['id_orig_h'], ts=ts,
                                     rule="conn.log: Large upload during off-hours",
-                                    source=f"{self.log_dir}/conn.log")
+                                    source=f"{self.log_dir}/conn.log",
+                                    evidence={"hour": ts.hour, "bytes": row.get('orig_bytes')})
 
     def _rule_tcp_syn_no_ack(self, conn_df):
         if conn_df.empty: return
@@ -534,14 +631,16 @@ class PrimitiveExtractor:
             if len(group) > 100:
                  self._add_primitive("TCP_SYN_NO_ACK", "Multiple", "Target", ts=group.iloc[0]['ts'],
                                      rule=f"conn.log: SYN Flood on port {dst_p}",
-                                     source=f"{self.log_dir}/conn.log")
+                                     source=f"{self.log_dir}/conn.log",
+                                     evidence={"port": int(dst_p), "syn_count": len(group)})
 
     def _rule_zeek_notice_synflood(self, notice_df):
         if notice_df.empty: return
         match = notice_df[notice_df.get('note', '') == 'TCP::SYN_Flood']
         for _, row in match.iterrows():
             self._add_primitive("ZEEK_NOTICE_SYNFLOOD", row.get('id_orig_h', 'Unknown'), ts=row['ts'],
-                                rule="notice.log: Zeek SYN Flood notice", source=f"{self.log_dir}/notice.log")
+                                rule="notice.log: Zeek SYN Flood notice", source=f"{self.log_dir}/notice.log",
+                                evidence={"msg": row.get('msg'), "sub": row.get('sub')})
 
     def _rule_udp_packet_storm(self, conn_df):
         if conn_df.empty or 'orig_pkts' not in conn_df.columns: return
@@ -549,7 +648,8 @@ class PrimitiveExtractor:
         match = udp[(udp.get('duration', 0) > 0) & (udp['orig_pkts'] / udp['duration'] > 5000)]
         for _, row in match.iterrows():
              self._add_primitive("UDP_PACKET_STORM", row['id_orig_h'], ts=row['ts'],
-                                 rule="conn.log: High UDP PPS storm", source=f"{self.log_dir}/conn.log")
+                                 rule="conn.log: High UDP PPS storm", source=f"{self.log_dir}/conn.log",
+                                 evidence={"pps": row['orig_pkts'] / row['duration'], "dur": row['duration']})
 
     def _rule_suricata_udp_flood(self, suricata_df):
         if suricata_df.empty: return
@@ -557,7 +657,8 @@ class PrimitiveExtractor:
             alert = row.get('alert', {})
             if "UDP Flood" in alert.get('signature', ''):
                 self._add_primitive("SURICATA_UDP_FLOOD", row.get('src_ip'), ts=row.get('timestamp'),
-                                    rule=f"eve.json: {alert.get('signature')}", source=f"{self.log_dir}/eve.json")
+                                    rule=f"eve.json: {alert.get('signature')}", source=f"{self.log_dir}/eve.json",
+                                    evidence=alert)
 
     def _rule_suricata_mining_alert(self, suricata_df):
         if suricata_df.empty: return
@@ -565,7 +666,8 @@ class PrimitiveExtractor:
             alert = row.get('alert', {})
             if "Coin Mining" in alert.get('category', ''):
                 self._add_primitive("SURICATA_MINING_ALERT", row.get('src_ip'), ts=row.get('timestamp'),
-                                    rule=f"eve.json: {alert.get('signature')}", source=f"{self.log_dir}/eve.json")
+                                    rule=f"eve.json: {alert.get('signature')}", source=f"{self.log_dir}/eve.json",
+                                    evidence=alert)
 
     def _rule_constant_small_packets(self, conn_df):
         if conn_df.empty or 'orig_pkts' not in conn_df.columns: return
@@ -574,11 +676,13 @@ class PrimitiveExtractor:
         for _, row in match.iterrows():
              self._add_primitive("CONSTANT_SMALL_PACKETS", row['id_orig_h'], ts=row['ts'],
                                  rule="conn.log: Constant small packet flow (mining indicator)",
-                                 source=f"{self.log_dir}/conn.log")
+                                 source=f"{self.log_dir}/conn.log",
+                                 evidence={"avg_size": row['orig_bytes'] / row['orig_pkts'], "pkts": row['orig_pkts']})
 
     def _rule_http_unusual_method(self, http_df):
         if http_df.empty or 'method' not in http_df.columns: return
         match = http_df[http_df['method'].isin(['PUT', 'DELETE', 'TRACE'])]
         for _, row in match.iterrows():
             self._add_primitive("HTTP_UNUSUAL_METHOD", row['id_orig_h'], ts=row['ts'],
-                                rule="http.log: Unusual HTTP method detected", source=f"{self.log_dir}/http.log")
+                                rule="http.log: Unusual HTTP method detected", source=f"{self.log_dir}/http.log",
+                                evidence={"method": row['method'], "uri": row.get('uri')})
