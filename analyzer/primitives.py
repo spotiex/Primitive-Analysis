@@ -7,9 +7,11 @@ from pathlib import Path
 from typing import List, Dict, Any, Optional
 from datetime import timedelta
 
+
 def is_private(ip_str):
     # 检验是否为私有IP (10.0.0.0/8, 172.16.0.0/12, 192.168.0.0/16)
-    if not ip_str or not isinstance(ip_str, str): return False
+    if not ip_str or not isinstance(ip_str, str):
+        return False
     try:
         ip_obj = ipaddress.ip_address(ip_str)
         return ip_obj.is_private
@@ -17,6 +19,7 @@ def is_private(ip_str):
         if ip_str.startswith('10.') or ip_str.startswith('192.168.') or ip_str.startswith('172.'):
             return True
         return False
+
 
 class PrimitiveExtractor:
     # 规则与方法的映射 (用于按需提取以降低开销)
@@ -91,7 +94,7 @@ class PrimitiveExtractor:
         self.log_dir = loader.log_dir
         self.primitives: List[Dict[str, Any]] = []
 
-    def _add_primitive(self, p_type: str, src: str, dst: Optional[str] = None, 
+    def _add_primitive(self, p_type: str, src: str, dst: Optional[str] = None,
                        ts: Any = None, rule: str = "", source: str = "", evidence: Dict[str, Any] = None):
         # 添加基元
         self.primitives.append({
@@ -110,13 +113,14 @@ class PrimitiveExtractor:
         filter_type = filter_type.upper() if filter_type else None
         active_rules = []
         needed_logs = set()
-        
+
         requested_primitives = []
         if filter_type:
             if filter_type in self.STAGE_MAP:
                 requested_primitives = self.STAGE_MAP[filter_type]
             else:
-                requested_primitives = [r for r in self.RULE_MAP.keys() if filter_type in r]
+                requested_primitives = [
+                    r for r in self.RULE_MAP.keys() if filter_type in r]
         else:
             requested_primitives = list(self.RULE_MAP.keys())
 
@@ -154,26 +158,32 @@ class PrimitiveExtractor:
         elif not conn_df.empty:
             # 如果没有 scan.log 记录
             # 聚合 conn.log 手动分析，若单一源 IP 在 60s 内连接超过 20 个不同 IP 或 端口，判定为扫描
-            if 'ts' not in conn_df.columns: return
-            temp_df = conn_df.set_index('ts') # 将时间戳设置为索引
+            if 'ts' not in conn_df.columns:
+                return
+            temp_df = conn_df.set_index('ts')  # 将时间戳设置为索引
             for src_ip, group in temp_df.groupby('id_orig_h'):
                 # 按源 IP 分组，观察每一个 IP
                 for ts, window in group.resample('60s'):
                     # 将该 IP 的记录按照 60s 切分为窗口
-                    count = window['id_resp_h'].nunique() + window['id_resp_p'].nunique() if 'id_resp_h' in window.columns else 0 # 统计窗口内连接的不同目标 IP 和端口数量
+                    count = window['id_resp_h'].nunique() + window['id_resp_p'].nunique(
+                    ) if 'id_resp_h' in window.columns else 0  # 统计窗口内连接的不同目标 IP 和端口数量
                     if count > 20:
-                        self._add_primitive("ZEEK_SCAN_INFERENCE", src_ip, ts=ts, 
+                        self._add_primitive("ZEEK_SCAN_INFERENCE", src_ip, ts=ts,
                                             rule="conn.log: >20 unique targets within 60s",
                                             source=f"{self.log_dir}/conn.log",
                                             evidence={"unique_targets": count})
 
     def _rule_short_fail_burst(self, conn_df):
-        if conn_df.empty or 'proto' not in conn_df.columns: return
-        failed = conn_df[(conn_df['proto'] == 'tcp') & (conn_df['history'].isin(['S', 'Sr'])) & (conn_df.get('duration', 0) < 1.0)]
+        if conn_df.empty or 'proto' not in conn_df.columns:
+            return
+        failed = conn_df[(conn_df['proto'] == 'tcp') & (
+            conn_df['history'].isin(['S', 'Sr'])) & (conn_df.get('duration', 0) < 1.0)]
         # 定义短时间失败：TCP协议 & 特定的连接状态（SYN/SYN-ACK）& 连接时长小于1秒
-        for src_ip, group in failed.set_index('ts').groupby('id_orig_h'): # 按源 IP 分组
-            for ts, count in group.resample('60s')['id_resp_h'].count().items(): # 按 60s 切分窗口
-                if count > 20: # 统计窗口内失败次数
+        # 按源 IP 分组
+        for src_ip, group in failed.set_index('ts').groupby('id_orig_h'):
+            # 按 60s 切分窗口
+            for ts, count in group.resample('60s')['id_resp_h'].count().items():
+                if count > 20:  # 统计窗口内失败次数
                     self._add_primitive("SHORT_FAIL_BURST", src_ip, ts=ts,
                                         rule="conn.log: >20 TCP short failures within 60s",
                                         source=f"{self.log_dir}/conn.log",
@@ -189,7 +199,7 @@ class PrimitiveExtractor:
     def _rule_scanner_fingerprint(self, http_df, ssl_df):
         # 定义已知扫描器的 User-Agent 关键词
         scanners = ["Nmap", "Masscan", "ZMap", "Nessus", "OpenVAS", "Sqlmap"]
-        
+
         # 定义已知扫描器或自动化工具的 JA3 指纹黑名单
         # 哈希值是示例，实际中维护一个动态更新的库
         known_scanner_ja3 = {
@@ -201,30 +211,34 @@ class PrimitiveExtractor:
 
         if not http_df.empty and 'user_agent' in http_df.columns:
             ua_pattern = r'(?:' + '|'.join(scanners) + ')'
-            match_http = http_df[http_df['user_agent'].str.contains(ua_pattern, na=False, case=False)] # 正则匹配，查找 http.log，匹配 User-Agent 字段
-            
+            match_http = http_df[http_df['user_agent'].str.contains(
+                ua_pattern, na=False, case=False)]  # 正则匹配，查找 http.log，匹配 User-Agent 字段
+
             for _, row in match_http.iterrows():
                 self._add_primitive("SCANNER_FINGERPRINT", row['id_orig_h'], ts=row['ts'],
-                                    rule="http.log: scanner user-agent detected", 
+                                    rule="http.log: scanner user-agent detected",
                                     source=f"{self.log_dir}/http.log",
                                     evidence={"ua": row['user_agent']})
 
         if not ssl_df.empty and 'ja3' in ssl_df.columns:
             # 过滤出匹配已知黑名单的记录
             match_ssl = ssl_df[ssl_df['ja3'].isin(known_scanner_ja3.keys())]
-            
+
             for _, row in match_ssl.iterrows():
-                scanner_name = known_scanner_ja3.get(row['ja3'], "Unknown Scanner")
+                scanner_name = known_scanner_ja3.get(
+                    row['ja3'], "Unknown Scanner")
                 self._add_primitive("SCANNER_FINGERPRINT", row['id_orig_h'], ts=row['ts'],
-                                    rule=f"ssl.log: scanner ja3 fingerprint detected ({scanner_name})", 
+                                    rule=f"ssl.log: scanner ja3 fingerprint detected ({scanner_name})",
                                     source=f"{self.log_dir}/ssl.log",
                                     evidence={
                                         "ja3": row['ja3'],
-                                        "server_name": row.get('server_name', 'unknown') # 记录 SNI 增加证据链
-                                    })
+                                        # 记录 SNI 增加证据链
+                                        "server_name": row.get('server_name', 'unknown')
+                })
 
     def _rule_suricata_exploit_alert(self, suricata_df):
-        if suricata_df.empty: return
+        if suricata_df.empty:
+            return
         for _, row in suricata_df.iterrows():
             # 读取 suricata 日志 eve.json 的信息
             alert = row.get('alert', {})
@@ -237,7 +251,8 @@ class PrimitiveExtractor:
 
     def _rule_high_error_rate(self, http_df):
         # 应用层 http 分析
-        if http_df.empty or 'status_code' not in http_df.columns: return
+        if http_df.empty or 'status_code' not in http_df.columns:
+            return
         for src_ip, group in http_df.set_index('ts').groupby('id_orig_h'):
             # 时间戳为索引，按源 IP 分组
             for ts, window in group.resample('60s'):
@@ -246,15 +261,18 @@ class PrimitiveExtractor:
                 errors = (window['status_code'] >= 400).sum()
                 # 统计窗口内错误代码为 4xx 和 5xx 的比例
                 if total > 10 and errors / total > 0.7:
-                    self._add_primitive("HIGH_ERROR_RATE", src_ip, ts=ts, 
+                    self._add_primitive("HIGH_ERROR_RATE", src_ip, ts=ts,
                                         rule="http.log: Error rate > 70% within 60s",
                                         source=f"{self.log_dir}/http.log",
                                         evidence={"total": total, "errors": int(errors)})
 
     def _rule_sensitive_uri_hit(self, http_df):
-        if http_df.empty or 'uri' not in http_df.columns: return
-        pattern = r"/(?:admin|config|setup|phpmyadmin|git|env|passwd|shadow)" # 管理后台/安装包/敏感文件/版本控制
-        match = http_df[http_df['uri'].str.contains(pattern, na=False, case=False)]
+        if http_df.empty or 'uri' not in http_df.columns:
+            return
+        # 管理后台/安装包/敏感文件/版本控制
+        pattern = r"/(?:admin|config|setup|phpmyadmin|git|env|passwd|shadow)"
+        match = http_df[http_df['uri'].str.contains(
+            pattern, na=False, case=False)]
         for _, row in match.iterrows():
             # 逐条触发
             self._add_primitive("SENSITIVE_URI_HIT", row['id_orig_h'], ts=row['ts'],
@@ -262,7 +280,8 @@ class PrimitiveExtractor:
                                 evidence={"uri": row['uri']})
 
     def _rule_http_crawler_behavior(self, http_df):
-        if http_df.empty: return
+        if http_df.empty:
+            return
         for src_ip, group in http_df.set_index('ts').groupby('id_orig_h'):
             # 时间窗口聚合，高频采样 10s，按源 IP 分组
             for ts, window in group.resample('10s'):
@@ -281,21 +300,23 @@ class PrimitiveExtractor:
                 # 检查几个可能的字段名
                 for field in ['urls', 'link', 'url']:
                     val = row.get(field)
-                    if not val: continue
-                    
+                    if not val:
+                        continue
+
                     # 处理列表或字符串
                     urls = val if isinstance(val, list) else [val]
                     for url in urls:
                         try:
                             # 提取域名：简单正则提取
-                            domain_match = re.search(r'https?://([^/:\s]+)', str(url))
+                            domain_match = re.search(
+                                r'https?://([^/:\s]+)', str(url))
                             if domain_match:
                                 domain = domain_match.group(1).lower()
                                 if domain in self.THREAT_INTEL_DOMAINS:
                                     found_malicious.append(domain)
                         except Exception:
                             continue
-                
+
                 if found_malicious:
                     self._add_primitive("SUSPICIOUS_SMTP_LINK", row.get('id_orig_h', 'Unknown'), ts=row['ts'],
                                         rule=f"smtp.log: Malicious domain(s) detected: {', '.join(found_malicious)}",
@@ -314,8 +335,10 @@ class PrimitiveExtractor:
                                         evidence=alert)
 
     def _rule_http_redirect_chain(self, http_df):
-        if http_df.empty or 'status_code' not in http_df.columns: return
-        redirects = http_df[http_df['status_code'].astype(str).str.startswith('3', na=False)]
+        if http_df.empty or 'status_code' not in http_df.columns:
+            return
+        redirects = http_df[http_df['status_code'].astype(
+            str).str.startswith('3', na=False)]  # 筛选重定向
         for _, row in redirects.iterrows():
             self._add_primitive("HTTP_REDIRECT_CHAIN", row['id_orig_h'], row['id_resp_h'], ts=row['ts'],
                                 rule="http.log: HTTP Redirect chain detected",
@@ -323,9 +346,11 @@ class PrimitiveExtractor:
                                 evidence={"status": row['status_code'], "uri": row.get('uri')})
 
     def _rule_malware_string_suricata(self, suricata_df):
-        if suricata_df.empty: return
+        if suricata_df.empty:
+            return
         for _, row in suricata_df.iterrows():
             alert = row.get('alert', {})
+            # 分析 Trojan 和 Malware
             if "Malware" in alert.get('category', '') or "Trojan" in alert.get('category', ''):
                 self._add_primitive("MALWARE_STRING_SURICATA", row.get('src_ip'), ts=row.get('timestamp'),
                                     rule=f"eve.json: Malware signature hit: {alert.get('signature')}",
@@ -333,9 +358,10 @@ class PrimitiveExtractor:
                                     evidence=alert)
 
     def _rule_file_download_executable(self, http_df, files_df):
-        exec_exts = ['.exe', '.dll', '.sh', '.py', '.msi', '.bat']
+        exec_exts = ['.exe', '.dll', '.sh', '.py', '.msi', '.bat']  # 可执行文件扩展名
         if not http_df.empty and 'uri' in http_df.columns:
-            match = http_df[http_df['uri'].str.lower().str.endswith(tuple(exec_exts), na=False)]
+            match = http_df[http_df['uri'].str.lower(
+            ).str.endswith(tuple(exec_exts), na=False)]
             for _, row in match.iterrows():
                 self._add_primitive("FILE_DOWNLOAD_EXECUTABLE", row['id_orig_h'], ts=row['ts'],
                                     rule="http.log: Executable file download detected",
@@ -343,30 +369,37 @@ class PrimitiveExtractor:
                                     evidence={"uri": row['uri']})
 
     def _rule_mime_type_mismatch(self, http_df):
-        if http_df.empty or 'resp_mime_types' not in http_df.columns: return
-        # Simple check: .jpg ending but has different MIME
-        match = http_df[http_df['uri'].str.lower().str.endswith('.jpg', na=False) & (~http_df['resp_mime_types'].astype(str).str.contains('image', na=False))]
+        if http_df.empty or 'resp_mime_types' not in http_df.columns:
+            return
+        # 检查文件扩展名是否为 .jpg，但 MIME 类型不为 image
+        match = http_df[http_df['uri'].str.lower().str.endswith('.jpg', na=False) & (
+            ~http_df['resp_mime_types'].astype(str).str.contains('image', na=False))]
         for _, row in match.iterrows():
-             self._add_primitive("MIME_TYPE_MISMATCH", row['id_orig_h'], ts=row['ts'],
-                                 rule="http.log: MIME type does not match file extension",
-                                 source=f"{self.log_dir}/http.log",
-                                 evidence={"uri": row['uri'], "mime": row['resp_mime_types']})
+            self._add_primitive("MIME_TYPE_MISMATCH", row['id_orig_h'], ts=row['ts'],
+                                rule="http.log: MIME type does not match file extension",
+                                source=f"{self.log_dir}/http.log",
+                                evidence={"uri": row['uri'], "mime": row['resp_mime_types']})
 
     def _rule_rdp_cookie_count(self, rdp_df):
-        if rdp_df.empty or 'cookie' not in rdp_df.columns: return
-        for src_ip, group in rdp_df.groupby('id_orig_h'):
-            cookies = group['cookie'].nunique()
-            if cookies > 5:
-                self._add_primitive("RDP_COOKIE_COUNT", src_ip, ts=group.iloc[0]['ts'],
-                                    rule="rdp.log: High number of unique cookies (brute-force)",
-                                    source=f"{self.log_dir}/rdp.log",
-                                    evidence={"unique_cookies": cookies})
+        # RDP 协议，针对暴力破解
+        if rdp_df.empty or 'cookie' not in rdp_df.columns:
+            return
+        for src_ip, group in rdp_df.groupby('id_orig_h'):  # 按源 IP 分组
+            for ts, window in group.resample("5min", on='ts'):  # 5 分钟为一个
+                cookies = window['cookie'].nunique()  # 统计唯一 cookie 数
+                if cookies > 5:
+                    self._add_primitive("RDP_COOKIE_COUNT", src_ip, ts=ts,
+                                        rule="rdp.log: High number of unique cookies (brute-force)",
+                                        source=f"{self.log_dir}/rdp.log",
+                                        evidence={"unique_cookies": cookies})
 
     def _rule_ssh_guessing_inference(self, ssh_df):
-        if ssh_df.empty or 'auth_success' not in ssh_df.columns: return
+        if ssh_df.empty or 'auth_success' not in ssh_df.columns:
+            return
+        # 以 ts 为索引，按源 IP 分组
         for src_ip, group in ssh_df.set_index('ts').groupby('id_orig_h'):
-            for ts, window in group.resample('60s'):
-                failed = (window['auth_success'] == False).sum()
+            for ts, window in group.resample('60s'):  # 划分 60s 的窗口
+                failed = (window['auth_success'] == False).sum()  # 统计失败次数
                 if failed > 10:
                     self._add_primitive("SSH_GUESSING_INFERENCE", src_ip, ts=ts,
                                         rule="ssh.log: >10 failed auth within 60s",
@@ -374,20 +407,23 @@ class PrimitiveExtractor:
                                         evidence={"failed_count": int(failed)})
 
     def _rule_http_brute_force(self, http_df):
-        if http_df.empty or 'method' not in http_df.columns: return
-        logins = http_df[http_df['method'] == 'POST']
+        if http_df.empty or 'method' not in http_df.columns:
+            return
+        logins = http_df[http_df['method'] == 'POST']  # POST 请求
         for src_ip, group in logins.set_index('ts').groupby('id_orig_h'):
             for ts, window in group.resample('60s'):
-                if len(window) > 15:
+                if len(window) > 15:  # 15 次以上
                     self._add_primitive("HTTP_BRUTE_FORCE", src_ip, ts=ts,
                                         rule="http.log: High frequency POST requests (potential brute-force)",
                                         source=f"{self.log_dir}/http.log",
                                         evidence={"attempts": len(window)})
 
     def _rule_generic_service_guess(self, conn_df):
-        if conn_df.empty: return
-        # Many connects with little data
-        match = conn_df[(conn_df.get('orig_bytes', 0) < 100) & (conn_df.get('resp_bytes', 0) < 100)]
+        if conn_df.empty:
+            return
+        match = conn_df[(conn_df.get('orig_bytes', 0) < 100) &
+                        # 发送和接受传输字节数均小于 100B 的请求
+                        (conn_df.get('resp_bytes', 0) < 100)]
         for src_ip, group in match.set_index('ts').groupby('id_orig_h'):
             for ts, count in group.resample('60s')['id_resp_h'].count().items():
                 if count > 50:
@@ -397,18 +433,23 @@ class PrimitiveExtractor:
                                         evidence={"count": int(count)})
 
     def _rule_suricata_mitm_alert(self, suricata_df):
-        if suricata_df.empty: return
-        match = suricata_df[suricata_df['alert'].apply(lambda x: any(k in str(x).lower() for k in ['mitm', 'arp', 'dhcp', 'spoof', 'poison']))]
+        if suricata_df.empty:
+            return
+        match = suricata_df[suricata_df['alert'].apply(lambda x: any(
+            # 在 alert 字段中筛选 mitm、arp、dhcp、spoof、poison 等关键词
+            k in str(x).lower() for k in ['mitm', 'arp', 'dhcp', 'spoof', 'poison']))]
         for _, row in match.iterrows():
+            # 生成 Suricata 命中的具体签名
             self._add_primitive("SURICATA_MITM_ALERT", row.get('src_ip'), ts=row.get('timestamp'),
                                 rule=f"eve.json: MitM/Arp Spoofing alert: {row['alert'].get('signature')}",
                                 source=f"{self.log_dir}/eve.json",
                                 evidence=row['alert'])
 
     def _rule_unsolicited_response_flood(self, conn_df, notice_df):
-        # Zeek notice for unsolicited responses (ARP/DHCP)
         if not notice_df.empty:
-            match = notice_df[notice_df.get('note', '') == 'ARP::Unsolicited_Response']
+            match = notice_df[notice_df.get(
+                'note', '') == 'ARP::Unsolicited_Response']
+            # Unsolicated Response: A 没问谁是网关，B 出来回答“我是网关”，A 以为 B 是网关。这种方式通常被黑客用于强制刷新其他主机的 ARP 缓存表
             for _, row in match.iterrows():
                 self._add_primitive("UNSOLICITED_RESPONSE_FLOOD", row.get('id_orig_h'), ts=row['ts'],
                                     rule="notice.log: Unsolicited ARP response detected",
@@ -416,40 +457,62 @@ class PrimitiveExtractor:
                                     evidence={"msg": row.get('msg')})
 
     def _rule_smb_outbound_anomaly(self, conn_df):
-        if conn_df.empty: return
-        smb = conn_df[conn_df['id_resp_p'].isin([445, 139])]
+        # SMB协议：文件共享协议，端口 445 用于文件共享，端口 139 用于 NetBIOS
+        if conn_df.empty:
+            return
+        smb = conn_df[conn_df['id_resp_p'].isin([445, 139])]  # 锁定 SMB 协议端口
         for _, row in smb.iterrows():
-            if not is_private(row.get('id_resp_h')):
+            if not is_private(row.get('id_resp_h')):  # 检查目标 IP 是否为私有 IP
                 self._add_primitive("SMB_OUTBOUND_ANOMALY", row['id_orig_h'], row['id_resp_h'], ts=row['ts'],
                                     rule="conn.log: SMB connection to public IP address",
                                     source=f"{self.log_dir}/conn.log",
                                     evidence={"dest_h": row['id_resp_h']})
 
     def _rule_smb_large_flow(self, conn_df):
-        if conn_df.empty or 'orig_bytes' not in conn_df.columns: return
-        smb = conn_df[conn_df['id_resp_p'].isin([445, 139])]
-        match = smb[smb['orig_bytes'] > 100 * 1024 * 1024] # 100MB
+        if conn_df.empty or 'orig_bytes' not in conn_df.columns:
+            return
+        smb = conn_df[conn_df['id_resp_p'].isin([445, 139])]  # 锁定 SMB 协议端口
+        match = smb[smb['orig_bytes'] > 100 * 1024 * 1024]  # 100MB
         for _, row in match.iterrows():
-             self._add_primitive("SMB_LARGE_FLOW", row['id_orig_h'], row['id_resp_h'], ts=row['ts'],
-                                 rule="conn.log: Large SMB file transfer (>100MB)",
-                                 source=f"{self.log_dir}/conn.log",
-                                 evidence={"bytes": row['orig_bytes']})
+            self._add_primitive("SMB_LARGE_FLOW", row['id_orig_h'], row['id_resp_h'], ts=row['ts'],
+                                rule="conn.log: Large SMB file transfer (>100MB)",
+                                source=f"{self.log_dir}/conn.log",
+                                evidence={"bytes": row['orig_bytes']})
 
     def _rule_new_internal_connection(self, conn_df):
-        if conn_df.empty: return
-        internal = conn_df[conn_df['id_orig_h'].apply(is_private) & conn_df['id_resp_h'].apply(is_private)]
+        if conn_df.empty:
+            return
+        internal = conn_df[conn_df['id_orig_h'].apply(
+            # 筛选出源 IP 和目标 IP 都是私有 IP 的连接
+            is_private) & conn_df['id_resp_h'].apply(is_private)]
         lateral_ports = [3389, 5985, 5986, 22, 445]
+        """
+            3389: RDP
+            5985: WinRM
+            5986: WinRM over HTTPS
+            22: SSH
+            445: SMB
+        """
         match = internal[internal['id_resp_p'].isin(lateral_ports)]
         for _, row in match.iterrows():
-             self._add_primitive("NEW_INTERNAL_CONNECTION", row['id_orig_h'], row['id_resp_h'], ts=row['ts'],
-                                 rule="conn.log: Internal connection to lateral port (RDP/SSH/WinRM/SMB)",
-                                 source=f"{self.log_dir}/conn.log",
-                                 evidence={"port": row['id_resp_p']})
+            self._add_primitive("NEW_INTERNAL_CONNECTION", row['id_orig_h'], row['id_resp_h'], ts=row['ts'],
+                                rule="conn.log: Internal connection to lateral port (RDP/SSH/WinRM/SMB)",
+                                source=f"{self.log_dir}/conn.log",
+                                evidence={"port": row['id_resp_p']})
 
     def _rule_dce_rpc_sensitive_pipe(self, dce_rpc_df):
-        if dce_rpc_df.empty or 'endpoint' not in dce_rpc_df.columns: return
+        if dce_rpc_df.empty or 'endpoint' not in dce_rpc_df.columns:
+            return
         pipes = ["svcctl", "atsvc", "samr", "lsarpc", "winreg"]
-        match = dce_rpc_df[dce_rpc_df['endpoint'].str.contains(r'(?:' + '|'.join(pipes) + ')', na=False, case=False)]
+        """
+            svcctl(Service Control Manager): 用于远程创建、启动或删除服务
+            atsvc(Scheduled Tasks): 用于远程管理计划任务
+            samr(Security Account Manager): 用于远程管理用户账户，查询用户名、修改密码
+            lsarpc(Local Security Authority): 用于远程管理本地安全策略
+            winreg(Win32 Registry): 用于远程访问 Windows 注册表
+        """
+        match = dce_rpc_df[dce_rpc_df['endpoint'].str.contains(
+            r'(?:' + '|'.join(pipes) + ')', na=False, case=False)]
         for _, row in match.iterrows():
             self._add_primitive("DCE_RPC_SENSITIVE_PIPE", row['id_orig_h'], row['id_resp_h'], ts=row['ts'],
                                 rule="dce_rpc.log: Access to sensitive RPC pipe",
@@ -457,19 +520,28 @@ class PrimitiveExtractor:
                                 evidence={"pipe": row['endpoint']})
 
     def _rule_new_internal_admin_share(self, smb_files_df):
-        if smb_files_df.empty or 'share_name' not in smb_files_df.columns: return
+        if smb_files_df.empty or 'share_name' not in smb_files_df.columns:
+            return
         shares = ["ADMIN$", "C$", "D$"]
-        match = smb_files_df[smb_files_df['share_name'].str.upper().isin(shares)]
+        """
+            ADMIN$: 管理共享文件夹
+            C$: C 盘
+            D$: D 盘
+        """
+        match = smb_files_df[smb_files_df['share_name'].str.upper().isin(
+            shares)]
         for _, row in match.iterrows():
-             self._add_primitive("NEW_INTERNAL_AdminShare", row['id_orig_h'], row['id_resp_h'], ts=row['ts'],
-                                 rule="smb_files.log: Access to administrative share",
-                                 source=f"{self.log_dir}/smb_files.log",
-                                 evidence={"share": row['share_name']})
+            self._add_primitive("NEW_INTERNAL_AdminShare", row['id_orig_h'], row['id_resp_h'], ts=row['ts'],
+                                rule="smb_files.log: Access to administrative share",
+                                source=f"{self.log_dir}/smb_files.log",
+                                evidence={"share": row['share_name']})
 
     def _rule_consistent_outbound_flow(self, conn_df):
-        if conn_df.empty: return
-        # Rule: duration > 1 hour, high outbound ratio
-        match = conn_df[(conn_df.get('duration', 0) > 3600) & (conn_df.get('orig_bytes', 0) > 10 * 1024 * 1024)]
+        if conn_df.empty:
+            return
+        # 持续时间超过 1 小时，且出站流量超过 10MB
+        match = conn_df[(conn_df.get('duration', 0) > 3600) & (
+            conn_df.get('orig_bytes', 0) > 10 * 1024 * 1024)]
         for _, row in match.iterrows():
             self._add_primitive("CONSISTENT_OUTBOUND_FLOW", row['id_orig_h'], row['id_resp_h'], ts=row['ts'],
                                 rule="conn.log: Persistent high-volume outbound flow",
@@ -477,9 +549,11 @@ class PrimitiveExtractor:
                                 evidence={"duration": row['duration'], "bytes": row['orig_bytes']})
 
     def _rule_beaconing_periodic(self, conn_df):
-        if conn_df.empty: return
-        # Simple interval check skip for now, just flag repeat small flows
+        if conn_df.empty:
+            return
+        # 简单的间隔检查跳过，仅标记重复的小流量
         for (src, dst), group in conn_df.groupby(['id_orig_h', 'id_resp_h']):
+            # IP 对连接次数超过 50 次
             if len(group) > 50:
                 self._add_primitive("BEACONING_PERIODIC", src, dst, ts=group.iloc[0]['ts'],
                                     rule="conn.log: Periodic beaconing detected (High flow count)",
@@ -487,24 +561,43 @@ class PrimitiveExtractor:
                                     evidence={"flow_count": len(group)})
 
     def _rule_high_entropy_non_image(self, http_df):
-        if http_df.empty or 'resp_mime_types' not in http_df.columns: return
-        # High entropy is hard without payload. Flag binary transfers with non-image mime.
-        match = http_df[(~http_df['resp_mime_types'].astype(str).str.contains('image', na=False)) & (http_df.get('resp_bytes', 0) > 1000000)]
+        if http_df.empty or 'resp_mime_types' not in http_df.columns:
+            return
+        match = http_df[(~http_df['resp_mime_types'].astype(str).str.contains(
+            # 过滤高熵的图片，筛选大体积的二进制流
+            'image', na=False)) & (http_df.get('resp_bytes', 0) > 1000000)]
+        # 可能是加密的 C2 负载 / HTTP 中的木马 / 加密的数据隧道
         for _, row in match.iterrows():
-             self._add_primitive("HIGH_ENTROPY_NON_IMAGE", row['id_orig_h'], ts=row['ts'],
-                                 rule="http.log: High volume binary download (potential encrypted C2)",
-                                 source=f"{self.log_dir}/http.log",
-                                 evidence={"bytes": row.get('resp_bytes'), "mime": row.get('resp_mime_types')})
+            self._add_primitive("HIGH_ENTROPY_NON_IMAGE", row['id_orig_h'], ts=row['ts'],
+                                rule="http.log: High volume binary download (potential encrypted C2)",
+                                source=f"{self.log_dir}/http.log",
+                                evidence={"bytes": row.get('resp_bytes'), "mime": row.get('resp_mime_types')})
 
     def _rule_sni_host_mismatch(self, ssl_df, http_df):
-        # Cross refernce ssl server_name vs http host (if available for same session)
-        # For simplicity, skip cross-check and just flag SSL SNI on non-SSL ports? No.
-        pass
+        if ssl_df.empty or http_df.empty:
+            return
+        if 'uid' not in ssl_df.columns or 'uid' not in http_df.columns:
+            return
+        if 'server_name' not in ssl_df.columns or 'host' not in http_df.columns:
+            return
+        # 通过 uid 关联 SSL 和 HTTP 日志
+        merged = pd.merge(ssl_df[['uid', 'server_name', 'ts', 'id_orig_h', 'id_resp_h']],
+                          http_df[['uid', 'host']], on='uid')
+        for _, row in merged.iterrows():
+            sni = str(row['server_name']) if not pd.isna(
+                row['server_name']) else ""
+            host = str(row['host']) if not pd.isna(row['host']) else ""
+            # 判定: SNI 与 Host 不相等且不属于包含关系
+            if sni and host and sni != host and sni not in host and host not in sni:
+                self._add_primitive("SNI_HOST_MISMATCH", row['id_orig_h'], row['id_resp_h'], ts=row['ts'],
+                                    rule="SNI and HTTP Host mismatch (Domain Fronting indication)",
+                                    source=f"{self.log_dir}/ssl.log & http.log",
+                                    evidence={"sni": sni, "host": host})
 
     def _rule_dns_long_high_entropy(self, dns_df):
-        if dns_df.empty or 'query' not in dns_df.columns: return
-        # Query length > 50
-        match = dns_df[dns_df['query'].str.len() > 50]
+        if dns_df.empty or 'query' not in dns_df.columns:
+            return
+        match = dns_df[dns_df['query'].str.len() > 50]  # DNS 查询长度 > 50
         for _, row in match.iterrows():
             self._add_primitive("DNS_LONG_HIGH_ENTROPY", row['id_orig_h'], ts=row['ts'],
                                 rule="dns.log: Abnormally long DNS query (potential tunnel)",
@@ -512,9 +605,10 @@ class PrimitiveExtractor:
                                 evidence={"query": row['query']})
 
     def _rule_doh_traffic_shape(self, conn_df, ssl_df):
-        # Known DoH server IPs (Cloudflare, Google)
-        doh_ips = ["1.1.1.1", "8.8.8.8", "9.9.9.9", "1.0.0.1", "8.8.4.4"]
-        match = conn_df[conn_df['id_resp_h'].isin(doh_ips) & (conn_df['id_resp_p'] == 443)]
+        doh_ips = ["1.1.1.1", "8.8.8.8", "9.9.9.9",
+                   "1.0.0.1", "8.8.4.4"]  # 公共 DNS IP地址
+        match = conn_df[conn_df['id_resp_h'].isin(
+            doh_ips) & (conn_df['id_resp_p'] == 443)]
         for _, row in match.iterrows():
             self._add_primitive("DOH_TRAFFIC_SHAPE", row['id_orig_h'], row['id_resp_h'], ts=row['ts'],
                                 rule="conn.log: Connection to known DoH provider",
@@ -522,9 +616,12 @@ class PrimitiveExtractor:
                                 evidence={"resp_h": row['id_resp_h'], "port": row['id_resp_p']})
 
     def _rule_non_std_port_traffic(self, conn_df):
-        if conn_df.empty or 'service' not in conn_df.columns: return
-        # HTTP on non-80/443/8080
-        match = conn_df[(conn_df['service'] == 'http') & (~conn_df['id_resp_p'].isin([80, 443, 8080]))]
+        # 非标准端口流量
+        if conn_df.empty or 'service' not in conn_df.columns:
+            return
+        match = conn_df[(conn_df['service'] == 'http') & (
+            # zeek 识别协议为 HTTP，同时这些服务不运行在标准 HTTP 端口上
+            ~conn_df['id_resp_p'].isin([80, 443, 8080]))]
         for _, row in match.iterrows():
             self._add_primitive("NON_STD_PORT_TRAFFIC", row['id_orig_h'], row['id_resp_h'], ts=row['ts'],
                                 rule="conn.log: HTTP service on non-standard port",
@@ -532,19 +629,22 @@ class PrimitiveExtractor:
                                 evidence={"port": row['id_resp_p']})
 
     def _rule_rare_ja3_hash(self, ssl_df):
-        if ssl_df.empty or 'ja3' not in ssl_df.columns: return
+        if ssl_df.empty or 'ja3' not in ssl_df.columns:
+            return
         counts = ssl_df['ja3'].value_counts()
         rare = counts[counts <= 2].index
         match = ssl_df[ssl_df['ja3'].isin(rare)]
         for _, row in match.iterrows():
-             self._add_primitive("RARE_JA3_HASH", row['id_orig_h'], ts=row['ts'],
-                                 rule="ssl.log: Rare JA3 fingerprint",
-                                 source=f"{self.log_dir}/ssl.log",
-                                 evidence={"ja3": row['ja3']})
+            self._add_primitive("RARE_JA3_HASH", row['id_orig_h'], ts=row['ts'],
+                                rule="ssl.log: Rare JA3 fingerprint",
+                                source=f"{self.log_dir}/ssl.log",
+                                evidence={"ja3": row['ja3']})
 
     def _rule_self_signed_cert(self, ssl_df):
-        if ssl_df.empty or 'validation_status' not in ssl_df.columns: return
-        match = ssl_df[ssl_df['validation_status'].str.contains('self signed', na=False, case=False)]
+        if ssl_df.empty or 'validation_status' not in ssl_df.columns:
+            return
+        match = ssl_df[ssl_df['validation_status'].str.contains(
+            'self signed', na=False, case=False)]
         for _, row in match.iterrows():
             self._add_primitive("SELF_SIGNED_CERT", row['id_orig_h'], ts=row['ts'],
                                 rule="ssl.log: Self-signed certificate detected",
@@ -552,7 +652,8 @@ class PrimitiveExtractor:
                                 evidence={"subject": row.get('subject'), "issuer": row.get('issuer')})
 
     def _rule_dns_nxdomain_high_rate(self, dns_df):
-        if dns_df.empty or 'rcode_name' not in dns_df.columns: return
+        if dns_df.empty or 'rcode_name' not in dns_df.columns:
+            return
         for src_ip, group in dns_df.set_index('ts').groupby('id_orig_h'):
             for ts, window in group.resample('60s'):
                 total = len(window)
@@ -564,19 +665,22 @@ class PrimitiveExtractor:
                                         evidence={"nx_count": int(nx), "total": total})
 
     def _rule_dns_amp_response(self, dns_df):
-        if dns_df.empty or 'resp_bytes' not in dns_df.columns: return
+        if dns_df.empty or 'resp_bytes' not in dns_df.columns:
+            return
         # Large DNS response > 512 bytes
         match = dns_df[dns_df['resp_bytes'] > 512]
         for _, row in match.iterrows():
-             self._add_primitive("DNS_AMP_RESPONSE", row['id_orig_h'], ts=row['ts'],
-                                 rule="dns.log: Large DNS response (potential amplification)",
-                                 source=f"{self.log_dir}/dns.log",
-                                 evidence={"size": row['resp_bytes']})
+            self._add_primitive("DNS_AMP_RESPONSE", row['id_orig_h'], ts=row['ts'],
+                                rule="dns.log: Large DNS response (potential amplification)",
+                                source=f"{self.log_dir}/dns.log",
+                                evidence={"size": row['resp_bytes']})
 
     def _rule_icmp_tunnel(self, conn_df):
-        if conn_df.empty: return
+        if conn_df.empty:
+            return
         # ICMP orig_bytes > 1000
-        match = conn_df[(conn_df['proto'] == 'icmp') & (conn_df.get('orig_bytes', 0) > 1000)]
+        match = conn_df[(conn_df['proto'] == 'icmp') & (
+            conn_df.get('orig_bytes', 0) > 1000)]
         for _, row in match.iterrows():
             self._add_primitive("ICMP_LARGE_PAYLOAD", row['id_orig_h'], ts=row['ts'],
                                 rule="conn.log: Large ICMP payload (potential tunnel)",
@@ -584,27 +688,30 @@ class PrimitiveExtractor:
                                 evidence={"bytes": row['orig_bytes']})
 
     def _rule_c2_destination_reuse(self, conn_df):
-        if conn_df.empty: return
+        if conn_df.empty:
+            return
         stats = conn_df.groupby('id_resp_h')['id_orig_h'].nunique()
         targets = stats[stats > 3].index
         match = conn_df[conn_df['id_resp_h'].isin(targets)]
         for _, row in match.iterrows():
-             self._add_primitive("C2_DESTINATION_REUSE", row['id_orig_h'], row['id_resp_h'], ts=row['ts'],
-                                 rule="conn.log: Shared destination IP across multiple hosts",
-                                 source=f"{self.log_dir}/conn.log",
-                                 evidence={"shared_target": row['id_resp_h']})
+            self._add_primitive("C2_DESTINATION_REUSE", row['id_orig_h'], row['id_resp_h'], ts=row['ts'],
+                                rule="conn.log: Shared destination IP across multiple hosts",
+                                source=f"{self.log_dir}/conn.log",
+                                evidence={"shared_target": row['id_resp_h']})
 
     def _rule_c2_byte_spike(self, conn_df):
-        if conn_df.empty or 'orig_bytes' not in conn_df.columns: return
+        if conn_df.empty or 'orig_bytes' not in conn_df.columns:
+            return
         match = conn_df[conn_df['orig_bytes'] > 50 * 1024 * 1024]
         for _, row in match.iterrows():
-             self._add_primitive("C2_BYTE_SPIKE", row['id_orig_h'], ts=row['ts'],
-                                 rule="conn.log: Abrupt byte spike in flow",
-                                 source=f"{self.log_dir}/conn.log",
-                                 evidence={"bytes": row['orig_bytes']})
+            self._add_primitive("C2_BYTE_SPIKE", row['id_orig_h'], ts=row['ts'],
+                                rule="conn.log: Abrupt byte spike in flow",
+                                source=f"{self.log_dir}/conn.log",
+                                evidence={"bytes": row['orig_bytes']})
 
     def _rule_fixed_size_upload_seq(self, conn_df):
-        if conn_df.empty or 'orig_bytes' not in conn_df.columns: return
+        if conn_df.empty or 'orig_bytes' not in conn_df.columns:
+            return
         for (src, dst), group in conn_df.groupby(['id_orig_h', 'id_resp_h']):
             if len(group) > 5:
                 std = group['orig_bytes'].std()
@@ -615,7 +722,8 @@ class PrimitiveExtractor:
                                         evidence={"std": float(std)})
 
     def _rule_off_hours_large_upload(self, conn_df):
-        if conn_df.empty: return
+        if conn_df.empty:
+            return
         for _, row in conn_df.iterrows():
             ts = row['ts']
             if (ts.hour >= 20 or ts.hour < 8 or ts.weekday() >= 5) and row.get('orig_bytes', 0) > 100 * 1024 * 1024:
@@ -625,17 +733,19 @@ class PrimitiveExtractor:
                                     evidence={"hour": ts.hour, "bytes": row.get('orig_bytes')})
 
     def _rule_tcp_syn_no_ack(self, conn_df):
-        if conn_df.empty: return
+        if conn_df.empty:
+            return
         match = conn_df[conn_df['history'] == 'S']
         for dst_p, group in match.groupby('id_resp_p'):
             if len(group) > 100:
-                 self._add_primitive("TCP_SYN_NO_ACK", "Multiple", "Target", ts=group.iloc[0]['ts'],
-                                     rule=f"conn.log: SYN Flood on port {dst_p}",
-                                     source=f"{self.log_dir}/conn.log",
-                                     evidence={"port": int(dst_p), "syn_count": len(group)})
+                self._add_primitive("TCP_SYN_NO_ACK", "Multiple", "Target", ts=group.iloc[0]['ts'],
+                                    rule=f"conn.log: SYN Flood on port {dst_p}",
+                                    source=f"{self.log_dir}/conn.log",
+                                    evidence={"port": int(dst_p), "syn_count": len(group)})
 
     def _rule_zeek_notice_synflood(self, notice_df):
-        if notice_df.empty: return
+        if notice_df.empty:
+            return
         match = notice_df[notice_df.get('note', '') == 'TCP::SYN_Flood']
         for _, row in match.iterrows():
             self._add_primitive("ZEEK_NOTICE_SYNFLOOD", row.get('id_orig_h', 'Unknown'), ts=row['ts'],
@@ -643,16 +753,19 @@ class PrimitiveExtractor:
                                 evidence={"msg": row.get('msg'), "sub": row.get('sub')})
 
     def _rule_udp_packet_storm(self, conn_df):
-        if conn_df.empty or 'orig_pkts' not in conn_df.columns: return
+        if conn_df.empty or 'orig_pkts' not in conn_df.columns:
+            return
         udp = conn_df[conn_df['proto'] == 'udp']
-        match = udp[(udp.get('duration', 0) > 0) & (udp['orig_pkts'] / udp['duration'] > 5000)]
+        match = udp[(udp.get('duration', 0) > 0) & (
+            udp['orig_pkts'] / udp['duration'] > 5000)]
         for _, row in match.iterrows():
-             self._add_primitive("UDP_PACKET_STORM", row['id_orig_h'], ts=row['ts'],
-                                 rule="conn.log: High UDP PPS storm", source=f"{self.log_dir}/conn.log",
-                                 evidence={"pps": row['orig_pkts'] / row['duration'], "dur": row['duration']})
+            self._add_primitive("UDP_PACKET_STORM", row['id_orig_h'], ts=row['ts'],
+                                rule="conn.log: High UDP PPS storm", source=f"{self.log_dir}/conn.log",
+                                evidence={"pps": row['orig_pkts'] / row['duration'], "dur": row['duration']})
 
     def _rule_suricata_udp_flood(self, suricata_df):
-        if suricata_df.empty: return
+        if suricata_df.empty:
+            return
         for _, row in suricata_df.iterrows():
             alert = row.get('alert', {})
             if "UDP Flood" in alert.get('signature', ''):
@@ -661,7 +774,8 @@ class PrimitiveExtractor:
                                     evidence=alert)
 
     def _rule_suricata_mining_alert(self, suricata_df):
-        if suricata_df.empty: return
+        if suricata_df.empty:
+            return
         for _, row in suricata_df.iterrows():
             alert = row.get('alert', {})
             if "Coin Mining" in alert.get('category', ''):
@@ -670,17 +784,20 @@ class PrimitiveExtractor:
                                     evidence=alert)
 
     def _rule_constant_small_packets(self, conn_df):
-        if conn_df.empty or 'orig_pkts' not in conn_df.columns: return
+        if conn_df.empty or 'orig_pkts' not in conn_df.columns:
+            return
         # Simple rule for constant small packets
-        match = conn_df[(conn_df.get('duration', 0) > 60) & (conn_df['orig_pkts'] > 100) & (conn_df['orig_bytes'] / conn_df['orig_pkts'] < 100)]
+        match = conn_df[(conn_df.get('duration', 0) > 60) & (conn_df['orig_pkts'] > 100) & (
+            conn_df['orig_bytes'] / conn_df['orig_pkts'] < 100)]
         for _, row in match.iterrows():
-             self._add_primitive("CONSTANT_SMALL_PACKETS", row['id_orig_h'], ts=row['ts'],
-                                 rule="conn.log: Constant small packet flow (mining indicator)",
-                                 source=f"{self.log_dir}/conn.log",
-                                 evidence={"avg_size": row['orig_bytes'] / row['orig_pkts'], "pkts": row['orig_pkts']})
+            self._add_primitive("CONSTANT_SMALL_PACKETS", row['id_orig_h'], ts=row['ts'],
+                                rule="conn.log: Constant small packet flow (mining indicator)",
+                                source=f"{self.log_dir}/conn.log",
+                                evidence={"avg_size": row['orig_bytes'] / row['orig_pkts'], "pkts": row['orig_pkts']})
 
     def _rule_http_unusual_method(self, http_df):
-        if http_df.empty or 'method' not in http_df.columns: return
+        if http_df.empty or 'method' not in http_df.columns:
+            return
         match = http_df[http_df['method'].isin(['PUT', 'DELETE', 'TRACE'])]
         for _, row in match.iterrows():
             self._add_primitive("HTTP_UNUSUAL_METHOD", row['id_orig_h'], ts=row['ts'],
