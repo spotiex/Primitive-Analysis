@@ -1,0 +1,7340 @@
+[
+  {
+    "type": "ONE_WAY_FLOW",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "44962",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Traffic flows only in one direction (packets count is 0 for one side)",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0,
+      "d2s_pkts": 0.0
+    }
+  },
+  {
+    "type": "ONE_WAY_FLOW",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45556",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Traffic flows only in one direction (packets count is 0 for one side)",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0,
+      "d2s_pkts": 0.0
+    }
+  },
+  {
+    "type": "ONE_WAY_FLOW",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "45022",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Traffic flows only in one direction (packets count is 0 for one side)",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0,
+      "d2s_pkts": 0.0
+    }
+  },
+  {
+    "type": "ONE_WAY_FLOW",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45724",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Traffic flows only in one direction (packets count is 0 for one side)",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0,
+      "d2s_pkts": 0.0
+    }
+  },
+  {
+    "type": "ONE_WAY_FLOW",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45804",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Traffic flows only in one direction (packets count is 0 for one side)",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0,
+      "d2s_pkts": 0.0
+    }
+  },
+  {
+    "type": "ONE_WAY_FLOW",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41440",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Traffic flows only in one direction (packets count is 0 for one side)",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0,
+      "d2s_pkts": 0.0
+    }
+  },
+  {
+    "type": "ONE_WAY_FLOW",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41460",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Traffic flows only in one direction (packets count is 0 for one side)",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0,
+      "d2s_pkts": 0.0
+    }
+  },
+  {
+    "type": "ONE_WAY_FLOW",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45448",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Traffic flows only in one direction (packets count is 0 for one side)",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0,
+      "d2s_pkts": 0.0
+    }
+  },
+  {
+    "type": "ONE_WAY_FLOW",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41164",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Traffic flows only in one direction (packets count is 0 for one side)",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0,
+      "d2s_pkts": 0.0
+    }
+  },
+  {
+    "type": "ONE_WAY_FLOW",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45696",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Traffic flows only in one direction (packets count is 0 for one side)",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0,
+      "d2s_pkts": 0.0
+    }
+  },
+  {
+    "type": "ONE_WAY_FLOW",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41412",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Traffic flows only in one direction (packets count is 0 for one side)",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0,
+      "d2s_pkts": 0.0
+    }
+  },
+  {
+    "type": "ONE_WAY_FLOW",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45760",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Traffic flows only in one direction (packets count is 0 for one side)",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0,
+      "d2s_pkts": 0.0
+    }
+  },
+  {
+    "type": "ONE_WAY_FLOW",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41152",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Traffic flows only in one direction (packets count is 0 for one side)",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0,
+      "d2s_pkts": 0.0
+    }
+  },
+  {
+    "type": "ONE_WAY_FLOW",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45684",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Traffic flows only in one direction (packets count is 0 for one side)",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0,
+      "d2s_pkts": 0.0
+    }
+  },
+  {
+    "type": "ONE_WAY_FLOW",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "45206",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Traffic flows only in one direction (packets count is 0 for one side)",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0,
+      "d2s_pkts": 0.0
+    }
+  },
+  {
+    "type": "ONE_WAY_FLOW",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "44878",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Traffic flows only in one direction (packets count is 0 for one side)",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0,
+      "d2s_pkts": 0.0
+    }
+  },
+  {
+    "type": "ONE_WAY_FLOW",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45484",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Traffic flows only in one direction (packets count is 0 for one side)",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0,
+      "d2s_pkts": 0.0
+    }
+  },
+  {
+    "type": "ONE_WAY_FLOW",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41030",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Traffic flows only in one direction (packets count is 0 for one side)",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0,
+      "d2s_pkts": 0.0
+    }
+  },
+  {
+    "type": "ONE_WAY_FLOW",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "44934",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Traffic flows only in one direction (packets count is 0 for one side)",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0,
+      "d2s_pkts": 0.0
+    }
+  },
+  {
+    "type": "ONE_WAY_FLOW",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "44850",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Traffic flows only in one direction (packets count is 0 for one side)",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0,
+      "d2s_pkts": 0.0
+    }
+  },
+  {
+    "type": "ONE_WAY_FLOW",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "44861",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Traffic flows only in one direction (packets count is 0 for one side)",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0,
+      "d2s_pkts": 0.0
+    }
+  },
+  {
+    "type": "ONE_WAY_FLOW",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "44860",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Traffic flows only in one direction (packets count is 0 for one side)",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0,
+      "d2s_pkts": 0.0
+    }
+  },
+  {
+    "type": "ONE_WAY_FLOW",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41156",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Traffic flows only in one direction (packets count is 0 for one side)",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0,
+      "d2s_pkts": 0.0
+    }
+  },
+  {
+    "type": "ONE_WAY_FLOW",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41200",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Traffic flows only in one direction (packets count is 0 for one side)",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0,
+      "d2s_pkts": 0.0
+    }
+  },
+  {
+    "type": "ONE_WAY_FLOW",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41020",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Traffic flows only in one direction (packets count is 0 for one side)",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0,
+      "d2s_pkts": 0.0
+    }
+  },
+  {
+    "type": "ONE_WAY_FLOW",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45438",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Traffic flows only in one direction (packets count is 0 for one side)",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0,
+      "d2s_pkts": 0.0
+    }
+  },
+  {
+    "type": "ONE_WAY_FLOW",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45596",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Traffic flows only in one direction (packets count is 0 for one side)",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0,
+      "d2s_pkts": 0.0
+    }
+  },
+  {
+    "type": "ONE_WAY_FLOW",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41184",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Traffic flows only in one direction (packets count is 0 for one side)",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0,
+      "d2s_pkts": 0.0
+    }
+  },
+  {
+    "type": "ONE_WAY_FLOW",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "45036",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Traffic flows only in one direction (packets count is 0 for one side)",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0,
+      "d2s_pkts": 0.0
+    }
+  },
+  {
+    "type": "ONE_WAY_FLOW",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "44890",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Traffic flows only in one direction (packets count is 0 for one side)",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0,
+      "d2s_pkts": 0.0
+    }
+  },
+  {
+    "type": "ONE_WAY_FLOW",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "45046",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Traffic flows only in one direction (packets count is 0 for one side)",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0,
+      "d2s_pkts": 0.0
+    }
+  },
+  {
+    "type": "ONE_WAY_FLOW",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45444",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Traffic flows only in one direction (packets count is 0 for one side)",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0,
+      "d2s_pkts": 0.0
+    }
+  },
+  {
+    "type": "ONE_WAY_FLOW",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45428",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Traffic flows only in one direction (packets count is 0 for one side)",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0,
+      "d2s_pkts": 0.0
+    }
+  },
+  {
+    "type": "ONE_WAY_FLOW",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "44820",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Traffic flows only in one direction (packets count is 0 for one side)",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 2.0,
+      "d2s_pkts": 0.0
+    }
+  },
+  {
+    "type": "ONE_WAY_FLOW",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45608",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Traffic flows only in one direction (packets count is 0 for one side)",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0,
+      "d2s_pkts": 0.0
+    }
+  },
+  {
+    "type": "ONE_WAY_FLOW",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "45042",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Traffic flows only in one direction (packets count is 0 for one side)",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0,
+      "d2s_pkts": 0.0
+    }
+  },
+  {
+    "type": "ONE_WAY_FLOW",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "44866",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Traffic flows only in one direction (packets count is 0 for one side)",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0,
+      "d2s_pkts": 0.0
+    }
+  },
+  {
+    "type": "ONE_WAY_FLOW",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41424",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Traffic flows only in one direction (packets count is 0 for one side)",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0,
+      "d2s_pkts": 0.0
+    }
+  },
+  {
+    "type": "ONE_WAY_FLOW",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41370",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Traffic flows only in one direction (packets count is 0 for one side)",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0,
+      "d2s_pkts": 0.0
+    }
+  },
+  {
+    "type": "ONE_WAY_FLOW",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "44948",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Traffic flows only in one direction (packets count is 0 for one side)",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0,
+      "d2s_pkts": 0.0
+    }
+  },
+  {
+    "type": "ONE_WAY_FLOW",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45860",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Traffic flows only in one direction (packets count is 0 for one side)",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0,
+      "d2s_pkts": 0.0
+    }
+  },
+  {
+    "type": "ONE_WAY_FLOW",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45856",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Traffic flows only in one direction (packets count is 0 for one side)",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0,
+      "d2s_pkts": 0.0
+    }
+  },
+  {
+    "type": "ONE_WAY_FLOW",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45520",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Traffic flows only in one direction (packets count is 0 for one side)",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0,
+      "d2s_pkts": 0.0
+    }
+  },
+  {
+    "type": "ONE_WAY_FLOW",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41420",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Traffic flows only in one direction (packets count is 0 for one side)",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0,
+      "d2s_pkts": 0.0
+    }
+  },
+  {
+    "type": "ONE_WAY_FLOW",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "45298",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Traffic flows only in one direction (packets count is 0 for one side)",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0,
+      "d2s_pkts": 0.0
+    }
+  },
+  {
+    "type": "ONE_WAY_FLOW",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41432",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Traffic flows only in one direction (packets count is 0 for one side)",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0,
+      "d2s_pkts": 0.0
+    }
+  },
+  {
+    "type": "ONE_WAY_FLOW",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "45310",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Traffic flows only in one direction (packets count is 0 for one side)",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0,
+      "d2s_pkts": 0.0
+    }
+  },
+  {
+    "type": "ONE_WAY_FLOW",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "45010",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Traffic flows only in one direction (packets count is 0 for one side)",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0,
+      "d2s_pkts": 0.0
+    }
+  },
+  {
+    "type": "ONE_WAY_FLOW",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "45294",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Traffic flows only in one direction (packets count is 0 for one side)",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0,
+      "d2s_pkts": 0.0
+    }
+  },
+  {
+    "type": "ONE_WAY_FLOW",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41118",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Traffic flows only in one direction (packets count is 0 for one side)",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0,
+      "d2s_pkts": 0.0
+    }
+  },
+  {
+    "type": "ONE_WAY_FLOW",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41416",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Traffic flows only in one direction (packets count is 0 for one side)",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0,
+      "d2s_pkts": 0.0
+    }
+  },
+  {
+    "type": "ONE_WAY_FLOW",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45816",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Traffic flows only in one direction (packets count is 0 for one side)",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0,
+      "d2s_pkts": 0.0
+    }
+  },
+  {
+    "type": "ONE_WAY_FLOW",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41240",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Traffic flows only in one direction (packets count is 0 for one side)",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0,
+      "d2s_pkts": 0.0
+    }
+  },
+  {
+    "type": "ONE_WAY_FLOW",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "45306",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Traffic flows only in one direction (packets count is 0 for one side)",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0,
+      "d2s_pkts": 0.0
+    }
+  },
+  {
+    "type": "ONE_WAY_FLOW",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45532",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Traffic flows only in one direction (packets count is 0 for one side)",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0,
+      "d2s_pkts": 0.0
+    }
+  },
+  {
+    "type": "ONE_WAY_FLOW",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "45290",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Traffic flows only in one direction (packets count is 0 for one side)",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0,
+      "d2s_pkts": 0.0
+    }
+  },
+  {
+    "type": "ONE_WAY_FLOW",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "45282",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Traffic flows only in one direction (packets count is 0 for one side)",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0,
+      "d2s_pkts": 0.0
+    }
+  },
+  {
+    "type": "ONE_WAY_FLOW",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41256",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Traffic flows only in one direction (packets count is 0 for one side)",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0,
+      "d2s_pkts": 0.0
+    }
+  },
+  {
+    "type": "ONE_WAY_FLOW",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45734",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Traffic flows only in one direction (packets count is 0 for one side)",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0,
+      "d2s_pkts": 0.0
+    }
+  },
+  {
+    "type": "ONE_WAY_FLOW",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41384",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Traffic flows only in one direction (packets count is 0 for one side)",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0,
+      "d2s_pkts": 0.0
+    }
+  },
+  {
+    "type": "ONE_WAY_FLOW",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41368",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Traffic flows only in one direction (packets count is 0 for one side)",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0,
+      "d2s_pkts": 0.0
+    }
+  },
+  {
+    "type": "ONE_WAY_FLOW",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41428",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Traffic flows only in one direction (packets count is 0 for one side)",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0,
+      "d2s_pkts": 0.0
+    }
+  },
+  {
+    "type": "NO_RESPONSE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "44962",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Source sent packets but received 0 response packets",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0
+    }
+  },
+  {
+    "type": "NO_RESPONSE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45556",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Source sent packets but received 0 response packets",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0
+    }
+  },
+  {
+    "type": "NO_RESPONSE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "45022",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Source sent packets but received 0 response packets",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0
+    }
+  },
+  {
+    "type": "NO_RESPONSE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45724",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Source sent packets but received 0 response packets",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0
+    }
+  },
+  {
+    "type": "NO_RESPONSE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45804",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Source sent packets but received 0 response packets",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0
+    }
+  },
+  {
+    "type": "NO_RESPONSE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41440",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Source sent packets but received 0 response packets",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0
+    }
+  },
+  {
+    "type": "NO_RESPONSE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41460",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Source sent packets but received 0 response packets",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0
+    }
+  },
+  {
+    "type": "NO_RESPONSE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45448",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Source sent packets but received 0 response packets",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0
+    }
+  },
+  {
+    "type": "NO_RESPONSE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41164",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Source sent packets but received 0 response packets",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0
+    }
+  },
+  {
+    "type": "NO_RESPONSE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45696",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Source sent packets but received 0 response packets",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0
+    }
+  },
+  {
+    "type": "NO_RESPONSE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41412",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Source sent packets but received 0 response packets",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0
+    }
+  },
+  {
+    "type": "NO_RESPONSE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45760",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Source sent packets but received 0 response packets",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0
+    }
+  },
+  {
+    "type": "NO_RESPONSE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41152",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Source sent packets but received 0 response packets",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0
+    }
+  },
+  {
+    "type": "NO_RESPONSE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45684",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Source sent packets but received 0 response packets",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0
+    }
+  },
+  {
+    "type": "NO_RESPONSE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "45206",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Source sent packets but received 0 response packets",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0
+    }
+  },
+  {
+    "type": "NO_RESPONSE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "44878",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Source sent packets but received 0 response packets",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0
+    }
+  },
+  {
+    "type": "NO_RESPONSE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45484",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Source sent packets but received 0 response packets",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0
+    }
+  },
+  {
+    "type": "NO_RESPONSE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41030",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Source sent packets but received 0 response packets",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0
+    }
+  },
+  {
+    "type": "NO_RESPONSE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "44934",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Source sent packets but received 0 response packets",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0
+    }
+  },
+  {
+    "type": "NO_RESPONSE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "44850",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Source sent packets but received 0 response packets",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0
+    }
+  },
+  {
+    "type": "NO_RESPONSE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "44861",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Source sent packets but received 0 response packets",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0
+    }
+  },
+  {
+    "type": "NO_RESPONSE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "44860",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Source sent packets but received 0 response packets",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0
+    }
+  },
+  {
+    "type": "NO_RESPONSE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41156",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Source sent packets but received 0 response packets",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0
+    }
+  },
+  {
+    "type": "NO_RESPONSE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41200",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Source sent packets but received 0 response packets",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0
+    }
+  },
+  {
+    "type": "NO_RESPONSE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41020",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Source sent packets but received 0 response packets",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0
+    }
+  },
+  {
+    "type": "NO_RESPONSE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45438",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Source sent packets but received 0 response packets",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0
+    }
+  },
+  {
+    "type": "NO_RESPONSE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45596",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Source sent packets but received 0 response packets",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0
+    }
+  },
+  {
+    "type": "NO_RESPONSE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41184",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Source sent packets but received 0 response packets",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0
+    }
+  },
+  {
+    "type": "NO_RESPONSE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "45036",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Source sent packets but received 0 response packets",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0
+    }
+  },
+  {
+    "type": "NO_RESPONSE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "44890",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Source sent packets but received 0 response packets",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0
+    }
+  },
+  {
+    "type": "NO_RESPONSE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "45046",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Source sent packets but received 0 response packets",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0
+    }
+  },
+  {
+    "type": "NO_RESPONSE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45444",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Source sent packets but received 0 response packets",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0
+    }
+  },
+  {
+    "type": "NO_RESPONSE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45428",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Source sent packets but received 0 response packets",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0
+    }
+  },
+  {
+    "type": "NO_RESPONSE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "44820",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Source sent packets but received 0 response packets",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 2.0
+    }
+  },
+  {
+    "type": "NO_RESPONSE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45608",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Source sent packets but received 0 response packets",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0
+    }
+  },
+  {
+    "type": "NO_RESPONSE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "45042",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Source sent packets but received 0 response packets",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0
+    }
+  },
+  {
+    "type": "NO_RESPONSE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "44866",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Source sent packets but received 0 response packets",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0
+    }
+  },
+  {
+    "type": "NO_RESPONSE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41424",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Source sent packets but received 0 response packets",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0
+    }
+  },
+  {
+    "type": "NO_RESPONSE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41370",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Source sent packets but received 0 response packets",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0
+    }
+  },
+  {
+    "type": "NO_RESPONSE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "44948",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Source sent packets but received 0 response packets",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0
+    }
+  },
+  {
+    "type": "NO_RESPONSE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45860",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Source sent packets but received 0 response packets",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0
+    }
+  },
+  {
+    "type": "NO_RESPONSE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45856",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Source sent packets but received 0 response packets",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0
+    }
+  },
+  {
+    "type": "NO_RESPONSE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45520",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Source sent packets but received 0 response packets",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0
+    }
+  },
+  {
+    "type": "NO_RESPONSE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41420",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Source sent packets but received 0 response packets",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0
+    }
+  },
+  {
+    "type": "NO_RESPONSE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "45298",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Source sent packets but received 0 response packets",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0
+    }
+  },
+  {
+    "type": "NO_RESPONSE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41432",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Source sent packets but received 0 response packets",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0
+    }
+  },
+  {
+    "type": "NO_RESPONSE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "45310",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Source sent packets but received 0 response packets",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0
+    }
+  },
+  {
+    "type": "NO_RESPONSE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "45010",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Source sent packets but received 0 response packets",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0
+    }
+  },
+  {
+    "type": "NO_RESPONSE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "45294",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Source sent packets but received 0 response packets",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0
+    }
+  },
+  {
+    "type": "NO_RESPONSE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41118",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Source sent packets but received 0 response packets",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0
+    }
+  },
+  {
+    "type": "NO_RESPONSE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41416",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Source sent packets but received 0 response packets",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0
+    }
+  },
+  {
+    "type": "NO_RESPONSE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45816",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Source sent packets but received 0 response packets",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0
+    }
+  },
+  {
+    "type": "NO_RESPONSE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41240",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Source sent packets but received 0 response packets",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0
+    }
+  },
+  {
+    "type": "NO_RESPONSE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "45306",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Source sent packets but received 0 response packets",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0
+    }
+  },
+  {
+    "type": "NO_RESPONSE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45532",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Source sent packets but received 0 response packets",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0
+    }
+  },
+  {
+    "type": "NO_RESPONSE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "45290",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Source sent packets but received 0 response packets",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0
+    }
+  },
+  {
+    "type": "NO_RESPONSE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "45282",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Source sent packets but received 0 response packets",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0
+    }
+  },
+  {
+    "type": "NO_RESPONSE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41256",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Source sent packets but received 0 response packets",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0
+    }
+  },
+  {
+    "type": "NO_RESPONSE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45734",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Source sent packets but received 0 response packets",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0
+    }
+  },
+  {
+    "type": "NO_RESPONSE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41384",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Source sent packets but received 0 response packets",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0
+    }
+  },
+  {
+    "type": "NO_RESPONSE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41368",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Source sent packets but received 0 response packets",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0
+    }
+  },
+  {
+    "type": "NO_RESPONSE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41428",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Source sent packets but received 0 response packets",
+    "source": "nfstream.src2dst_packets, nfstream.dst2src_packets",
+    "evidence": {
+      "s2d_pkts": 3.0
+    }
+  },
+  {
+    "type": "LOW_INTERACTION",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "44962",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Total bidirectional packets <= 3",
+    "source": "nfstream.bidirectional_packets",
+    "evidence": {
+      "total_pkts": 3.0
+    }
+  },
+  {
+    "type": "LOW_INTERACTION",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45556",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Total bidirectional packets <= 3",
+    "source": "nfstream.bidirectional_packets",
+    "evidence": {
+      "total_pkts": 3.0
+    }
+  },
+  {
+    "type": "LOW_INTERACTION",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "119.29.29.29",
+    "src_port": "48127",
+    "dst_port": "53",
+    "protocol": 17,
+    "rule": "Total bidirectional packets <= 3",
+    "source": "nfstream.bidirectional_packets",
+    "evidence": {
+      "total_pkts": 2.0
+    }
+  },
+  {
+    "type": "LOW_INTERACTION",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "45022",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Total bidirectional packets <= 3",
+    "source": "nfstream.bidirectional_packets",
+    "evidence": {
+      "total_pkts": 3.0
+    }
+  },
+  {
+    "type": "LOW_INTERACTION",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45724",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Total bidirectional packets <= 3",
+    "source": "nfstream.bidirectional_packets",
+    "evidence": {
+      "total_pkts": 3.0
+    }
+  },
+  {
+    "type": "LOW_INTERACTION",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45804",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Total bidirectional packets <= 3",
+    "source": "nfstream.bidirectional_packets",
+    "evidence": {
+      "total_pkts": 3.0
+    }
+  },
+  {
+    "type": "LOW_INTERACTION",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41440",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Total bidirectional packets <= 3",
+    "source": "nfstream.bidirectional_packets",
+    "evidence": {
+      "total_pkts": 3.0
+    }
+  },
+  {
+    "type": "LOW_INTERACTION",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41460",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Total bidirectional packets <= 3",
+    "source": "nfstream.bidirectional_packets",
+    "evidence": {
+      "total_pkts": 3.0
+    }
+  },
+  {
+    "type": "LOW_INTERACTION",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "223.5.5.5",
+    "src_port": "42957",
+    "dst_port": "53",
+    "protocol": 17,
+    "rule": "Total bidirectional packets <= 3",
+    "source": "nfstream.bidirectional_packets",
+    "evidence": {
+      "total_pkts": 2.0
+    }
+  },
+  {
+    "type": "LOW_INTERACTION",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45448",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Total bidirectional packets <= 3",
+    "source": "nfstream.bidirectional_packets",
+    "evidence": {
+      "total_pkts": 3.0
+    }
+  },
+  {
+    "type": "LOW_INTERACTION",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41164",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Total bidirectional packets <= 3",
+    "source": "nfstream.bidirectional_packets",
+    "evidence": {
+      "total_pkts": 3.0
+    }
+  },
+  {
+    "type": "LOW_INTERACTION",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45696",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Total bidirectional packets <= 3",
+    "source": "nfstream.bidirectional_packets",
+    "evidence": {
+      "total_pkts": 3.0
+    }
+  },
+  {
+    "type": "LOW_INTERACTION",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41412",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Total bidirectional packets <= 3",
+    "source": "nfstream.bidirectional_packets",
+    "evidence": {
+      "total_pkts": 3.0
+    }
+  },
+  {
+    "type": "LOW_INTERACTION",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45760",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Total bidirectional packets <= 3",
+    "source": "nfstream.bidirectional_packets",
+    "evidence": {
+      "total_pkts": 3.0
+    }
+  },
+  {
+    "type": "LOW_INTERACTION",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41152",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Total bidirectional packets <= 3",
+    "source": "nfstream.bidirectional_packets",
+    "evidence": {
+      "total_pkts": 3.0
+    }
+  },
+  {
+    "type": "LOW_INTERACTION",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "1.0.0.1",
+    "src_port": "48607",
+    "dst_port": "53",
+    "protocol": 17,
+    "rule": "Total bidirectional packets <= 3",
+    "source": "nfstream.bidirectional_packets",
+    "evidence": {
+      "total_pkts": 3.0
+    }
+  },
+  {
+    "type": "LOW_INTERACTION",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45684",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Total bidirectional packets <= 3",
+    "source": "nfstream.bidirectional_packets",
+    "evidence": {
+      "total_pkts": 3.0
+    }
+  },
+  {
+    "type": "LOW_INTERACTION",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "45206",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Total bidirectional packets <= 3",
+    "source": "nfstream.bidirectional_packets",
+    "evidence": {
+      "total_pkts": 3.0
+    }
+  },
+  {
+    "type": "LOW_INTERACTION",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "119.29.29.29",
+    "src_port": "48629",
+    "dst_port": "53",
+    "protocol": 17,
+    "rule": "Total bidirectional packets <= 3",
+    "source": "nfstream.bidirectional_packets",
+    "evidence": {
+      "total_pkts": 2.0
+    }
+  },
+  {
+    "type": "LOW_INTERACTION",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "44878",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Total bidirectional packets <= 3",
+    "source": "nfstream.bidirectional_packets",
+    "evidence": {
+      "total_pkts": 3.0
+    }
+  },
+  {
+    "type": "LOW_INTERACTION",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45484",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Total bidirectional packets <= 3",
+    "source": "nfstream.bidirectional_packets",
+    "evidence": {
+      "total_pkts": 3.0
+    }
+  },
+  {
+    "type": "LOW_INTERACTION",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41030",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Total bidirectional packets <= 3",
+    "source": "nfstream.bidirectional_packets",
+    "evidence": {
+      "total_pkts": 3.0
+    }
+  },
+  {
+    "type": "LOW_INTERACTION",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "44934",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Total bidirectional packets <= 3",
+    "source": "nfstream.bidirectional_packets",
+    "evidence": {
+      "total_pkts": 3.0
+    }
+  },
+  {
+    "type": "LOW_INTERACTION",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "44850",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Total bidirectional packets <= 3",
+    "source": "nfstream.bidirectional_packets",
+    "evidence": {
+      "total_pkts": 3.0
+    }
+  },
+  {
+    "type": "LOW_INTERACTION",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "44861",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Total bidirectional packets <= 3",
+    "source": "nfstream.bidirectional_packets",
+    "evidence": {
+      "total_pkts": 3.0
+    }
+  },
+  {
+    "type": "LOW_INTERACTION",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "44860",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Total bidirectional packets <= 3",
+    "source": "nfstream.bidirectional_packets",
+    "evidence": {
+      "total_pkts": 3.0
+    }
+  },
+  {
+    "type": "LOW_INTERACTION",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41156",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Total bidirectional packets <= 3",
+    "source": "nfstream.bidirectional_packets",
+    "evidence": {
+      "total_pkts": 3.0
+    }
+  },
+  {
+    "type": "LOW_INTERACTION",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "8.8.4.4",
+    "src_port": "46107",
+    "dst_port": "53",
+    "protocol": 17,
+    "rule": "Total bidirectional packets <= 3",
+    "source": "nfstream.bidirectional_packets",
+    "evidence": {
+      "total_pkts": 3.0
+    }
+  },
+  {
+    "type": "LOW_INTERACTION",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41200",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Total bidirectional packets <= 3",
+    "source": "nfstream.bidirectional_packets",
+    "evidence": {
+      "total_pkts": 3.0
+    }
+  },
+  {
+    "type": "LOW_INTERACTION",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41020",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Total bidirectional packets <= 3",
+    "source": "nfstream.bidirectional_packets",
+    "evidence": {
+      "total_pkts": 3.0
+    }
+  },
+  {
+    "type": "LOW_INTERACTION",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45438",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Total bidirectional packets <= 3",
+    "source": "nfstream.bidirectional_packets",
+    "evidence": {
+      "total_pkts": 3.0
+    }
+  },
+  {
+    "type": "LOW_INTERACTION",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45596",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Total bidirectional packets <= 3",
+    "source": "nfstream.bidirectional_packets",
+    "evidence": {
+      "total_pkts": 3.0
+    }
+  },
+  {
+    "type": "LOW_INTERACTION",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41184",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Total bidirectional packets <= 3",
+    "source": "nfstream.bidirectional_packets",
+    "evidence": {
+      "total_pkts": 3.0
+    }
+  },
+  {
+    "type": "LOW_INTERACTION",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "45036",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Total bidirectional packets <= 3",
+    "source": "nfstream.bidirectional_packets",
+    "evidence": {
+      "total_pkts": 3.0
+    }
+  },
+  {
+    "type": "LOW_INTERACTION",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "44890",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Total bidirectional packets <= 3",
+    "source": "nfstream.bidirectional_packets",
+    "evidence": {
+      "total_pkts": 3.0
+    }
+  },
+  {
+    "type": "LOW_INTERACTION",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "45046",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Total bidirectional packets <= 3",
+    "source": "nfstream.bidirectional_packets",
+    "evidence": {
+      "total_pkts": 3.0
+    }
+  },
+  {
+    "type": "LOW_INTERACTION",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45444",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Total bidirectional packets <= 3",
+    "source": "nfstream.bidirectional_packets",
+    "evidence": {
+      "total_pkts": 3.0
+    }
+  },
+  {
+    "type": "LOW_INTERACTION",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "223.5.5.5",
+    "src_port": "39437",
+    "dst_port": "53",
+    "protocol": 17,
+    "rule": "Total bidirectional packets <= 3",
+    "source": "nfstream.bidirectional_packets",
+    "evidence": {
+      "total_pkts": 2.0
+    }
+  },
+  {
+    "type": "LOW_INTERACTION",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45428",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Total bidirectional packets <= 3",
+    "source": "nfstream.bidirectional_packets",
+    "evidence": {
+      "total_pkts": 3.0
+    }
+  },
+  {
+    "type": "LOW_INTERACTION",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "44820",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Total bidirectional packets <= 3",
+    "source": "nfstream.bidirectional_packets",
+    "evidence": {
+      "total_pkts": 2.0
+    }
+  },
+  {
+    "type": "LOW_INTERACTION",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45608",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Total bidirectional packets <= 3",
+    "source": "nfstream.bidirectional_packets",
+    "evidence": {
+      "total_pkts": 3.0
+    }
+  },
+  {
+    "type": "LOW_INTERACTION",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "45042",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Total bidirectional packets <= 3",
+    "source": "nfstream.bidirectional_packets",
+    "evidence": {
+      "total_pkts": 3.0
+    }
+  },
+  {
+    "type": "LOW_INTERACTION",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "44866",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Total bidirectional packets <= 3",
+    "source": "nfstream.bidirectional_packets",
+    "evidence": {
+      "total_pkts": 3.0
+    }
+  },
+  {
+    "type": "LOW_INTERACTION",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41424",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Total bidirectional packets <= 3",
+    "source": "nfstream.bidirectional_packets",
+    "evidence": {
+      "total_pkts": 3.0
+    }
+  },
+  {
+    "type": "LOW_INTERACTION",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41370",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Total bidirectional packets <= 3",
+    "source": "nfstream.bidirectional_packets",
+    "evidence": {
+      "total_pkts": 3.0
+    }
+  },
+  {
+    "type": "LOW_INTERACTION",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "44948",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Total bidirectional packets <= 3",
+    "source": "nfstream.bidirectional_packets",
+    "evidence": {
+      "total_pkts": 3.0
+    }
+  },
+  {
+    "type": "LOW_INTERACTION",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45860",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Total bidirectional packets <= 3",
+    "source": "nfstream.bidirectional_packets",
+    "evidence": {
+      "total_pkts": 3.0
+    }
+  },
+  {
+    "type": "LOW_INTERACTION",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45856",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Total bidirectional packets <= 3",
+    "source": "nfstream.bidirectional_packets",
+    "evidence": {
+      "total_pkts": 3.0
+    }
+  },
+  {
+    "type": "LOW_INTERACTION",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45520",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Total bidirectional packets <= 3",
+    "source": "nfstream.bidirectional_packets",
+    "evidence": {
+      "total_pkts": 3.0
+    }
+  },
+  {
+    "type": "LOW_INTERACTION",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41420",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Total bidirectional packets <= 3",
+    "source": "nfstream.bidirectional_packets",
+    "evidence": {
+      "total_pkts": 3.0
+    }
+  },
+  {
+    "type": "LOW_INTERACTION",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "45298",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Total bidirectional packets <= 3",
+    "source": "nfstream.bidirectional_packets",
+    "evidence": {
+      "total_pkts": 3.0
+    }
+  },
+  {
+    "type": "LOW_INTERACTION",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41432",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Total bidirectional packets <= 3",
+    "source": "nfstream.bidirectional_packets",
+    "evidence": {
+      "total_pkts": 3.0
+    }
+  },
+  {
+    "type": "LOW_INTERACTION",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "45310",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Total bidirectional packets <= 3",
+    "source": "nfstream.bidirectional_packets",
+    "evidence": {
+      "total_pkts": 3.0
+    }
+  },
+  {
+    "type": "LOW_INTERACTION",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "45010",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Total bidirectional packets <= 3",
+    "source": "nfstream.bidirectional_packets",
+    "evidence": {
+      "total_pkts": 3.0
+    }
+  },
+  {
+    "type": "LOW_INTERACTION",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "1.0.0.1",
+    "src_port": "43404",
+    "dst_port": "53",
+    "protocol": 17,
+    "rule": "Total bidirectional packets <= 3",
+    "source": "nfstream.bidirectional_packets",
+    "evidence": {
+      "total_pkts": 2.0
+    }
+  },
+  {
+    "type": "LOW_INTERACTION",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "45294",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Total bidirectional packets <= 3",
+    "source": "nfstream.bidirectional_packets",
+    "evidence": {
+      "total_pkts": 3.0
+    }
+  },
+  {
+    "type": "LOW_INTERACTION",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41118",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Total bidirectional packets <= 3",
+    "source": "nfstream.bidirectional_packets",
+    "evidence": {
+      "total_pkts": 3.0
+    }
+  },
+  {
+    "type": "LOW_INTERACTION",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41416",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Total bidirectional packets <= 3",
+    "source": "nfstream.bidirectional_packets",
+    "evidence": {
+      "total_pkts": 3.0
+    }
+  },
+  {
+    "type": "LOW_INTERACTION",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45816",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Total bidirectional packets <= 3",
+    "source": "nfstream.bidirectional_packets",
+    "evidence": {
+      "total_pkts": 3.0
+    }
+  },
+  {
+    "type": "LOW_INTERACTION",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41240",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Total bidirectional packets <= 3",
+    "source": "nfstream.bidirectional_packets",
+    "evidence": {
+      "total_pkts": 3.0
+    }
+  },
+  {
+    "type": "LOW_INTERACTION",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "45306",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Total bidirectional packets <= 3",
+    "source": "nfstream.bidirectional_packets",
+    "evidence": {
+      "total_pkts": 3.0
+    }
+  },
+  {
+    "type": "LOW_INTERACTION",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "8.8.4.4",
+    "src_port": "38674",
+    "dst_port": "53",
+    "protocol": 17,
+    "rule": "Total bidirectional packets <= 3",
+    "source": "nfstream.bidirectional_packets",
+    "evidence": {
+      "total_pkts": 2.0
+    }
+  },
+  {
+    "type": "LOW_INTERACTION",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45532",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Total bidirectional packets <= 3",
+    "source": "nfstream.bidirectional_packets",
+    "evidence": {
+      "total_pkts": 3.0
+    }
+  },
+  {
+    "type": "LOW_INTERACTION",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "45290",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Total bidirectional packets <= 3",
+    "source": "nfstream.bidirectional_packets",
+    "evidence": {
+      "total_pkts": 3.0
+    }
+  },
+  {
+    "type": "LOW_INTERACTION",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "45282",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Total bidirectional packets <= 3",
+    "source": "nfstream.bidirectional_packets",
+    "evidence": {
+      "total_pkts": 3.0
+    }
+  },
+  {
+    "type": "LOW_INTERACTION",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41256",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Total bidirectional packets <= 3",
+    "source": "nfstream.bidirectional_packets",
+    "evidence": {
+      "total_pkts": 3.0
+    }
+  },
+  {
+    "type": "LOW_INTERACTION",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45734",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Total bidirectional packets <= 3",
+    "source": "nfstream.bidirectional_packets",
+    "evidence": {
+      "total_pkts": 3.0
+    }
+  },
+  {
+    "type": "LOW_INTERACTION",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41384",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Total bidirectional packets <= 3",
+    "source": "nfstream.bidirectional_packets",
+    "evidence": {
+      "total_pkts": 3.0
+    }
+  },
+  {
+    "type": "LOW_INTERACTION",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41368",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Total bidirectional packets <= 3",
+    "source": "nfstream.bidirectional_packets",
+    "evidence": {
+      "total_pkts": 3.0
+    }
+  },
+  {
+    "type": "LOW_INTERACTION",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41428",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Total bidirectional packets <= 3",
+    "source": "nfstream.bidirectional_packets",
+    "evidence": {
+      "total_pkts": 3.0
+    }
+  },
+  {
+    "type": "ASYMMETRIC_TRAFFIC",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "40.74.135.142",
+    "src_port": "47664",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Traffic volume ratio between directions > 10:1",
+    "source": "nfstream.src2dst_bytes, nfstream.dst2src_bytes",
+    "evidence": {
+      "s2d_bytes": 61231.0,
+      "d2s_bytes": 744268.0
+    }
+  },
+  {
+    "type": "ASYMMETRIC_TRAFFIC",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.143.83",
+    "src_port": "43018",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Traffic volume ratio between directions > 10:1",
+    "source": "nfstream.src2dst_bytes, nfstream.dst2src_bytes",
+    "evidence": {
+      "s2d_bytes": 11565.0,
+      "d2s_bytes": 164342.0
+    }
+  },
+  {
+    "type": "ASYMMETRIC_TRAFFIC",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.143.83",
+    "src_port": "42716",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Traffic volume ratio between directions > 10:1",
+    "source": "nfstream.src2dst_bytes, nfstream.dst2src_bytes",
+    "evidence": {
+      "s2d_bytes": 10718.0,
+      "d2s_bytes": 152881.0
+    }
+  },
+  {
+    "type": "ASYMMETRIC_TRAFFIC",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.27.91.107",
+    "src_port": "45252",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Traffic volume ratio between directions > 10:1",
+    "source": "nfstream.src2dst_bytes, nfstream.dst2src_bytes",
+    "evidence": {
+      "s2d_bytes": 13347.0,
+      "d2s_bytes": 154183.0
+    }
+  },
+  {
+    "type": "ASYMMETRIC_TRAFFIC",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "40.74.135.142",
+    "src_port": "47914",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Traffic volume ratio between directions > 10:1",
+    "source": "nfstream.src2dst_bytes, nfstream.dst2src_bytes",
+    "evidence": {
+      "s2d_bytes": 14285.0,
+      "d2s_bytes": 155900.0
+    }
+  },
+  {
+    "type": "ASYMMETRIC_TRAFFIC",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "40.74.135.142",
+    "src_port": "47746",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Traffic volume ratio between directions > 10:1",
+    "source": "nfstream.src2dst_bytes, nfstream.dst2src_bytes",
+    "evidence": {
+      "s2d_bytes": 13929.0,
+      "d2s_bytes": 211191.0
+    }
+  },
+  {
+    "type": "ASYMMETRIC_TRAFFIC",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.143.83",
+    "src_port": "42934",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Traffic volume ratio between directions > 10:1",
+    "source": "nfstream.src2dst_bytes, nfstream.dst2src_bytes",
+    "evidence": {
+      "s2d_bytes": 12066.0,
+      "d2s_bytes": 163751.0
+    }
+  },
+  {
+    "type": "ASYMMETRIC_TRAFFIC",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.143.83",
+    "src_port": "42846",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Traffic volume ratio between directions > 10:1",
+    "source": "nfstream.src2dst_bytes, nfstream.dst2src_bytes",
+    "evidence": {
+      "s2d_bytes": 35838.0,
+      "d2s_bytes": 479251.0
+    }
+  },
+  {
+    "type": "ASYMMETRIC_TRAFFIC",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.143.83",
+    "src_port": "42986",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Traffic volume ratio between directions > 10:1",
+    "source": "nfstream.src2dst_bytes, nfstream.dst2src_bytes",
+    "evidence": {
+      "s2d_bytes": 86754.0,
+      "d2s_bytes": 1366197.0
+    }
+  },
+  {
+    "type": "SHORT_BURST_FLOW",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.27.91.107",
+    "src_port": "45154",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Duration < 3s and Packets > 5",
+    "source": "nfstream.bidirectional_duration_ms, nfstream.bidirectional_packets",
+    "evidence": {
+      "duration_ms": 116.0,
+      "pkts": 6.0
+    }
+  },
+  {
+    "type": "SHORT_BURST_FLOW",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.27.91.107",
+    "src_port": "45350",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Duration < 3s and Packets > 5",
+    "source": "nfstream.bidirectional_duration_ms, nfstream.bidirectional_packets",
+    "evidence": {
+      "duration_ms": 2917.0,
+      "pkts": 37.0
+    }
+  },
+  {
+    "type": "SHORT_BURST_FLOW",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "40.74.135.142",
+    "src_port": "47684",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Duration < 3s and Packets > 5",
+    "source": "nfstream.bidirectional_duration_ms, nfstream.bidirectional_packets",
+    "evidence": {
+      "duration_ms": 1033.0,
+      "pkts": 37.0
+    }
+  },
+  {
+    "type": "SHORT_BURST_FLOW",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.143.83",
+    "src_port": "42736",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Duration < 3s and Packets > 5",
+    "source": "nfstream.bidirectional_duration_ms, nfstream.bidirectional_packets",
+    "evidence": {
+      "duration_ms": 2354.0,
+      "pkts": 45.0
+    }
+  },
+  {
+    "type": "SHORT_BURST_FLOW",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.143.83",
+    "src_port": "42910",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Duration < 3s and Packets > 5",
+    "source": "nfstream.bidirectional_duration_ms, nfstream.bidirectional_packets",
+    "evidence": {
+      "duration_ms": 2327.0,
+      "pkts": 40.0
+    }
+  },
+  {
+    "type": "SHORT_BURST_FLOW",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.143.83",
+    "src_port": "43110",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Duration < 3s and Packets > 5",
+    "source": "nfstream.bidirectional_duration_ms, nfstream.bidirectional_packets",
+    "evidence": {
+      "duration_ms": 805.0,
+      "pkts": 34.0
+    }
+  },
+  {
+    "type": "SMALL_PAYLOAD",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "44962",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Mean Packet Size < 300 bytes",
+    "source": "nfstream.bidirectional_mean_ps",
+    "evidence": {
+      "mean": 74.0
+    }
+  },
+  {
+    "type": "SMALL_PAYLOAD",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45556",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Mean Packet Size < 300 bytes",
+    "source": "nfstream.bidirectional_mean_ps",
+    "evidence": {
+      "mean": 74.0
+    }
+  },
+  {
+    "type": "SMALL_PAYLOAD",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "119.29.29.29",
+    "src_port": "48127",
+    "dst_port": "53",
+    "protocol": 17,
+    "rule": "Mean Packet Size < 300 bytes",
+    "source": "nfstream.bidirectional_mean_ps",
+    "evidence": {
+      "mean": 142.0
+    }
+  },
+  {
+    "type": "SMALL_PAYLOAD",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "45022",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Mean Packet Size < 300 bytes",
+    "source": "nfstream.bidirectional_mean_ps",
+    "evidence": {
+      "mean": 74.0
+    }
+  },
+  {
+    "type": "SMALL_PAYLOAD",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "40.74.135.142",
+    "src_port": "47958",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Mean Packet Size < 300 bytes",
+    "source": "nfstream.bidirectional_mean_ps",
+    "evidence": {
+      "mean": 216.6538461538
+    }
+  },
+  {
+    "type": "SMALL_PAYLOAD",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45724",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Mean Packet Size < 300 bytes",
+    "source": "nfstream.bidirectional_mean_ps",
+    "evidence": {
+      "mean": 74.0
+    }
+  },
+  {
+    "type": "SMALL_PAYLOAD",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45804",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Mean Packet Size < 300 bytes",
+    "source": "nfstream.bidirectional_mean_ps",
+    "evidence": {
+      "mean": 74.0
+    }
+  },
+  {
+    "type": "SMALL_PAYLOAD",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.143.83",
+    "src_port": "43002",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Mean Packet Size < 300 bytes",
+    "source": "nfstream.bidirectional_mean_ps",
+    "evidence": {
+      "mean": 261.3888888889
+    }
+  },
+  {
+    "type": "SMALL_PAYLOAD",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41440",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Mean Packet Size < 300 bytes",
+    "source": "nfstream.bidirectional_mean_ps",
+    "evidence": {
+      "mean": 74.0
+    }
+  },
+  {
+    "type": "SMALL_PAYLOAD",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41460",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Mean Packet Size < 300 bytes",
+    "source": "nfstream.bidirectional_mean_ps",
+    "evidence": {
+      "mean": 74.0
+    }
+  },
+  {
+    "type": "SMALL_PAYLOAD",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "223.5.5.5",
+    "src_port": "42957",
+    "dst_port": "53",
+    "protocol": 17,
+    "rule": "Mean Packet Size < 300 bytes",
+    "source": "nfstream.bidirectional_mean_ps",
+    "evidence": {
+      "mean": 78.0
+    }
+  },
+  {
+    "type": "SMALL_PAYLOAD",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45448",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Mean Packet Size < 300 bytes",
+    "source": "nfstream.bidirectional_mean_ps",
+    "evidence": {
+      "mean": 74.0
+    }
+  },
+  {
+    "type": "SMALL_PAYLOAD",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41164",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Mean Packet Size < 300 bytes",
+    "source": "nfstream.bidirectional_mean_ps",
+    "evidence": {
+      "mean": 74.0
+    }
+  },
+  {
+    "type": "SMALL_PAYLOAD",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.143.83",
+    "src_port": "42954",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Mean Packet Size < 300 bytes",
+    "source": "nfstream.bidirectional_mean_ps",
+    "evidence": {
+      "mean": 236.347826087
+    }
+  },
+  {
+    "type": "SMALL_PAYLOAD",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45696",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Mean Packet Size < 300 bytes",
+    "source": "nfstream.bidirectional_mean_ps",
+    "evidence": {
+      "mean": 74.0
+    }
+  },
+  {
+    "type": "SMALL_PAYLOAD",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41412",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Mean Packet Size < 300 bytes",
+    "source": "nfstream.bidirectional_mean_ps",
+    "evidence": {
+      "mean": 74.0
+    }
+  },
+  {
+    "type": "SMALL_PAYLOAD",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45760",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Mean Packet Size < 300 bytes",
+    "source": "nfstream.bidirectional_mean_ps",
+    "evidence": {
+      "mean": 74.0
+    }
+  },
+  {
+    "type": "SMALL_PAYLOAD",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41152",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Mean Packet Size < 300 bytes",
+    "source": "nfstream.bidirectional_mean_ps",
+    "evidence": {
+      "mean": 74.0
+    }
+  },
+  {
+    "type": "SMALL_PAYLOAD",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "1.0.0.1",
+    "src_port": "48607",
+    "dst_port": "53",
+    "protocol": 17,
+    "rule": "Mean Packet Size < 300 bytes",
+    "source": "nfstream.bidirectional_mean_ps",
+    "evidence": {
+      "mean": 80.6666666667
+    }
+  },
+  {
+    "type": "SMALL_PAYLOAD",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45684",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Mean Packet Size < 300 bytes",
+    "source": "nfstream.bidirectional_mean_ps",
+    "evidence": {
+      "mean": 74.0
+    }
+  },
+  {
+    "type": "SMALL_PAYLOAD",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.27.91.107",
+    "src_port": "45154",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Mean Packet Size < 300 bytes",
+    "source": "nfstream.bidirectional_mean_ps",
+    "evidence": {
+      "mean": 70.0
+    }
+  },
+  {
+    "type": "SMALL_PAYLOAD",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "45206",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Mean Packet Size < 300 bytes",
+    "source": "nfstream.bidirectional_mean_ps",
+    "evidence": {
+      "mean": 74.0
+    }
+  },
+  {
+    "type": "SMALL_PAYLOAD",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "119.29.29.29",
+    "src_port": "48629",
+    "dst_port": "53",
+    "protocol": 17,
+    "rule": "Mean Packet Size < 300 bytes",
+    "source": "nfstream.bidirectional_mean_ps",
+    "evidence": {
+      "mean": 78.0
+    }
+  },
+  {
+    "type": "SMALL_PAYLOAD",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "44878",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Mean Packet Size < 300 bytes",
+    "source": "nfstream.bidirectional_mean_ps",
+    "evidence": {
+      "mean": 74.0
+    }
+  },
+  {
+    "type": "SMALL_PAYLOAD",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45484",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Mean Packet Size < 300 bytes",
+    "source": "nfstream.bidirectional_mean_ps",
+    "evidence": {
+      "mean": 74.0
+    }
+  },
+  {
+    "type": "SMALL_PAYLOAD",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41030",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Mean Packet Size < 300 bytes",
+    "source": "nfstream.bidirectional_mean_ps",
+    "evidence": {
+      "mean": 74.0
+    }
+  },
+  {
+    "type": "SMALL_PAYLOAD",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "44934",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Mean Packet Size < 300 bytes",
+    "source": "nfstream.bidirectional_mean_ps",
+    "evidence": {
+      "mean": 74.0
+    }
+  },
+  {
+    "type": "SMALL_PAYLOAD",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "44850",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Mean Packet Size < 300 bytes",
+    "source": "nfstream.bidirectional_mean_ps",
+    "evidence": {
+      "mean": 74.0
+    }
+  },
+  {
+    "type": "SMALL_PAYLOAD",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "44861",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Mean Packet Size < 300 bytes",
+    "source": "nfstream.bidirectional_mean_ps",
+    "evidence": {
+      "mean": 74.0
+    }
+  },
+  {
+    "type": "SMALL_PAYLOAD",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "44860",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Mean Packet Size < 300 bytes",
+    "source": "nfstream.bidirectional_mean_ps",
+    "evidence": {
+      "mean": 74.0
+    }
+  },
+  {
+    "type": "SMALL_PAYLOAD",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41156",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Mean Packet Size < 300 bytes",
+    "source": "nfstream.bidirectional_mean_ps",
+    "evidence": {
+      "mean": 74.0
+    }
+  },
+  {
+    "type": "SMALL_PAYLOAD",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "8.8.4.4",
+    "src_port": "46107",
+    "dst_port": "53",
+    "protocol": 17,
+    "rule": "Mean Packet Size < 300 bytes",
+    "source": "nfstream.bidirectional_mean_ps",
+    "evidence": {
+      "mean": 86.0
+    }
+  },
+  {
+    "type": "SMALL_PAYLOAD",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41200",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Mean Packet Size < 300 bytes",
+    "source": "nfstream.bidirectional_mean_ps",
+    "evidence": {
+      "mean": 74.0
+    }
+  },
+  {
+    "type": "SMALL_PAYLOAD",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41020",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Mean Packet Size < 300 bytes",
+    "source": "nfstream.bidirectional_mean_ps",
+    "evidence": {
+      "mean": 74.0
+    }
+  },
+  {
+    "type": "SMALL_PAYLOAD",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45438",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Mean Packet Size < 300 bytes",
+    "source": "nfstream.bidirectional_mean_ps",
+    "evidence": {
+      "mean": 74.0
+    }
+  },
+  {
+    "type": "SMALL_PAYLOAD",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45596",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Mean Packet Size < 300 bytes",
+    "source": "nfstream.bidirectional_mean_ps",
+    "evidence": {
+      "mean": 74.0
+    }
+  },
+  {
+    "type": "SMALL_PAYLOAD",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41184",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Mean Packet Size < 300 bytes",
+    "source": "nfstream.bidirectional_mean_ps",
+    "evidence": {
+      "mean": 74.0
+    }
+  },
+  {
+    "type": "SMALL_PAYLOAD",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "45036",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Mean Packet Size < 300 bytes",
+    "source": "nfstream.bidirectional_mean_ps",
+    "evidence": {
+      "mean": 74.0
+    }
+  },
+  {
+    "type": "SMALL_PAYLOAD",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "44890",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Mean Packet Size < 300 bytes",
+    "source": "nfstream.bidirectional_mean_ps",
+    "evidence": {
+      "mean": 74.0
+    }
+  },
+  {
+    "type": "SMALL_PAYLOAD",
+    "src_ip": "40.74.135.142",
+    "dst_ip": "192.168.2.3",
+    "src_port": "443",
+    "dst_port": "47656",
+    "protocol": 6,
+    "rule": "Mean Packet Size < 300 bytes",
+    "source": "nfstream.bidirectional_mean_ps",
+    "evidence": {
+      "mean": 276.2692307692
+    }
+  },
+  {
+    "type": "SMALL_PAYLOAD",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "45046",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Mean Packet Size < 300 bytes",
+    "source": "nfstream.bidirectional_mean_ps",
+    "evidence": {
+      "mean": 74.0
+    }
+  },
+  {
+    "type": "SMALL_PAYLOAD",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45444",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Mean Packet Size < 300 bytes",
+    "source": "nfstream.bidirectional_mean_ps",
+    "evidence": {
+      "mean": 74.0
+    }
+  },
+  {
+    "type": "SMALL_PAYLOAD",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "223.5.5.5",
+    "src_port": "39437",
+    "dst_port": "53",
+    "protocol": 17,
+    "rule": "Mean Packet Size < 300 bytes",
+    "source": "nfstream.bidirectional_mean_ps",
+    "evidence": {
+      "mean": 78.0
+    }
+  },
+  {
+    "type": "SMALL_PAYLOAD",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45428",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Mean Packet Size < 300 bytes",
+    "source": "nfstream.bidirectional_mean_ps",
+    "evidence": {
+      "mean": 74.0
+    }
+  },
+  {
+    "type": "SMALL_PAYLOAD",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "40.74.135.142",
+    "src_port": "47962",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Mean Packet Size < 300 bytes",
+    "source": "nfstream.bidirectional_mean_ps",
+    "evidence": {
+      "mean": 273.3076923077
+    }
+  },
+  {
+    "type": "SMALL_PAYLOAD",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "44820",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Mean Packet Size < 300 bytes",
+    "source": "nfstream.bidirectional_mean_ps",
+    "evidence": {
+      "mean": 74.0
+    }
+  },
+  {
+    "type": "SMALL_PAYLOAD",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "40.74.135.142",
+    "src_port": "47930",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Mean Packet Size < 300 bytes",
+    "source": "nfstream.bidirectional_mean_ps",
+    "evidence": {
+      "mean": 222.5357142857
+    }
+  },
+  {
+    "type": "SMALL_PAYLOAD",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.143.83",
+    "src_port": "42978",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Mean Packet Size < 300 bytes",
+    "source": "nfstream.bidirectional_mean_ps",
+    "evidence": {
+      "mean": 266.6363636364
+    }
+  },
+  {
+    "type": "SMALL_PAYLOAD",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "40.74.135.142",
+    "src_port": "47950",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Mean Packet Size < 300 bytes",
+    "source": "nfstream.bidirectional_mean_ps",
+    "evidence": {
+      "mean": 256.8260869565
+    }
+  },
+  {
+    "type": "SMALL_PAYLOAD",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45608",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Mean Packet Size < 300 bytes",
+    "source": "nfstream.bidirectional_mean_ps",
+    "evidence": {
+      "mean": 74.0
+    }
+  },
+  {
+    "type": "SMALL_PAYLOAD",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.27.91.107",
+    "src_port": "45476",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Mean Packet Size < 300 bytes",
+    "source": "nfstream.bidirectional_mean_ps",
+    "evidence": {
+      "mean": 228.9166666667
+    }
+  },
+  {
+    "type": "SMALL_PAYLOAD",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "45042",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Mean Packet Size < 300 bytes",
+    "source": "nfstream.bidirectional_mean_ps",
+    "evidence": {
+      "mean": 74.0
+    }
+  },
+  {
+    "type": "SMALL_PAYLOAD",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.143.83",
+    "src_port": "42826",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Mean Packet Size < 300 bytes",
+    "source": "nfstream.bidirectional_mean_ps",
+    "evidence": {
+      "mean": 250.8095238095
+    }
+  },
+  {
+    "type": "SMALL_PAYLOAD",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "44866",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Mean Packet Size < 300 bytes",
+    "source": "nfstream.bidirectional_mean_ps",
+    "evidence": {
+      "mean": 74.0
+    }
+  },
+  {
+    "type": "SMALL_PAYLOAD",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41424",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Mean Packet Size < 300 bytes",
+    "source": "nfstream.bidirectional_mean_ps",
+    "evidence": {
+      "mean": 74.0
+    }
+  },
+  {
+    "type": "SMALL_PAYLOAD",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41370",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Mean Packet Size < 300 bytes",
+    "source": "nfstream.bidirectional_mean_ps",
+    "evidence": {
+      "mean": 74.0
+    }
+  },
+  {
+    "type": "SMALL_PAYLOAD",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "44948",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Mean Packet Size < 300 bytes",
+    "source": "nfstream.bidirectional_mean_ps",
+    "evidence": {
+      "mean": 74.0
+    }
+  },
+  {
+    "type": "SMALL_PAYLOAD",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45860",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Mean Packet Size < 300 bytes",
+    "source": "nfstream.bidirectional_mean_ps",
+    "evidence": {
+      "mean": 74.0
+    }
+  },
+  {
+    "type": "SMALL_PAYLOAD",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.27.91.107",
+    "src_port": "45396",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Mean Packet Size < 300 bytes",
+    "source": "nfstream.bidirectional_mean_ps",
+    "evidence": {
+      "mean": 296.9534883721
+    }
+  },
+  {
+    "type": "SMALL_PAYLOAD",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45856",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Mean Packet Size < 300 bytes",
+    "source": "nfstream.bidirectional_mean_ps",
+    "evidence": {
+      "mean": 74.0
+    }
+  },
+  {
+    "type": "SMALL_PAYLOAD",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45520",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Mean Packet Size < 300 bytes",
+    "source": "nfstream.bidirectional_mean_ps",
+    "evidence": {
+      "mean": 74.0
+    }
+  },
+  {
+    "type": "SMALL_PAYLOAD",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41420",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Mean Packet Size < 300 bytes",
+    "source": "nfstream.bidirectional_mean_ps",
+    "evidence": {
+      "mean": 74.0
+    }
+  },
+  {
+    "type": "SMALL_PAYLOAD",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "40.74.135.142",
+    "src_port": "47968",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Mean Packet Size < 300 bytes",
+    "source": "nfstream.bidirectional_mean_ps",
+    "evidence": {
+      "mean": 222.56
+    }
+  },
+  {
+    "type": "SMALL_PAYLOAD",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "45298",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Mean Packet Size < 300 bytes",
+    "source": "nfstream.bidirectional_mean_ps",
+    "evidence": {
+      "mean": 74.0
+    }
+  },
+  {
+    "type": "SMALL_PAYLOAD",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41432",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Mean Packet Size < 300 bytes",
+    "source": "nfstream.bidirectional_mean_ps",
+    "evidence": {
+      "mean": 74.0
+    }
+  },
+  {
+    "type": "SMALL_PAYLOAD",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "45310",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Mean Packet Size < 300 bytes",
+    "source": "nfstream.bidirectional_mean_ps",
+    "evidence": {
+      "mean": 74.0
+    }
+  },
+  {
+    "type": "SMALL_PAYLOAD",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "45010",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Mean Packet Size < 300 bytes",
+    "source": "nfstream.bidirectional_mean_ps",
+    "evidence": {
+      "mean": 74.0
+    }
+  },
+  {
+    "type": "SMALL_PAYLOAD",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "40.74.135.142",
+    "src_port": "47638",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Mean Packet Size < 300 bytes",
+    "source": "nfstream.bidirectional_mean_ps",
+    "evidence": {
+      "mean": 70.8
+    }
+  },
+  {
+    "type": "SMALL_PAYLOAD",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "1.0.0.1",
+    "src_port": "43404",
+    "dst_port": "53",
+    "protocol": 17,
+    "rule": "Mean Packet Size < 300 bytes",
+    "source": "nfstream.bidirectional_mean_ps",
+    "evidence": {
+      "mean": 142.0
+    }
+  },
+  {
+    "type": "SMALL_PAYLOAD",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "45294",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Mean Packet Size < 300 bytes",
+    "source": "nfstream.bidirectional_mean_ps",
+    "evidence": {
+      "mean": 74.0
+    }
+  },
+  {
+    "type": "SMALL_PAYLOAD",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41118",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Mean Packet Size < 300 bytes",
+    "source": "nfstream.bidirectional_mean_ps",
+    "evidence": {
+      "mean": 74.0
+    }
+  },
+  {
+    "type": "SMALL_PAYLOAD",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41416",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Mean Packet Size < 300 bytes",
+    "source": "nfstream.bidirectional_mean_ps",
+    "evidence": {
+      "mean": 74.0
+    }
+  },
+  {
+    "type": "SMALL_PAYLOAD",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45816",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Mean Packet Size < 300 bytes",
+    "source": "nfstream.bidirectional_mean_ps",
+    "evidence": {
+      "mean": 74.0
+    }
+  },
+  {
+    "type": "SMALL_PAYLOAD",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41240",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Mean Packet Size < 300 bytes",
+    "source": "nfstream.bidirectional_mean_ps",
+    "evidence": {
+      "mean": 74.0
+    }
+  },
+  {
+    "type": "SMALL_PAYLOAD",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "45306",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Mean Packet Size < 300 bytes",
+    "source": "nfstream.bidirectional_mean_ps",
+    "evidence": {
+      "mean": 74.0
+    }
+  },
+  {
+    "type": "SMALL_PAYLOAD",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "8.8.4.4",
+    "src_port": "38674",
+    "dst_port": "53",
+    "protocol": 17,
+    "rule": "Mean Packet Size < 300 bytes",
+    "source": "nfstream.bidirectional_mean_ps",
+    "evidence": {
+      "mean": 142.0
+    }
+  },
+  {
+    "type": "SMALL_PAYLOAD",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45532",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Mean Packet Size < 300 bytes",
+    "source": "nfstream.bidirectional_mean_ps",
+    "evidence": {
+      "mean": 74.0
+    }
+  },
+  {
+    "type": "SMALL_PAYLOAD",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "45290",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Mean Packet Size < 300 bytes",
+    "source": "nfstream.bidirectional_mean_ps",
+    "evidence": {
+      "mean": 74.0
+    }
+  },
+  {
+    "type": "SMALL_PAYLOAD",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "45282",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Mean Packet Size < 300 bytes",
+    "source": "nfstream.bidirectional_mean_ps",
+    "evidence": {
+      "mean": 74.0
+    }
+  },
+  {
+    "type": "SMALL_PAYLOAD",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41256",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Mean Packet Size < 300 bytes",
+    "source": "nfstream.bidirectional_mean_ps",
+    "evidence": {
+      "mean": 74.0
+    }
+  },
+  {
+    "type": "SMALL_PAYLOAD",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.27.91.107",
+    "src_port": "45520",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Mean Packet Size < 300 bytes",
+    "source": "nfstream.bidirectional_mean_ps",
+    "evidence": {
+      "mean": 218.5862068966
+    }
+  },
+  {
+    "type": "SMALL_PAYLOAD",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "40.74.135.142",
+    "src_port": "47944",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Mean Packet Size < 300 bytes",
+    "source": "nfstream.bidirectional_mean_ps",
+    "evidence": {
+      "mean": 241.44
+    }
+  },
+  {
+    "type": "SMALL_PAYLOAD",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.27.91.107",
+    "src_port": "45504",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Mean Packet Size < 300 bytes",
+    "source": "nfstream.bidirectional_mean_ps",
+    "evidence": {
+      "mean": 222.5714285714
+    }
+  },
+  {
+    "type": "SMALL_PAYLOAD",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.27.91.107",
+    "src_port": "45500",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Mean Packet Size < 300 bytes",
+    "source": "nfstream.bidirectional_mean_ps",
+    "evidence": {
+      "mean": 201.9310344828
+    }
+  },
+  {
+    "type": "SMALL_PAYLOAD",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45734",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Mean Packet Size < 300 bytes",
+    "source": "nfstream.bidirectional_mean_ps",
+    "evidence": {
+      "mean": 74.0
+    }
+  },
+  {
+    "type": "SMALL_PAYLOAD",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41384",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Mean Packet Size < 300 bytes",
+    "source": "nfstream.bidirectional_mean_ps",
+    "evidence": {
+      "mean": 74.0
+    }
+  },
+  {
+    "type": "SMALL_PAYLOAD",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41368",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Mean Packet Size < 300 bytes",
+    "source": "nfstream.bidirectional_mean_ps",
+    "evidence": {
+      "mean": 74.0
+    }
+  },
+  {
+    "type": "SMALL_PAYLOAD",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.143.83",
+    "src_port": "43038",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Mean Packet Size < 300 bytes",
+    "source": "nfstream.bidirectional_mean_ps",
+    "evidence": {
+      "mean": 288.6666666667
+    }
+  },
+  {
+    "type": "SMALL_PAYLOAD",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41428",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Mean Packet Size < 300 bytes",
+    "source": "nfstream.bidirectional_mean_ps",
+    "evidence": {
+      "mean": 74.0
+    }
+  },
+  {
+    "type": "SMALL_PAYLOAD",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.143.83",
+    "src_port": "43094",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Mean Packet Size < 300 bytes",
+    "source": "nfstream.bidirectional_mean_ps",
+    "evidence": {
+      "mean": 293.2391304348
+    }
+  },
+  {
+    "type": "FIXED_PACKET_SIZE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "44962",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Packet Size Stddev < 10",
+    "source": "nfstream.bidirectional_stddev_ps",
+    "evidence": {
+      "stddev": 0.0
+    }
+  },
+  {
+    "type": "FIXED_PACKET_SIZE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45556",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Packet Size Stddev < 10",
+    "source": "nfstream.bidirectional_stddev_ps",
+    "evidence": {
+      "stddev": 0.0
+    }
+  },
+  {
+    "type": "FIXED_PACKET_SIZE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "45022",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Packet Size Stddev < 10",
+    "source": "nfstream.bidirectional_stddev_ps",
+    "evidence": {
+      "stddev": 0.0
+    }
+  },
+  {
+    "type": "FIXED_PACKET_SIZE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45724",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Packet Size Stddev < 10",
+    "source": "nfstream.bidirectional_stddev_ps",
+    "evidence": {
+      "stddev": 0.0
+    }
+  },
+  {
+    "type": "FIXED_PACKET_SIZE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45804",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Packet Size Stddev < 10",
+    "source": "nfstream.bidirectional_stddev_ps",
+    "evidence": {
+      "stddev": 0.0
+    }
+  },
+  {
+    "type": "FIXED_PACKET_SIZE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41440",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Packet Size Stddev < 10",
+    "source": "nfstream.bidirectional_stddev_ps",
+    "evidence": {
+      "stddev": 0.0
+    }
+  },
+  {
+    "type": "FIXED_PACKET_SIZE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41460",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Packet Size Stddev < 10",
+    "source": "nfstream.bidirectional_stddev_ps",
+    "evidence": {
+      "stddev": 0.0
+    }
+  },
+  {
+    "type": "FIXED_PACKET_SIZE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45448",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Packet Size Stddev < 10",
+    "source": "nfstream.bidirectional_stddev_ps",
+    "evidence": {
+      "stddev": 0.0
+    }
+  },
+  {
+    "type": "FIXED_PACKET_SIZE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41164",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Packet Size Stddev < 10",
+    "source": "nfstream.bidirectional_stddev_ps",
+    "evidence": {
+      "stddev": 0.0
+    }
+  },
+  {
+    "type": "FIXED_PACKET_SIZE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45696",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Packet Size Stddev < 10",
+    "source": "nfstream.bidirectional_stddev_ps",
+    "evidence": {
+      "stddev": 0.0
+    }
+  },
+  {
+    "type": "FIXED_PACKET_SIZE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41412",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Packet Size Stddev < 10",
+    "source": "nfstream.bidirectional_stddev_ps",
+    "evidence": {
+      "stddev": 0.0
+    }
+  },
+  {
+    "type": "FIXED_PACKET_SIZE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45760",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Packet Size Stddev < 10",
+    "source": "nfstream.bidirectional_stddev_ps",
+    "evidence": {
+      "stddev": 0.0
+    }
+  },
+  {
+    "type": "FIXED_PACKET_SIZE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41152",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Packet Size Stddev < 10",
+    "source": "nfstream.bidirectional_stddev_ps",
+    "evidence": {
+      "stddev": 0.0
+    }
+  },
+  {
+    "type": "FIXED_PACKET_SIZE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "1.0.0.1",
+    "src_port": "48607",
+    "dst_port": "53",
+    "protocol": 17,
+    "rule": "Packet Size Stddev < 10",
+    "source": "nfstream.bidirectional_stddev_ps",
+    "evidence": {
+      "stddev": 9.237604307
+    }
+  },
+  {
+    "type": "FIXED_PACKET_SIZE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45684",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Packet Size Stddev < 10",
+    "source": "nfstream.bidirectional_stddev_ps",
+    "evidence": {
+      "stddev": 0.0
+    }
+  },
+  {
+    "type": "FIXED_PACKET_SIZE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.27.91.107",
+    "src_port": "45154",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Packet Size Stddev < 10",
+    "source": "nfstream.bidirectional_stddev_ps",
+    "evidence": {
+      "stddev": 9.7979589711
+    }
+  },
+  {
+    "type": "FIXED_PACKET_SIZE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "45206",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Packet Size Stddev < 10",
+    "source": "nfstream.bidirectional_stddev_ps",
+    "evidence": {
+      "stddev": 0.0
+    }
+  },
+  {
+    "type": "FIXED_PACKET_SIZE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "44878",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Packet Size Stddev < 10",
+    "source": "nfstream.bidirectional_stddev_ps",
+    "evidence": {
+      "stddev": 0.0
+    }
+  },
+  {
+    "type": "FIXED_PACKET_SIZE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45484",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Packet Size Stddev < 10",
+    "source": "nfstream.bidirectional_stddev_ps",
+    "evidence": {
+      "stddev": 0.0
+    }
+  },
+  {
+    "type": "FIXED_PACKET_SIZE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41030",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Packet Size Stddev < 10",
+    "source": "nfstream.bidirectional_stddev_ps",
+    "evidence": {
+      "stddev": 0.0
+    }
+  },
+  {
+    "type": "FIXED_PACKET_SIZE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "44934",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Packet Size Stddev < 10",
+    "source": "nfstream.bidirectional_stddev_ps",
+    "evidence": {
+      "stddev": 0.0
+    }
+  },
+  {
+    "type": "FIXED_PACKET_SIZE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "44850",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Packet Size Stddev < 10",
+    "source": "nfstream.bidirectional_stddev_ps",
+    "evidence": {
+      "stddev": 0.0
+    }
+  },
+  {
+    "type": "FIXED_PACKET_SIZE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "44861",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Packet Size Stddev < 10",
+    "source": "nfstream.bidirectional_stddev_ps",
+    "evidence": {
+      "stddev": 0.0
+    }
+  },
+  {
+    "type": "FIXED_PACKET_SIZE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "44860",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Packet Size Stddev < 10",
+    "source": "nfstream.bidirectional_stddev_ps",
+    "evidence": {
+      "stddev": 0.0
+    }
+  },
+  {
+    "type": "FIXED_PACKET_SIZE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41156",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Packet Size Stddev < 10",
+    "source": "nfstream.bidirectional_stddev_ps",
+    "evidence": {
+      "stddev": 0.0
+    }
+  },
+  {
+    "type": "FIXED_PACKET_SIZE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41200",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Packet Size Stddev < 10",
+    "source": "nfstream.bidirectional_stddev_ps",
+    "evidence": {
+      "stddev": 0.0
+    }
+  },
+  {
+    "type": "FIXED_PACKET_SIZE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41020",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Packet Size Stddev < 10",
+    "source": "nfstream.bidirectional_stddev_ps",
+    "evidence": {
+      "stddev": 0.0
+    }
+  },
+  {
+    "type": "FIXED_PACKET_SIZE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45438",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Packet Size Stddev < 10",
+    "source": "nfstream.bidirectional_stddev_ps",
+    "evidence": {
+      "stddev": 0.0
+    }
+  },
+  {
+    "type": "FIXED_PACKET_SIZE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45596",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Packet Size Stddev < 10",
+    "source": "nfstream.bidirectional_stddev_ps",
+    "evidence": {
+      "stddev": 0.0
+    }
+  },
+  {
+    "type": "FIXED_PACKET_SIZE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41184",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Packet Size Stddev < 10",
+    "source": "nfstream.bidirectional_stddev_ps",
+    "evidence": {
+      "stddev": 0.0
+    }
+  },
+  {
+    "type": "FIXED_PACKET_SIZE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "45036",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Packet Size Stddev < 10",
+    "source": "nfstream.bidirectional_stddev_ps",
+    "evidence": {
+      "stddev": 0.0
+    }
+  },
+  {
+    "type": "FIXED_PACKET_SIZE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "44890",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Packet Size Stddev < 10",
+    "source": "nfstream.bidirectional_stddev_ps",
+    "evidence": {
+      "stddev": 0.0
+    }
+  },
+  {
+    "type": "FIXED_PACKET_SIZE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "45046",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Packet Size Stddev < 10",
+    "source": "nfstream.bidirectional_stddev_ps",
+    "evidence": {
+      "stddev": 0.0
+    }
+  },
+  {
+    "type": "FIXED_PACKET_SIZE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45444",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Packet Size Stddev < 10",
+    "source": "nfstream.bidirectional_stddev_ps",
+    "evidence": {
+      "stddev": 0.0
+    }
+  },
+  {
+    "type": "FIXED_PACKET_SIZE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45428",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Packet Size Stddev < 10",
+    "source": "nfstream.bidirectional_stddev_ps",
+    "evidence": {
+      "stddev": 0.0
+    }
+  },
+  {
+    "type": "FIXED_PACKET_SIZE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "44820",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Packet Size Stddev < 10",
+    "source": "nfstream.bidirectional_stddev_ps",
+    "evidence": {
+      "stddev": 0.0
+    }
+  },
+  {
+    "type": "FIXED_PACKET_SIZE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45608",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Packet Size Stddev < 10",
+    "source": "nfstream.bidirectional_stddev_ps",
+    "evidence": {
+      "stddev": 0.0
+    }
+  },
+  {
+    "type": "FIXED_PACKET_SIZE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "45042",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Packet Size Stddev < 10",
+    "source": "nfstream.bidirectional_stddev_ps",
+    "evidence": {
+      "stddev": 0.0
+    }
+  },
+  {
+    "type": "FIXED_PACKET_SIZE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "44866",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Packet Size Stddev < 10",
+    "source": "nfstream.bidirectional_stddev_ps",
+    "evidence": {
+      "stddev": 0.0
+    }
+  },
+  {
+    "type": "FIXED_PACKET_SIZE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41424",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Packet Size Stddev < 10",
+    "source": "nfstream.bidirectional_stddev_ps",
+    "evidence": {
+      "stddev": 0.0
+    }
+  },
+  {
+    "type": "FIXED_PACKET_SIZE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41370",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Packet Size Stddev < 10",
+    "source": "nfstream.bidirectional_stddev_ps",
+    "evidence": {
+      "stddev": 0.0
+    }
+  },
+  {
+    "type": "FIXED_PACKET_SIZE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "44948",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Packet Size Stddev < 10",
+    "source": "nfstream.bidirectional_stddev_ps",
+    "evidence": {
+      "stddev": 0.0
+    }
+  },
+  {
+    "type": "FIXED_PACKET_SIZE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45860",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Packet Size Stddev < 10",
+    "source": "nfstream.bidirectional_stddev_ps",
+    "evidence": {
+      "stddev": 0.0
+    }
+  },
+  {
+    "type": "FIXED_PACKET_SIZE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45856",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Packet Size Stddev < 10",
+    "source": "nfstream.bidirectional_stddev_ps",
+    "evidence": {
+      "stddev": 0.0
+    }
+  },
+  {
+    "type": "FIXED_PACKET_SIZE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45520",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Packet Size Stddev < 10",
+    "source": "nfstream.bidirectional_stddev_ps",
+    "evidence": {
+      "stddev": 0.0
+    }
+  },
+  {
+    "type": "FIXED_PACKET_SIZE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41420",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Packet Size Stddev < 10",
+    "source": "nfstream.bidirectional_stddev_ps",
+    "evidence": {
+      "stddev": 0.0
+    }
+  },
+  {
+    "type": "FIXED_PACKET_SIZE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "45298",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Packet Size Stddev < 10",
+    "source": "nfstream.bidirectional_stddev_ps",
+    "evidence": {
+      "stddev": 0.0
+    }
+  },
+  {
+    "type": "FIXED_PACKET_SIZE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41432",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Packet Size Stddev < 10",
+    "source": "nfstream.bidirectional_stddev_ps",
+    "evidence": {
+      "stddev": 0.0
+    }
+  },
+  {
+    "type": "FIXED_PACKET_SIZE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "45310",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Packet Size Stddev < 10",
+    "source": "nfstream.bidirectional_stddev_ps",
+    "evidence": {
+      "stddev": 0.0
+    }
+  },
+  {
+    "type": "FIXED_PACKET_SIZE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "45010",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Packet Size Stddev < 10",
+    "source": "nfstream.bidirectional_stddev_ps",
+    "evidence": {
+      "stddev": 0.0
+    }
+  },
+  {
+    "type": "FIXED_PACKET_SIZE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "45294",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Packet Size Stddev < 10",
+    "source": "nfstream.bidirectional_stddev_ps",
+    "evidence": {
+      "stddev": 0.0
+    }
+  },
+  {
+    "type": "FIXED_PACKET_SIZE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41118",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Packet Size Stddev < 10",
+    "source": "nfstream.bidirectional_stddev_ps",
+    "evidence": {
+      "stddev": 0.0
+    }
+  },
+  {
+    "type": "FIXED_PACKET_SIZE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41416",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Packet Size Stddev < 10",
+    "source": "nfstream.bidirectional_stddev_ps",
+    "evidence": {
+      "stddev": 0.0
+    }
+  },
+  {
+    "type": "FIXED_PACKET_SIZE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45816",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Packet Size Stddev < 10",
+    "source": "nfstream.bidirectional_stddev_ps",
+    "evidence": {
+      "stddev": 0.0
+    }
+  },
+  {
+    "type": "FIXED_PACKET_SIZE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41240",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Packet Size Stddev < 10",
+    "source": "nfstream.bidirectional_stddev_ps",
+    "evidence": {
+      "stddev": 0.0
+    }
+  },
+  {
+    "type": "FIXED_PACKET_SIZE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "45306",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Packet Size Stddev < 10",
+    "source": "nfstream.bidirectional_stddev_ps",
+    "evidence": {
+      "stddev": 0.0
+    }
+  },
+  {
+    "type": "FIXED_PACKET_SIZE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45532",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Packet Size Stddev < 10",
+    "source": "nfstream.bidirectional_stddev_ps",
+    "evidence": {
+      "stddev": 0.0
+    }
+  },
+  {
+    "type": "FIXED_PACKET_SIZE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "45290",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Packet Size Stddev < 10",
+    "source": "nfstream.bidirectional_stddev_ps",
+    "evidence": {
+      "stddev": 0.0
+    }
+  },
+  {
+    "type": "FIXED_PACKET_SIZE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "45282",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Packet Size Stddev < 10",
+    "source": "nfstream.bidirectional_stddev_ps",
+    "evidence": {
+      "stddev": 0.0
+    }
+  },
+  {
+    "type": "FIXED_PACKET_SIZE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41256",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Packet Size Stddev < 10",
+    "source": "nfstream.bidirectional_stddev_ps",
+    "evidence": {
+      "stddev": 0.0
+    }
+  },
+  {
+    "type": "FIXED_PACKET_SIZE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45734",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Packet Size Stddev < 10",
+    "source": "nfstream.bidirectional_stddev_ps",
+    "evidence": {
+      "stddev": 0.0
+    }
+  },
+  {
+    "type": "FIXED_PACKET_SIZE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41384",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Packet Size Stddev < 10",
+    "source": "nfstream.bidirectional_stddev_ps",
+    "evidence": {
+      "stddev": 0.0
+    }
+  },
+  {
+    "type": "FIXED_PACKET_SIZE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41368",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Packet Size Stddev < 10",
+    "source": "nfstream.bidirectional_stddev_ps",
+    "evidence": {
+      "stddev": 0.0
+    }
+  },
+  {
+    "type": "FIXED_PACKET_SIZE",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41428",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Packet Size Stddev < 10",
+    "source": "nfstream.bidirectional_stddev_ps",
+    "evidence": {
+      "stddev": 0.0
+    }
+  },
+  {
+    "type": "PROTOCOL_MISMATCH",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "44962",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Protocol is Guessed",
+    "source": "nfstream.application_is_guessed",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "PROTOCOL_MISMATCH",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45556",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Protocol is Guessed",
+    "source": "nfstream.application_is_guessed",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "PROTOCOL_MISMATCH",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "45022",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Protocol is Guessed",
+    "source": "nfstream.application_is_guessed",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "PROTOCOL_MISMATCH",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45724",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Protocol is Guessed",
+    "source": "nfstream.application_is_guessed",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "PROTOCOL_MISMATCH",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45804",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Protocol is Guessed",
+    "source": "nfstream.application_is_guessed",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "PROTOCOL_MISMATCH",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41440",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Protocol is Guessed",
+    "source": "nfstream.application_is_guessed",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "PROTOCOL_MISMATCH",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41460",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Protocol is Guessed",
+    "source": "nfstream.application_is_guessed",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "PROTOCOL_MISMATCH",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45448",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Protocol is Guessed",
+    "source": "nfstream.application_is_guessed",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "PROTOCOL_MISMATCH",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41164",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Protocol is Guessed",
+    "source": "nfstream.application_is_guessed",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "PROTOCOL_MISMATCH",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45696",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Protocol is Guessed",
+    "source": "nfstream.application_is_guessed",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "PROTOCOL_MISMATCH",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41412",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Protocol is Guessed",
+    "source": "nfstream.application_is_guessed",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "PROTOCOL_MISMATCH",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45760",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Protocol is Guessed",
+    "source": "nfstream.application_is_guessed",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "PROTOCOL_MISMATCH",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41152",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Protocol is Guessed",
+    "source": "nfstream.application_is_guessed",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "PROTOCOL_MISMATCH",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45684",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Protocol is Guessed",
+    "source": "nfstream.application_is_guessed",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "PROTOCOL_MISMATCH",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "45206",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Protocol is Guessed",
+    "source": "nfstream.application_is_guessed",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "PROTOCOL_MISMATCH",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "44878",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Protocol is Guessed",
+    "source": "nfstream.application_is_guessed",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "PROTOCOL_MISMATCH",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45484",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Protocol is Guessed",
+    "source": "nfstream.application_is_guessed",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "PROTOCOL_MISMATCH",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41030",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Protocol is Guessed",
+    "source": "nfstream.application_is_guessed",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "PROTOCOL_MISMATCH",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "44934",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Protocol is Guessed",
+    "source": "nfstream.application_is_guessed",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "PROTOCOL_MISMATCH",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "44850",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Protocol is Guessed",
+    "source": "nfstream.application_is_guessed",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "PROTOCOL_MISMATCH",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "44861",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Protocol is Guessed",
+    "source": "nfstream.application_is_guessed",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "PROTOCOL_MISMATCH",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "44860",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Protocol is Guessed",
+    "source": "nfstream.application_is_guessed",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "PROTOCOL_MISMATCH",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41156",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Protocol is Guessed",
+    "source": "nfstream.application_is_guessed",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "PROTOCOL_MISMATCH",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41200",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Protocol is Guessed",
+    "source": "nfstream.application_is_guessed",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "PROTOCOL_MISMATCH",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41020",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Protocol is Guessed",
+    "source": "nfstream.application_is_guessed",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "PROTOCOL_MISMATCH",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45438",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Protocol is Guessed",
+    "source": "nfstream.application_is_guessed",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "PROTOCOL_MISMATCH",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45596",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Protocol is Guessed",
+    "source": "nfstream.application_is_guessed",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "PROTOCOL_MISMATCH",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41184",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Protocol is Guessed",
+    "source": "nfstream.application_is_guessed",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "PROTOCOL_MISMATCH",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "45036",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Protocol is Guessed",
+    "source": "nfstream.application_is_guessed",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "PROTOCOL_MISMATCH",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "44890",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Protocol is Guessed",
+    "source": "nfstream.application_is_guessed",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "PROTOCOL_MISMATCH",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "45046",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Protocol is Guessed",
+    "source": "nfstream.application_is_guessed",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "PROTOCOL_MISMATCH",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45444",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Protocol is Guessed",
+    "source": "nfstream.application_is_guessed",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "PROTOCOL_MISMATCH",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45428",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Protocol is Guessed",
+    "source": "nfstream.application_is_guessed",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "PROTOCOL_MISMATCH",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "44820",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Protocol is Guessed",
+    "source": "nfstream.application_is_guessed",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "PROTOCOL_MISMATCH",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45608",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Protocol is Guessed",
+    "source": "nfstream.application_is_guessed",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "PROTOCOL_MISMATCH",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "45042",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Protocol is Guessed",
+    "source": "nfstream.application_is_guessed",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "PROTOCOL_MISMATCH",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "44866",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Protocol is Guessed",
+    "source": "nfstream.application_is_guessed",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "PROTOCOL_MISMATCH",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41424",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Protocol is Guessed",
+    "source": "nfstream.application_is_guessed",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "PROTOCOL_MISMATCH",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41370",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Protocol is Guessed",
+    "source": "nfstream.application_is_guessed",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "PROTOCOL_MISMATCH",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "44948",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Protocol is Guessed",
+    "source": "nfstream.application_is_guessed",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "PROTOCOL_MISMATCH",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45860",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Protocol is Guessed",
+    "source": "nfstream.application_is_guessed",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "PROTOCOL_MISMATCH",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45856",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Protocol is Guessed",
+    "source": "nfstream.application_is_guessed",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "PROTOCOL_MISMATCH",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45520",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Protocol is Guessed",
+    "source": "nfstream.application_is_guessed",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "PROTOCOL_MISMATCH",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41420",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Protocol is Guessed",
+    "source": "nfstream.application_is_guessed",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "PROTOCOL_MISMATCH",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "45298",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Protocol is Guessed",
+    "source": "nfstream.application_is_guessed",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "PROTOCOL_MISMATCH",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41432",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Protocol is Guessed",
+    "source": "nfstream.application_is_guessed",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "PROTOCOL_MISMATCH",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "45310",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Protocol is Guessed",
+    "source": "nfstream.application_is_guessed",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "PROTOCOL_MISMATCH",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "45010",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Protocol is Guessed",
+    "source": "nfstream.application_is_guessed",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "PROTOCOL_MISMATCH",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "45294",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Protocol is Guessed",
+    "source": "nfstream.application_is_guessed",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "PROTOCOL_MISMATCH",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41118",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Protocol is Guessed",
+    "source": "nfstream.application_is_guessed",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "PROTOCOL_MISMATCH",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41416",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Protocol is Guessed",
+    "source": "nfstream.application_is_guessed",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "PROTOCOL_MISMATCH",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45816",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Protocol is Guessed",
+    "source": "nfstream.application_is_guessed",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "PROTOCOL_MISMATCH",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41240",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Protocol is Guessed",
+    "source": "nfstream.application_is_guessed",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "PROTOCOL_MISMATCH",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "45306",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Protocol is Guessed",
+    "source": "nfstream.application_is_guessed",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "PROTOCOL_MISMATCH",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45532",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Protocol is Guessed",
+    "source": "nfstream.application_is_guessed",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "PROTOCOL_MISMATCH",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "45290",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Protocol is Guessed",
+    "source": "nfstream.application_is_guessed",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "PROTOCOL_MISMATCH",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "45282",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Protocol is Guessed",
+    "source": "nfstream.application_is_guessed",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "PROTOCOL_MISMATCH",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41256",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Protocol is Guessed",
+    "source": "nfstream.application_is_guessed",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "PROTOCOL_MISMATCH",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45734",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Protocol is Guessed",
+    "source": "nfstream.application_is_guessed",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "PROTOCOL_MISMATCH",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41384",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Protocol is Guessed",
+    "source": "nfstream.application_is_guessed",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "PROTOCOL_MISMATCH",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41368",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Protocol is Guessed",
+    "source": "nfstream.application_is_guessed",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "PROTOCOL_MISMATCH",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41428",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Protocol is Guessed",
+    "source": "nfstream.application_is_guessed",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "NON_STANDARD_PORT",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "44962",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Confidence Low (< 3)",
+    "source": "nfstream.application_confidence",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "NON_STANDARD_PORT",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45556",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Confidence Low (< 3)",
+    "source": "nfstream.application_confidence",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "NON_STANDARD_PORT",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "45022",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Confidence Low (< 3)",
+    "source": "nfstream.application_confidence",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "NON_STANDARD_PORT",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45724",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Confidence Low (< 3)",
+    "source": "nfstream.application_confidence",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "NON_STANDARD_PORT",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45804",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Confidence Low (< 3)",
+    "source": "nfstream.application_confidence",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "NON_STANDARD_PORT",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41440",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Confidence Low (< 3)",
+    "source": "nfstream.application_confidence",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "NON_STANDARD_PORT",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41460",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Confidence Low (< 3)",
+    "source": "nfstream.application_confidence",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "NON_STANDARD_PORT",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45448",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Confidence Low (< 3)",
+    "source": "nfstream.application_confidence",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "NON_STANDARD_PORT",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41164",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Confidence Low (< 3)",
+    "source": "nfstream.application_confidence",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "NON_STANDARD_PORT",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45696",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Confidence Low (< 3)",
+    "source": "nfstream.application_confidence",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "NON_STANDARD_PORT",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41412",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Confidence Low (< 3)",
+    "source": "nfstream.application_confidence",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "NON_STANDARD_PORT",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45760",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Confidence Low (< 3)",
+    "source": "nfstream.application_confidence",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "NON_STANDARD_PORT",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41152",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Confidence Low (< 3)",
+    "source": "nfstream.application_confidence",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "NON_STANDARD_PORT",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45684",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Confidence Low (< 3)",
+    "source": "nfstream.application_confidence",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "NON_STANDARD_PORT",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "45206",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Confidence Low (< 3)",
+    "source": "nfstream.application_confidence",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "NON_STANDARD_PORT",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "44878",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Confidence Low (< 3)",
+    "source": "nfstream.application_confidence",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "NON_STANDARD_PORT",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45484",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Confidence Low (< 3)",
+    "source": "nfstream.application_confidence",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "NON_STANDARD_PORT",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41030",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Confidence Low (< 3)",
+    "source": "nfstream.application_confidence",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "NON_STANDARD_PORT",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "44934",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Confidence Low (< 3)",
+    "source": "nfstream.application_confidence",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "NON_STANDARD_PORT",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "44850",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Confidence Low (< 3)",
+    "source": "nfstream.application_confidence",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "NON_STANDARD_PORT",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "44861",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Confidence Low (< 3)",
+    "source": "nfstream.application_confidence",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "NON_STANDARD_PORT",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "44860",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Confidence Low (< 3)",
+    "source": "nfstream.application_confidence",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "NON_STANDARD_PORT",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41156",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Confidence Low (< 3)",
+    "source": "nfstream.application_confidence",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "NON_STANDARD_PORT",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41200",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Confidence Low (< 3)",
+    "source": "nfstream.application_confidence",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "NON_STANDARD_PORT",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41020",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Confidence Low (< 3)",
+    "source": "nfstream.application_confidence",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "NON_STANDARD_PORT",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45438",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Confidence Low (< 3)",
+    "source": "nfstream.application_confidence",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "NON_STANDARD_PORT",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45596",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Confidence Low (< 3)",
+    "source": "nfstream.application_confidence",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "NON_STANDARD_PORT",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41184",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Confidence Low (< 3)",
+    "source": "nfstream.application_confidence",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "NON_STANDARD_PORT",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "45036",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Confidence Low (< 3)",
+    "source": "nfstream.application_confidence",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "NON_STANDARD_PORT",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "44890",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Confidence Low (< 3)",
+    "source": "nfstream.application_confidence",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "NON_STANDARD_PORT",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "45046",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Confidence Low (< 3)",
+    "source": "nfstream.application_confidence",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "NON_STANDARD_PORT",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45444",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Confidence Low (< 3)",
+    "source": "nfstream.application_confidence",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "NON_STANDARD_PORT",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45428",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Confidence Low (< 3)",
+    "source": "nfstream.application_confidence",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "NON_STANDARD_PORT",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "44820",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Confidence Low (< 3)",
+    "source": "nfstream.application_confidence",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "NON_STANDARD_PORT",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45608",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Confidence Low (< 3)",
+    "source": "nfstream.application_confidence",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "NON_STANDARD_PORT",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "45042",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Confidence Low (< 3)",
+    "source": "nfstream.application_confidence",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "NON_STANDARD_PORT",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "44866",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Confidence Low (< 3)",
+    "source": "nfstream.application_confidence",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "NON_STANDARD_PORT",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41424",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Confidence Low (< 3)",
+    "source": "nfstream.application_confidence",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "NON_STANDARD_PORT",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41370",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Confidence Low (< 3)",
+    "source": "nfstream.application_confidence",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "NON_STANDARD_PORT",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "44948",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Confidence Low (< 3)",
+    "source": "nfstream.application_confidence",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "NON_STANDARD_PORT",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45860",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Confidence Low (< 3)",
+    "source": "nfstream.application_confidence",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "NON_STANDARD_PORT",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45856",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Confidence Low (< 3)",
+    "source": "nfstream.application_confidence",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "NON_STANDARD_PORT",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45520",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Confidence Low (< 3)",
+    "source": "nfstream.application_confidence",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "NON_STANDARD_PORT",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41420",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Confidence Low (< 3)",
+    "source": "nfstream.application_confidence",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "NON_STANDARD_PORT",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "45298",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Confidence Low (< 3)",
+    "source": "nfstream.application_confidence",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "NON_STANDARD_PORT",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41432",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Confidence Low (< 3)",
+    "source": "nfstream.application_confidence",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "NON_STANDARD_PORT",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "45310",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Confidence Low (< 3)",
+    "source": "nfstream.application_confidence",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "NON_STANDARD_PORT",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "45010",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Confidence Low (< 3)",
+    "source": "nfstream.application_confidence",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "NON_STANDARD_PORT",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "45294",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Confidence Low (< 3)",
+    "source": "nfstream.application_confidence",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "NON_STANDARD_PORT",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41118",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Confidence Low (< 3)",
+    "source": "nfstream.application_confidence",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "NON_STANDARD_PORT",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41416",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Confidence Low (< 3)",
+    "source": "nfstream.application_confidence",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "NON_STANDARD_PORT",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45816",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Confidence Low (< 3)",
+    "source": "nfstream.application_confidence",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "NON_STANDARD_PORT",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41240",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Confidence Low (< 3)",
+    "source": "nfstream.application_confidence",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "NON_STANDARD_PORT",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "45306",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Confidence Low (< 3)",
+    "source": "nfstream.application_confidence",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "NON_STANDARD_PORT",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45532",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Confidence Low (< 3)",
+    "source": "nfstream.application_confidence",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "NON_STANDARD_PORT",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "45290",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Confidence Low (< 3)",
+    "source": "nfstream.application_confidence",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "NON_STANDARD_PORT",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "45282",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Confidence Low (< 3)",
+    "source": "nfstream.application_confidence",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "NON_STANDARD_PORT",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41256",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Confidence Low (< 3)",
+    "source": "nfstream.application_confidence",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "NON_STANDARD_PORT",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45734",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Confidence Low (< 3)",
+    "source": "nfstream.application_confidence",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "NON_STANDARD_PORT",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41384",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Confidence Low (< 3)",
+    "source": "nfstream.application_confidence",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "NON_STANDARD_PORT",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41368",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Confidence Low (< 3)",
+    "source": "nfstream.application_confidence",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "NON_STANDARD_PORT",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41428",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "Application Confidence Low (< 3)",
+    "source": "nfstream.application_confidence",
+    "evidence": {
+      "app": "TLS",
+      "conf": 1
+    }
+  },
+  {
+    "type": "SYN_ONLY",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "44962",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "SYN > 0 AND ACK == 0",
+    "source": "nfstream.bidirectional_syn_packets, nfstream.bidirectional_ack_packets",
+    "evidence": {
+      "syn": 3
+    }
+  },
+  {
+    "type": "SYN_ONLY",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45556",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "SYN > 0 AND ACK == 0",
+    "source": "nfstream.bidirectional_syn_packets, nfstream.bidirectional_ack_packets",
+    "evidence": {
+      "syn": 3
+    }
+  },
+  {
+    "type": "SYN_ONLY",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "45022",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "SYN > 0 AND ACK == 0",
+    "source": "nfstream.bidirectional_syn_packets, nfstream.bidirectional_ack_packets",
+    "evidence": {
+      "syn": 3
+    }
+  },
+  {
+    "type": "SYN_ONLY",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45724",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "SYN > 0 AND ACK == 0",
+    "source": "nfstream.bidirectional_syn_packets, nfstream.bidirectional_ack_packets",
+    "evidence": {
+      "syn": 3
+    }
+  },
+  {
+    "type": "SYN_ONLY",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45804",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "SYN > 0 AND ACK == 0",
+    "source": "nfstream.bidirectional_syn_packets, nfstream.bidirectional_ack_packets",
+    "evidence": {
+      "syn": 3
+    }
+  },
+  {
+    "type": "SYN_ONLY",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41440",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "SYN > 0 AND ACK == 0",
+    "source": "nfstream.bidirectional_syn_packets, nfstream.bidirectional_ack_packets",
+    "evidence": {
+      "syn": 3
+    }
+  },
+  {
+    "type": "SYN_ONLY",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41460",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "SYN > 0 AND ACK == 0",
+    "source": "nfstream.bidirectional_syn_packets, nfstream.bidirectional_ack_packets",
+    "evidence": {
+      "syn": 3
+    }
+  },
+  {
+    "type": "SYN_ONLY",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45448",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "SYN > 0 AND ACK == 0",
+    "source": "nfstream.bidirectional_syn_packets, nfstream.bidirectional_ack_packets",
+    "evidence": {
+      "syn": 3
+    }
+  },
+  {
+    "type": "SYN_ONLY",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41164",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "SYN > 0 AND ACK == 0",
+    "source": "nfstream.bidirectional_syn_packets, nfstream.bidirectional_ack_packets",
+    "evidence": {
+      "syn": 3
+    }
+  },
+  {
+    "type": "SYN_ONLY",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45696",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "SYN > 0 AND ACK == 0",
+    "source": "nfstream.bidirectional_syn_packets, nfstream.bidirectional_ack_packets",
+    "evidence": {
+      "syn": 3
+    }
+  },
+  {
+    "type": "SYN_ONLY",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41412",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "SYN > 0 AND ACK == 0",
+    "source": "nfstream.bidirectional_syn_packets, nfstream.bidirectional_ack_packets",
+    "evidence": {
+      "syn": 3
+    }
+  },
+  {
+    "type": "SYN_ONLY",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45760",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "SYN > 0 AND ACK == 0",
+    "source": "nfstream.bidirectional_syn_packets, nfstream.bidirectional_ack_packets",
+    "evidence": {
+      "syn": 3
+    }
+  },
+  {
+    "type": "SYN_ONLY",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41152",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "SYN > 0 AND ACK == 0",
+    "source": "nfstream.bidirectional_syn_packets, nfstream.bidirectional_ack_packets",
+    "evidence": {
+      "syn": 3
+    }
+  },
+  {
+    "type": "SYN_ONLY",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45684",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "SYN > 0 AND ACK == 0",
+    "source": "nfstream.bidirectional_syn_packets, nfstream.bidirectional_ack_packets",
+    "evidence": {
+      "syn": 3
+    }
+  },
+  {
+    "type": "SYN_ONLY",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "45206",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "SYN > 0 AND ACK == 0",
+    "source": "nfstream.bidirectional_syn_packets, nfstream.bidirectional_ack_packets",
+    "evidence": {
+      "syn": 3
+    }
+  },
+  {
+    "type": "SYN_ONLY",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "44878",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "SYN > 0 AND ACK == 0",
+    "source": "nfstream.bidirectional_syn_packets, nfstream.bidirectional_ack_packets",
+    "evidence": {
+      "syn": 3
+    }
+  },
+  {
+    "type": "SYN_ONLY",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45484",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "SYN > 0 AND ACK == 0",
+    "source": "nfstream.bidirectional_syn_packets, nfstream.bidirectional_ack_packets",
+    "evidence": {
+      "syn": 3
+    }
+  },
+  {
+    "type": "SYN_ONLY",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41030",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "SYN > 0 AND ACK == 0",
+    "source": "nfstream.bidirectional_syn_packets, nfstream.bidirectional_ack_packets",
+    "evidence": {
+      "syn": 3
+    }
+  },
+  {
+    "type": "SYN_ONLY",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "44934",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "SYN > 0 AND ACK == 0",
+    "source": "nfstream.bidirectional_syn_packets, nfstream.bidirectional_ack_packets",
+    "evidence": {
+      "syn": 3
+    }
+  },
+  {
+    "type": "SYN_ONLY",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "44850",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "SYN > 0 AND ACK == 0",
+    "source": "nfstream.bidirectional_syn_packets, nfstream.bidirectional_ack_packets",
+    "evidence": {
+      "syn": 3
+    }
+  },
+  {
+    "type": "SYN_ONLY",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "44861",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "SYN > 0 AND ACK == 0",
+    "source": "nfstream.bidirectional_syn_packets, nfstream.bidirectional_ack_packets",
+    "evidence": {
+      "syn": 3
+    }
+  },
+  {
+    "type": "SYN_ONLY",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "44860",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "SYN > 0 AND ACK == 0",
+    "source": "nfstream.bidirectional_syn_packets, nfstream.bidirectional_ack_packets",
+    "evidence": {
+      "syn": 3
+    }
+  },
+  {
+    "type": "SYN_ONLY",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41156",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "SYN > 0 AND ACK == 0",
+    "source": "nfstream.bidirectional_syn_packets, nfstream.bidirectional_ack_packets",
+    "evidence": {
+      "syn": 3
+    }
+  },
+  {
+    "type": "SYN_ONLY",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41200",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "SYN > 0 AND ACK == 0",
+    "source": "nfstream.bidirectional_syn_packets, nfstream.bidirectional_ack_packets",
+    "evidence": {
+      "syn": 3
+    }
+  },
+  {
+    "type": "SYN_ONLY",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41020",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "SYN > 0 AND ACK == 0",
+    "source": "nfstream.bidirectional_syn_packets, nfstream.bidirectional_ack_packets",
+    "evidence": {
+      "syn": 3
+    }
+  },
+  {
+    "type": "SYN_ONLY",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45438",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "SYN > 0 AND ACK == 0",
+    "source": "nfstream.bidirectional_syn_packets, nfstream.bidirectional_ack_packets",
+    "evidence": {
+      "syn": 3
+    }
+  },
+  {
+    "type": "SYN_ONLY",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45596",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "SYN > 0 AND ACK == 0",
+    "source": "nfstream.bidirectional_syn_packets, nfstream.bidirectional_ack_packets",
+    "evidence": {
+      "syn": 3
+    }
+  },
+  {
+    "type": "SYN_ONLY",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41184",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "SYN > 0 AND ACK == 0",
+    "source": "nfstream.bidirectional_syn_packets, nfstream.bidirectional_ack_packets",
+    "evidence": {
+      "syn": 3
+    }
+  },
+  {
+    "type": "SYN_ONLY",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "45036",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "SYN > 0 AND ACK == 0",
+    "source": "nfstream.bidirectional_syn_packets, nfstream.bidirectional_ack_packets",
+    "evidence": {
+      "syn": 3
+    }
+  },
+  {
+    "type": "SYN_ONLY",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "44890",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "SYN > 0 AND ACK == 0",
+    "source": "nfstream.bidirectional_syn_packets, nfstream.bidirectional_ack_packets",
+    "evidence": {
+      "syn": 3
+    }
+  },
+  {
+    "type": "SYN_ONLY",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "45046",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "SYN > 0 AND ACK == 0",
+    "source": "nfstream.bidirectional_syn_packets, nfstream.bidirectional_ack_packets",
+    "evidence": {
+      "syn": 3
+    }
+  },
+  {
+    "type": "SYN_ONLY",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45444",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "SYN > 0 AND ACK == 0",
+    "source": "nfstream.bidirectional_syn_packets, nfstream.bidirectional_ack_packets",
+    "evidence": {
+      "syn": 3
+    }
+  },
+  {
+    "type": "SYN_ONLY",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45428",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "SYN > 0 AND ACK == 0",
+    "source": "nfstream.bidirectional_syn_packets, nfstream.bidirectional_ack_packets",
+    "evidence": {
+      "syn": 3
+    }
+  },
+  {
+    "type": "SYN_ONLY",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "44820",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "SYN > 0 AND ACK == 0",
+    "source": "nfstream.bidirectional_syn_packets, nfstream.bidirectional_ack_packets",
+    "evidence": {
+      "syn": 2
+    }
+  },
+  {
+    "type": "SYN_ONLY",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45608",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "SYN > 0 AND ACK == 0",
+    "source": "nfstream.bidirectional_syn_packets, nfstream.bidirectional_ack_packets",
+    "evidence": {
+      "syn": 3
+    }
+  },
+  {
+    "type": "SYN_ONLY",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "45042",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "SYN > 0 AND ACK == 0",
+    "source": "nfstream.bidirectional_syn_packets, nfstream.bidirectional_ack_packets",
+    "evidence": {
+      "syn": 3
+    }
+  },
+  {
+    "type": "SYN_ONLY",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "44866",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "SYN > 0 AND ACK == 0",
+    "source": "nfstream.bidirectional_syn_packets, nfstream.bidirectional_ack_packets",
+    "evidence": {
+      "syn": 3
+    }
+  },
+  {
+    "type": "SYN_ONLY",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41424",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "SYN > 0 AND ACK == 0",
+    "source": "nfstream.bidirectional_syn_packets, nfstream.bidirectional_ack_packets",
+    "evidence": {
+      "syn": 3
+    }
+  },
+  {
+    "type": "SYN_ONLY",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41370",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "SYN > 0 AND ACK == 0",
+    "source": "nfstream.bidirectional_syn_packets, nfstream.bidirectional_ack_packets",
+    "evidence": {
+      "syn": 3
+    }
+  },
+  {
+    "type": "SYN_ONLY",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "44948",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "SYN > 0 AND ACK == 0",
+    "source": "nfstream.bidirectional_syn_packets, nfstream.bidirectional_ack_packets",
+    "evidence": {
+      "syn": 3
+    }
+  },
+  {
+    "type": "SYN_ONLY",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45860",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "SYN > 0 AND ACK == 0",
+    "source": "nfstream.bidirectional_syn_packets, nfstream.bidirectional_ack_packets",
+    "evidence": {
+      "syn": 3
+    }
+  },
+  {
+    "type": "SYN_ONLY",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45856",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "SYN > 0 AND ACK == 0",
+    "source": "nfstream.bidirectional_syn_packets, nfstream.bidirectional_ack_packets",
+    "evidence": {
+      "syn": 3
+    }
+  },
+  {
+    "type": "SYN_ONLY",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45520",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "SYN > 0 AND ACK == 0",
+    "source": "nfstream.bidirectional_syn_packets, nfstream.bidirectional_ack_packets",
+    "evidence": {
+      "syn": 3
+    }
+  },
+  {
+    "type": "SYN_ONLY",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41420",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "SYN > 0 AND ACK == 0",
+    "source": "nfstream.bidirectional_syn_packets, nfstream.bidirectional_ack_packets",
+    "evidence": {
+      "syn": 3
+    }
+  },
+  {
+    "type": "SYN_ONLY",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "45298",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "SYN > 0 AND ACK == 0",
+    "source": "nfstream.bidirectional_syn_packets, nfstream.bidirectional_ack_packets",
+    "evidence": {
+      "syn": 3
+    }
+  },
+  {
+    "type": "SYN_ONLY",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41432",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "SYN > 0 AND ACK == 0",
+    "source": "nfstream.bidirectional_syn_packets, nfstream.bidirectional_ack_packets",
+    "evidence": {
+      "syn": 3
+    }
+  },
+  {
+    "type": "SYN_ONLY",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "45310",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "SYN > 0 AND ACK == 0",
+    "source": "nfstream.bidirectional_syn_packets, nfstream.bidirectional_ack_packets",
+    "evidence": {
+      "syn": 3
+    }
+  },
+  {
+    "type": "SYN_ONLY",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "45010",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "SYN > 0 AND ACK == 0",
+    "source": "nfstream.bidirectional_syn_packets, nfstream.bidirectional_ack_packets",
+    "evidence": {
+      "syn": 3
+    }
+  },
+  {
+    "type": "SYN_ONLY",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "45294",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "SYN > 0 AND ACK == 0",
+    "source": "nfstream.bidirectional_syn_packets, nfstream.bidirectional_ack_packets",
+    "evidence": {
+      "syn": 3
+    }
+  },
+  {
+    "type": "SYN_ONLY",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41118",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "SYN > 0 AND ACK == 0",
+    "source": "nfstream.bidirectional_syn_packets, nfstream.bidirectional_ack_packets",
+    "evidence": {
+      "syn": 3
+    }
+  },
+  {
+    "type": "SYN_ONLY",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41416",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "SYN > 0 AND ACK == 0",
+    "source": "nfstream.bidirectional_syn_packets, nfstream.bidirectional_ack_packets",
+    "evidence": {
+      "syn": 3
+    }
+  },
+  {
+    "type": "SYN_ONLY",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45816",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "SYN > 0 AND ACK == 0",
+    "source": "nfstream.bidirectional_syn_packets, nfstream.bidirectional_ack_packets",
+    "evidence": {
+      "syn": 3
+    }
+  },
+  {
+    "type": "SYN_ONLY",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41240",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "SYN > 0 AND ACK == 0",
+    "source": "nfstream.bidirectional_syn_packets, nfstream.bidirectional_ack_packets",
+    "evidence": {
+      "syn": 3
+    }
+  },
+  {
+    "type": "SYN_ONLY",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "45306",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "SYN > 0 AND ACK == 0",
+    "source": "nfstream.bidirectional_syn_packets, nfstream.bidirectional_ack_packets",
+    "evidence": {
+      "syn": 3
+    }
+  },
+  {
+    "type": "SYN_ONLY",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45532",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "SYN > 0 AND ACK == 0",
+    "source": "nfstream.bidirectional_syn_packets, nfstream.bidirectional_ack_packets",
+    "evidence": {
+      "syn": 3
+    }
+  },
+  {
+    "type": "SYN_ONLY",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "45290",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "SYN > 0 AND ACK == 0",
+    "source": "nfstream.bidirectional_syn_packets, nfstream.bidirectional_ack_packets",
+    "evidence": {
+      "syn": 3
+    }
+  },
+  {
+    "type": "SYN_ONLY",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.110.159",
+    "src_port": "45282",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "SYN > 0 AND ACK == 0",
+    "source": "nfstream.bidirectional_syn_packets, nfstream.bidirectional_ack_packets",
+    "evidence": {
+      "syn": 3
+    }
+  },
+  {
+    "type": "SYN_ONLY",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41256",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "SYN > 0 AND ACK == 0",
+    "source": "nfstream.bidirectional_syn_packets, nfstream.bidirectional_ack_packets",
+    "evidence": {
+      "syn": 3
+    }
+  },
+  {
+    "type": "SYN_ONLY",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "4.194.51.51",
+    "src_port": "45734",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "SYN > 0 AND ACK == 0",
+    "source": "nfstream.bidirectional_syn_packets, nfstream.bidirectional_ack_packets",
+    "evidence": {
+      "syn": 3
+    }
+  },
+  {
+    "type": "SYN_ONLY",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41384",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "SYN > 0 AND ACK == 0",
+    "source": "nfstream.bidirectional_syn_packets, nfstream.bidirectional_ack_packets",
+    "evidence": {
+      "syn": 3
+    }
+  },
+  {
+    "type": "SYN_ONLY",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41368",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "SYN > 0 AND ACK == 0",
+    "source": "nfstream.bidirectional_syn_packets, nfstream.bidirectional_ack_packets",
+    "evidence": {
+      "syn": 3
+    }
+  },
+  {
+    "type": "SYN_ONLY",
+    "src_ip": "192.168.2.3",
+    "dst_ip": "20.214.108.227",
+    "src_port": "41428",
+    "dst_port": "443",
+    "protocol": 6,
+    "rule": "SYN > 0 AND ACK == 0",
+    "source": "nfstream.bidirectional_syn_packets, nfstream.bidirectional_ack_packets",
+    "evidence": {
+      "syn": 3
+    }
+  }
+]

@@ -1,0 +1,1377 @@
+# Primitives V2 Analysis Report
+==============================
+
+- [NO_RESPONSE] 
+  - src -> dst: 192.168.2.3:44962 -> 20.214.110.159:443 
+  - Proto: 6（TCP）
+  - Rule: Source sent packets but received 0 response packets
+  - Data Field: nfstream.src2dst_packets, nfstream.dst2src_packets
+  - Evidence: {"s2d_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION、NO_RESPONSE(hit)]
+    - PortScan: [MANY_PACKETS_SHORT_TIME、PROTOCOL_MISMATCH、NON_STANDARD_PORT、NO_RESPONSE(hit)]
+    - PortKnocking: [NON_STANDARD_PORT、MANY_PACKETS_SHORT_TIME、NO_RESPONSE(hit)]
+    - ApplicationExhaustion: [MANY_PACKETS_SHORT_TIME、SMALL_PAYLOAD、NO_RESPONSE(hit)]
+
+- [NO_RESPONSE] 
+  - src -> dst: 192.168.2.3:45556 -> 4.194.51.51:443 
+  - Proto: 6（TCP）
+  - Rule: Source sent packets but received 0 response packets
+  - Data Field: nfstream.src2dst_packets, nfstream.dst2src_packets
+  - Evidence: {"s2d_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION、NO_RESPONSE(hit)]
+    - PortScan: [MANY_PACKETS_SHORT_TIME、PROTOCOL_MISMATCH、NON_STANDARD_PORT、NO_RESPONSE(hit)]
+    - PortKnocking: [NON_STANDARD_PORT、MANY_PACKETS_SHORT_TIME、NO_RESPONSE(hit)]
+    - ApplicationExhaustion: [MANY_PACKETS_SHORT_TIME、SMALL_PAYLOAD、NO_RESPONSE(hit)]
+
+- [NO_RESPONSE] 
+  - src -> dst: 192.168.2.3:45022 -> 20.214.110.159:443 
+  - Proto: 6（TCP）
+  - Rule: Source sent packets but received 0 response packets
+  - Data Field: nfstream.src2dst_packets, nfstream.dst2src_packets
+  - Evidence: {"s2d_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION、NO_RESPONSE(hit)]
+    - PortScan: [MANY_PACKETS_SHORT_TIME、PROTOCOL_MISMATCH、NON_STANDARD_PORT、NO_RESPONSE(hit)]
+    - PortKnocking: [NON_STANDARD_PORT、MANY_PACKETS_SHORT_TIME、NO_RESPONSE(hit)]
+    - ApplicationExhaustion: [MANY_PACKETS_SHORT_TIME、SMALL_PAYLOAD、NO_RESPONSE(hit)]
+
+- [NO_RESPONSE] 
+  - src -> dst: 192.168.2.3:45724 -> 4.194.51.51:443 
+  - Proto: 6（TCP）
+  - Rule: Source sent packets but received 0 response packets
+  - Data Field: nfstream.src2dst_packets, nfstream.dst2src_packets
+  - Evidence: {"s2d_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION、NO_RESPONSE(hit)]
+    - PortScan: [MANY_PACKETS_SHORT_TIME、PROTOCOL_MISMATCH、NON_STANDARD_PORT、NO_RESPONSE(hit)]
+    - PortKnocking: [NON_STANDARD_PORT、MANY_PACKETS_SHORT_TIME、NO_RESPONSE(hit)]
+    - ApplicationExhaustion: [MANY_PACKETS_SHORT_TIME、SMALL_PAYLOAD、NO_RESPONSE(hit)]
+
+- [NO_RESPONSE] 
+  - src -> dst: 192.168.2.3:45804 -> 4.194.51.51:443 
+  - Proto: 6（TCP）
+  - Rule: Source sent packets but received 0 response packets
+  - Data Field: nfstream.src2dst_packets, nfstream.dst2src_packets
+  - Evidence: {"s2d_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION、NO_RESPONSE(hit)]
+    - PortScan: [MANY_PACKETS_SHORT_TIME、PROTOCOL_MISMATCH、NON_STANDARD_PORT、NO_RESPONSE(hit)]
+    - PortKnocking: [NON_STANDARD_PORT、MANY_PACKETS_SHORT_TIME、NO_RESPONSE(hit)]
+    - ApplicationExhaustion: [MANY_PACKETS_SHORT_TIME、SMALL_PAYLOAD、NO_RESPONSE(hit)]
+
+- [NO_RESPONSE] 
+  - src -> dst: 192.168.2.3:41440 -> 20.214.108.227:443 
+  - Proto: 6（TCP）
+  - Rule: Source sent packets but received 0 response packets
+  - Data Field: nfstream.src2dst_packets, nfstream.dst2src_packets
+  - Evidence: {"s2d_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION、NO_RESPONSE(hit)]
+    - PortScan: [MANY_PACKETS_SHORT_TIME、PROTOCOL_MISMATCH、NON_STANDARD_PORT、NO_RESPONSE(hit)]
+    - PortKnocking: [NON_STANDARD_PORT、MANY_PACKETS_SHORT_TIME、NO_RESPONSE(hit)]
+    - ApplicationExhaustion: [MANY_PACKETS_SHORT_TIME、SMALL_PAYLOAD、NO_RESPONSE(hit)]
+
+- [NO_RESPONSE] 
+  - src -> dst: 192.168.2.3:41460 -> 20.214.108.227:443 
+  - Proto: 6（TCP）
+  - Rule: Source sent packets but received 0 response packets
+  - Data Field: nfstream.src2dst_packets, nfstream.dst2src_packets
+  - Evidence: {"s2d_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION、NO_RESPONSE(hit)]
+    - PortScan: [MANY_PACKETS_SHORT_TIME、PROTOCOL_MISMATCH、NON_STANDARD_PORT、NO_RESPONSE(hit)]
+    - PortKnocking: [NON_STANDARD_PORT、MANY_PACKETS_SHORT_TIME、NO_RESPONSE(hit)]
+    - ApplicationExhaustion: [MANY_PACKETS_SHORT_TIME、SMALL_PAYLOAD、NO_RESPONSE(hit)]
+
+- [NO_RESPONSE] 
+  - src -> dst: 192.168.2.3:45448 -> 4.194.51.51:443 
+  - Proto: 6（TCP）
+  - Rule: Source sent packets but received 0 response packets
+  - Data Field: nfstream.src2dst_packets, nfstream.dst2src_packets
+  - Evidence: {"s2d_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION、NO_RESPONSE(hit)]
+    - PortScan: [MANY_PACKETS_SHORT_TIME、PROTOCOL_MISMATCH、NON_STANDARD_PORT、NO_RESPONSE(hit)]
+    - PortKnocking: [NON_STANDARD_PORT、MANY_PACKETS_SHORT_TIME、NO_RESPONSE(hit)]
+    - ApplicationExhaustion: [MANY_PACKETS_SHORT_TIME、SMALL_PAYLOAD、NO_RESPONSE(hit)]
+
+- [NO_RESPONSE] 
+  - src -> dst: 192.168.2.3:41164 -> 20.214.108.227:443 
+  - Proto: 6（TCP）
+  - Rule: Source sent packets but received 0 response packets
+  - Data Field: nfstream.src2dst_packets, nfstream.dst2src_packets
+  - Evidence: {"s2d_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION、NO_RESPONSE(hit)]
+    - PortScan: [MANY_PACKETS_SHORT_TIME、PROTOCOL_MISMATCH、NON_STANDARD_PORT、NO_RESPONSE(hit)]
+    - PortKnocking: [NON_STANDARD_PORT、MANY_PACKETS_SHORT_TIME、NO_RESPONSE(hit)]
+    - ApplicationExhaustion: [MANY_PACKETS_SHORT_TIME、SMALL_PAYLOAD、NO_RESPONSE(hit)]
+
+- [NO_RESPONSE] 
+  - src -> dst: 192.168.2.3:45696 -> 4.194.51.51:443 
+  - Proto: 6（TCP）
+  - Rule: Source sent packets but received 0 response packets
+  - Data Field: nfstream.src2dst_packets, nfstream.dst2src_packets
+  - Evidence: {"s2d_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION、NO_RESPONSE(hit)]
+    - PortScan: [MANY_PACKETS_SHORT_TIME、PROTOCOL_MISMATCH、NON_STANDARD_PORT、NO_RESPONSE(hit)]
+    - PortKnocking: [NON_STANDARD_PORT、MANY_PACKETS_SHORT_TIME、NO_RESPONSE(hit)]
+    - ApplicationExhaustion: [MANY_PACKETS_SHORT_TIME、SMALL_PAYLOAD、NO_RESPONSE(hit)]
+
+- [NO_RESPONSE] 
+  - src -> dst: 192.168.2.3:41412 -> 20.214.108.227:443 
+  - Proto: 6（TCP）
+  - Rule: Source sent packets but received 0 response packets
+  - Data Field: nfstream.src2dst_packets, nfstream.dst2src_packets
+  - Evidence: {"s2d_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION、NO_RESPONSE(hit)]
+    - PortScan: [MANY_PACKETS_SHORT_TIME、PROTOCOL_MISMATCH、NON_STANDARD_PORT、NO_RESPONSE(hit)]
+    - PortKnocking: [NON_STANDARD_PORT、MANY_PACKETS_SHORT_TIME、NO_RESPONSE(hit)]
+    - ApplicationExhaustion: [MANY_PACKETS_SHORT_TIME、SMALL_PAYLOAD、NO_RESPONSE(hit)]
+
+- [NO_RESPONSE] 
+  - src -> dst: 192.168.2.3:45760 -> 4.194.51.51:443 
+  - Proto: 6（TCP）
+  - Rule: Source sent packets but received 0 response packets
+  - Data Field: nfstream.src2dst_packets, nfstream.dst2src_packets
+  - Evidence: {"s2d_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION、NO_RESPONSE(hit)]
+    - PortScan: [MANY_PACKETS_SHORT_TIME、PROTOCOL_MISMATCH、NON_STANDARD_PORT、NO_RESPONSE(hit)]
+    - PortKnocking: [NON_STANDARD_PORT、MANY_PACKETS_SHORT_TIME、NO_RESPONSE(hit)]
+    - ApplicationExhaustion: [MANY_PACKETS_SHORT_TIME、SMALL_PAYLOAD、NO_RESPONSE(hit)]
+
+- [NO_RESPONSE] 
+  - src -> dst: 192.168.2.3:41152 -> 20.214.108.227:443 
+  - Proto: 6（TCP）
+  - Rule: Source sent packets but received 0 response packets
+  - Data Field: nfstream.src2dst_packets, nfstream.dst2src_packets
+  - Evidence: {"s2d_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION、NO_RESPONSE(hit)]
+    - PortScan: [MANY_PACKETS_SHORT_TIME、PROTOCOL_MISMATCH、NON_STANDARD_PORT、NO_RESPONSE(hit)]
+    - PortKnocking: [NON_STANDARD_PORT、MANY_PACKETS_SHORT_TIME、NO_RESPONSE(hit)]
+    - ApplicationExhaustion: [MANY_PACKETS_SHORT_TIME、SMALL_PAYLOAD、NO_RESPONSE(hit)]
+
+- [NO_RESPONSE] 
+  - src -> dst: 192.168.2.3:45684 -> 4.194.51.51:443 
+  - Proto: 6（TCP）
+  - Rule: Source sent packets but received 0 response packets
+  - Data Field: nfstream.src2dst_packets, nfstream.dst2src_packets
+  - Evidence: {"s2d_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION、NO_RESPONSE(hit)]
+    - PortScan: [MANY_PACKETS_SHORT_TIME、PROTOCOL_MISMATCH、NON_STANDARD_PORT、NO_RESPONSE(hit)]
+    - PortKnocking: [NON_STANDARD_PORT、MANY_PACKETS_SHORT_TIME、NO_RESPONSE(hit)]
+    - ApplicationExhaustion: [MANY_PACKETS_SHORT_TIME、SMALL_PAYLOAD、NO_RESPONSE(hit)]
+
+- [NO_RESPONSE] 
+  - src -> dst: 192.168.2.3:45206 -> 20.214.110.159:443 
+  - Proto: 6（TCP）
+  - Rule: Source sent packets but received 0 response packets
+  - Data Field: nfstream.src2dst_packets, nfstream.dst2src_packets
+  - Evidence: {"s2d_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION、NO_RESPONSE(hit)]
+    - PortScan: [MANY_PACKETS_SHORT_TIME、PROTOCOL_MISMATCH、NON_STANDARD_PORT、NO_RESPONSE(hit)]
+    - PortKnocking: [NON_STANDARD_PORT、MANY_PACKETS_SHORT_TIME、NO_RESPONSE(hit)]
+    - ApplicationExhaustion: [MANY_PACKETS_SHORT_TIME、SMALL_PAYLOAD、NO_RESPONSE(hit)]
+
+- [NO_RESPONSE] 
+  - src -> dst: 192.168.2.3:44878 -> 20.214.110.159:443 
+  - Proto: 6（TCP）
+  - Rule: Source sent packets but received 0 response packets
+  - Data Field: nfstream.src2dst_packets, nfstream.dst2src_packets
+  - Evidence: {"s2d_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION、NO_RESPONSE(hit)]
+    - PortScan: [MANY_PACKETS_SHORT_TIME、PROTOCOL_MISMATCH、NON_STANDARD_PORT、NO_RESPONSE(hit)]
+    - PortKnocking: [NON_STANDARD_PORT、MANY_PACKETS_SHORT_TIME、NO_RESPONSE(hit)]
+    - ApplicationExhaustion: [MANY_PACKETS_SHORT_TIME、SMALL_PAYLOAD、NO_RESPONSE(hit)]
+
+- [NO_RESPONSE] 
+  - src -> dst: 192.168.2.3:45484 -> 4.194.51.51:443 
+  - Proto: 6（TCP）
+  - Rule: Source sent packets but received 0 response packets
+  - Data Field: nfstream.src2dst_packets, nfstream.dst2src_packets
+  - Evidence: {"s2d_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION、NO_RESPONSE(hit)]
+    - PortScan: [MANY_PACKETS_SHORT_TIME、PROTOCOL_MISMATCH、NON_STANDARD_PORT、NO_RESPONSE(hit)]
+    - PortKnocking: [NON_STANDARD_PORT、MANY_PACKETS_SHORT_TIME、NO_RESPONSE(hit)]
+    - ApplicationExhaustion: [MANY_PACKETS_SHORT_TIME、SMALL_PAYLOAD、NO_RESPONSE(hit)]
+
+- [NO_RESPONSE] 
+  - src -> dst: 192.168.2.3:41030 -> 20.214.108.227:443 
+  - Proto: 6（TCP）
+  - Rule: Source sent packets but received 0 response packets
+  - Data Field: nfstream.src2dst_packets, nfstream.dst2src_packets
+  - Evidence: {"s2d_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION、NO_RESPONSE(hit)]
+    - PortScan: [MANY_PACKETS_SHORT_TIME、PROTOCOL_MISMATCH、NON_STANDARD_PORT、NO_RESPONSE(hit)]
+    - PortKnocking: [NON_STANDARD_PORT、MANY_PACKETS_SHORT_TIME、NO_RESPONSE(hit)]
+    - ApplicationExhaustion: [MANY_PACKETS_SHORT_TIME、SMALL_PAYLOAD、NO_RESPONSE(hit)]
+
+- [NO_RESPONSE] 
+  - src -> dst: 192.168.2.3:44934 -> 20.214.110.159:443 
+  - Proto: 6（TCP）
+  - Rule: Source sent packets but received 0 response packets
+  - Data Field: nfstream.src2dst_packets, nfstream.dst2src_packets
+  - Evidence: {"s2d_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION、NO_RESPONSE(hit)]
+    - PortScan: [MANY_PACKETS_SHORT_TIME、PROTOCOL_MISMATCH、NON_STANDARD_PORT、NO_RESPONSE(hit)]
+    - PortKnocking: [NON_STANDARD_PORT、MANY_PACKETS_SHORT_TIME、NO_RESPONSE(hit)]
+    - ApplicationExhaustion: [MANY_PACKETS_SHORT_TIME、SMALL_PAYLOAD、NO_RESPONSE(hit)]
+
+- [NO_RESPONSE] 
+  - src -> dst: 192.168.2.3:44850 -> 20.214.110.159:443 
+  - Proto: 6（TCP）
+  - Rule: Source sent packets but received 0 response packets
+  - Data Field: nfstream.src2dst_packets, nfstream.dst2src_packets
+  - Evidence: {"s2d_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION、NO_RESPONSE(hit)]
+    - PortScan: [MANY_PACKETS_SHORT_TIME、PROTOCOL_MISMATCH、NON_STANDARD_PORT、NO_RESPONSE(hit)]
+    - PortKnocking: [NON_STANDARD_PORT、MANY_PACKETS_SHORT_TIME、NO_RESPONSE(hit)]
+    - ApplicationExhaustion: [MANY_PACKETS_SHORT_TIME、SMALL_PAYLOAD、NO_RESPONSE(hit)]
+
+- [NO_RESPONSE] 
+  - src -> dst: 192.168.2.3:44861 -> 20.214.110.159:443 
+  - Proto: 6（TCP）
+  - Rule: Source sent packets but received 0 response packets
+  - Data Field: nfstream.src2dst_packets, nfstream.dst2src_packets
+  - Evidence: {"s2d_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION、NO_RESPONSE(hit)]
+    - PortScan: [MANY_PACKETS_SHORT_TIME、PROTOCOL_MISMATCH、NON_STANDARD_PORT、NO_RESPONSE(hit)]
+    - PortKnocking: [NON_STANDARD_PORT、MANY_PACKETS_SHORT_TIME、NO_RESPONSE(hit)]
+    - ApplicationExhaustion: [MANY_PACKETS_SHORT_TIME、SMALL_PAYLOAD、NO_RESPONSE(hit)]
+
+- [NO_RESPONSE] 
+  - src -> dst: 192.168.2.3:44860 -> 20.214.110.159:443 
+  - Proto: 6（TCP）
+  - Rule: Source sent packets but received 0 response packets
+  - Data Field: nfstream.src2dst_packets, nfstream.dst2src_packets
+  - Evidence: {"s2d_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION、NO_RESPONSE(hit)]
+    - PortScan: [MANY_PACKETS_SHORT_TIME、PROTOCOL_MISMATCH、NON_STANDARD_PORT、NO_RESPONSE(hit)]
+    - PortKnocking: [NON_STANDARD_PORT、MANY_PACKETS_SHORT_TIME、NO_RESPONSE(hit)]
+    - ApplicationExhaustion: [MANY_PACKETS_SHORT_TIME、SMALL_PAYLOAD、NO_RESPONSE(hit)]
+
+- [NO_RESPONSE] 
+  - src -> dst: 192.168.2.3:41156 -> 20.214.108.227:443 
+  - Proto: 6（TCP）
+  - Rule: Source sent packets but received 0 response packets
+  - Data Field: nfstream.src2dst_packets, nfstream.dst2src_packets
+  - Evidence: {"s2d_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION、NO_RESPONSE(hit)]
+    - PortScan: [MANY_PACKETS_SHORT_TIME、PROTOCOL_MISMATCH、NON_STANDARD_PORT、NO_RESPONSE(hit)]
+    - PortKnocking: [NON_STANDARD_PORT、MANY_PACKETS_SHORT_TIME、NO_RESPONSE(hit)]
+    - ApplicationExhaustion: [MANY_PACKETS_SHORT_TIME、SMALL_PAYLOAD、NO_RESPONSE(hit)]
+
+- [NO_RESPONSE] 
+  - src -> dst: 192.168.2.3:41200 -> 20.214.108.227:443 
+  - Proto: 6（TCP）
+  - Rule: Source sent packets but received 0 response packets
+  - Data Field: nfstream.src2dst_packets, nfstream.dst2src_packets
+  - Evidence: {"s2d_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION、NO_RESPONSE(hit)]
+    - PortScan: [MANY_PACKETS_SHORT_TIME、PROTOCOL_MISMATCH、NON_STANDARD_PORT、NO_RESPONSE(hit)]
+    - PortKnocking: [NON_STANDARD_PORT、MANY_PACKETS_SHORT_TIME、NO_RESPONSE(hit)]
+    - ApplicationExhaustion: [MANY_PACKETS_SHORT_TIME、SMALL_PAYLOAD、NO_RESPONSE(hit)]
+
+- [NO_RESPONSE] 
+  - src -> dst: 192.168.2.3:41020 -> 20.214.108.227:443 
+  - Proto: 6（TCP）
+  - Rule: Source sent packets but received 0 response packets
+  - Data Field: nfstream.src2dst_packets, nfstream.dst2src_packets
+  - Evidence: {"s2d_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION、NO_RESPONSE(hit)]
+    - PortScan: [MANY_PACKETS_SHORT_TIME、PROTOCOL_MISMATCH、NON_STANDARD_PORT、NO_RESPONSE(hit)]
+    - PortKnocking: [NON_STANDARD_PORT、MANY_PACKETS_SHORT_TIME、NO_RESPONSE(hit)]
+    - ApplicationExhaustion: [MANY_PACKETS_SHORT_TIME、SMALL_PAYLOAD、NO_RESPONSE(hit)]
+
+- [NO_RESPONSE] 
+  - src -> dst: 192.168.2.3:45438 -> 4.194.51.51:443 
+  - Proto: 6（TCP）
+  - Rule: Source sent packets but received 0 response packets
+  - Data Field: nfstream.src2dst_packets, nfstream.dst2src_packets
+  - Evidence: {"s2d_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION、NO_RESPONSE(hit)]
+    - PortScan: [MANY_PACKETS_SHORT_TIME、PROTOCOL_MISMATCH、NON_STANDARD_PORT、NO_RESPONSE(hit)]
+    - PortKnocking: [NON_STANDARD_PORT、MANY_PACKETS_SHORT_TIME、NO_RESPONSE(hit)]
+    - ApplicationExhaustion: [MANY_PACKETS_SHORT_TIME、SMALL_PAYLOAD、NO_RESPONSE(hit)]
+
+- [NO_RESPONSE] 
+  - src -> dst: 192.168.2.3:45596 -> 4.194.51.51:443 
+  - Proto: 6（TCP）
+  - Rule: Source sent packets but received 0 response packets
+  - Data Field: nfstream.src2dst_packets, nfstream.dst2src_packets
+  - Evidence: {"s2d_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION、NO_RESPONSE(hit)]
+    - PortScan: [MANY_PACKETS_SHORT_TIME、PROTOCOL_MISMATCH、NON_STANDARD_PORT、NO_RESPONSE(hit)]
+    - PortKnocking: [NON_STANDARD_PORT、MANY_PACKETS_SHORT_TIME、NO_RESPONSE(hit)]
+    - ApplicationExhaustion: [MANY_PACKETS_SHORT_TIME、SMALL_PAYLOAD、NO_RESPONSE(hit)]
+
+- [NO_RESPONSE] 
+  - src -> dst: 192.168.2.3:41184 -> 20.214.108.227:443 
+  - Proto: 6（TCP）
+  - Rule: Source sent packets but received 0 response packets
+  - Data Field: nfstream.src2dst_packets, nfstream.dst2src_packets
+  - Evidence: {"s2d_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION、NO_RESPONSE(hit)]
+    - PortScan: [MANY_PACKETS_SHORT_TIME、PROTOCOL_MISMATCH、NON_STANDARD_PORT、NO_RESPONSE(hit)]
+    - PortKnocking: [NON_STANDARD_PORT、MANY_PACKETS_SHORT_TIME、NO_RESPONSE(hit)]
+    - ApplicationExhaustion: [MANY_PACKETS_SHORT_TIME、SMALL_PAYLOAD、NO_RESPONSE(hit)]
+
+- [NO_RESPONSE] 
+  - src -> dst: 192.168.2.3:45036 -> 20.214.110.159:443 
+  - Proto: 6（TCP）
+  - Rule: Source sent packets but received 0 response packets
+  - Data Field: nfstream.src2dst_packets, nfstream.dst2src_packets
+  - Evidence: {"s2d_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION、NO_RESPONSE(hit)]
+    - PortScan: [MANY_PACKETS_SHORT_TIME、PROTOCOL_MISMATCH、NON_STANDARD_PORT、NO_RESPONSE(hit)]
+    - PortKnocking: [NON_STANDARD_PORT、MANY_PACKETS_SHORT_TIME、NO_RESPONSE(hit)]
+    - ApplicationExhaustion: [MANY_PACKETS_SHORT_TIME、SMALL_PAYLOAD、NO_RESPONSE(hit)]
+
+- [NO_RESPONSE] 
+  - src -> dst: 192.168.2.3:44890 -> 20.214.110.159:443 
+  - Proto: 6（TCP）
+  - Rule: Source sent packets but received 0 response packets
+  - Data Field: nfstream.src2dst_packets, nfstream.dst2src_packets
+  - Evidence: {"s2d_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION、NO_RESPONSE(hit)]
+    - PortScan: [MANY_PACKETS_SHORT_TIME、PROTOCOL_MISMATCH、NON_STANDARD_PORT、NO_RESPONSE(hit)]
+    - PortKnocking: [NON_STANDARD_PORT、MANY_PACKETS_SHORT_TIME、NO_RESPONSE(hit)]
+    - ApplicationExhaustion: [MANY_PACKETS_SHORT_TIME、SMALL_PAYLOAD、NO_RESPONSE(hit)]
+
+- [NO_RESPONSE] 
+  - src -> dst: 192.168.2.3:45046 -> 20.214.110.159:443 
+  - Proto: 6（TCP）
+  - Rule: Source sent packets but received 0 response packets
+  - Data Field: nfstream.src2dst_packets, nfstream.dst2src_packets
+  - Evidence: {"s2d_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION、NO_RESPONSE(hit)]
+    - PortScan: [MANY_PACKETS_SHORT_TIME、PROTOCOL_MISMATCH、NON_STANDARD_PORT、NO_RESPONSE(hit)]
+    - PortKnocking: [NON_STANDARD_PORT、MANY_PACKETS_SHORT_TIME、NO_RESPONSE(hit)]
+    - ApplicationExhaustion: [MANY_PACKETS_SHORT_TIME、SMALL_PAYLOAD、NO_RESPONSE(hit)]
+
+- [NO_RESPONSE] 
+  - src -> dst: 192.168.2.3:45444 -> 4.194.51.51:443 
+  - Proto: 6（TCP）
+  - Rule: Source sent packets but received 0 response packets
+  - Data Field: nfstream.src2dst_packets, nfstream.dst2src_packets
+  - Evidence: {"s2d_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION、NO_RESPONSE(hit)]
+    - PortScan: [MANY_PACKETS_SHORT_TIME、PROTOCOL_MISMATCH、NON_STANDARD_PORT、NO_RESPONSE(hit)]
+    - PortKnocking: [NON_STANDARD_PORT、MANY_PACKETS_SHORT_TIME、NO_RESPONSE(hit)]
+    - ApplicationExhaustion: [MANY_PACKETS_SHORT_TIME、SMALL_PAYLOAD、NO_RESPONSE(hit)]
+
+- [NO_RESPONSE] 
+  - src -> dst: 192.168.2.3:45428 -> 4.194.51.51:443 
+  - Proto: 6（TCP）
+  - Rule: Source sent packets but received 0 response packets
+  - Data Field: nfstream.src2dst_packets, nfstream.dst2src_packets
+  - Evidence: {"s2d_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION、NO_RESPONSE(hit)]
+    - PortScan: [MANY_PACKETS_SHORT_TIME、PROTOCOL_MISMATCH、NON_STANDARD_PORT、NO_RESPONSE(hit)]
+    - PortKnocking: [NON_STANDARD_PORT、MANY_PACKETS_SHORT_TIME、NO_RESPONSE(hit)]
+    - ApplicationExhaustion: [MANY_PACKETS_SHORT_TIME、SMALL_PAYLOAD、NO_RESPONSE(hit)]
+
+- [NO_RESPONSE] 
+  - src -> dst: 192.168.2.3:44820 -> 20.214.110.159:443 
+  - Proto: 6（TCP）
+  - Rule: Source sent packets but received 0 response packets
+  - Data Field: nfstream.src2dst_packets, nfstream.dst2src_packets
+  - Evidence: {"s2d_pkts": 2.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION、NO_RESPONSE(hit)]
+    - PortScan: [MANY_PACKETS_SHORT_TIME、PROTOCOL_MISMATCH、NON_STANDARD_PORT、NO_RESPONSE(hit)]
+    - PortKnocking: [NON_STANDARD_PORT、MANY_PACKETS_SHORT_TIME、NO_RESPONSE(hit)]
+    - ApplicationExhaustion: [MANY_PACKETS_SHORT_TIME、SMALL_PAYLOAD、NO_RESPONSE(hit)]
+
+- [NO_RESPONSE] 
+  - src -> dst: 192.168.2.3:45608 -> 4.194.51.51:443 
+  - Proto: 6（TCP）
+  - Rule: Source sent packets but received 0 response packets
+  - Data Field: nfstream.src2dst_packets, nfstream.dst2src_packets
+  - Evidence: {"s2d_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION、NO_RESPONSE(hit)]
+    - PortScan: [MANY_PACKETS_SHORT_TIME、PROTOCOL_MISMATCH、NON_STANDARD_PORT、NO_RESPONSE(hit)]
+    - PortKnocking: [NON_STANDARD_PORT、MANY_PACKETS_SHORT_TIME、NO_RESPONSE(hit)]
+    - ApplicationExhaustion: [MANY_PACKETS_SHORT_TIME、SMALL_PAYLOAD、NO_RESPONSE(hit)]
+
+- [NO_RESPONSE] 
+  - src -> dst: 192.168.2.3:45042 -> 20.214.110.159:443 
+  - Proto: 6（TCP）
+  - Rule: Source sent packets but received 0 response packets
+  - Data Field: nfstream.src2dst_packets, nfstream.dst2src_packets
+  - Evidence: {"s2d_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION、NO_RESPONSE(hit)]
+    - PortScan: [MANY_PACKETS_SHORT_TIME、PROTOCOL_MISMATCH、NON_STANDARD_PORT、NO_RESPONSE(hit)]
+    - PortKnocking: [NON_STANDARD_PORT、MANY_PACKETS_SHORT_TIME、NO_RESPONSE(hit)]
+    - ApplicationExhaustion: [MANY_PACKETS_SHORT_TIME、SMALL_PAYLOAD、NO_RESPONSE(hit)]
+
+- [NO_RESPONSE] 
+  - src -> dst: 192.168.2.3:44866 -> 20.214.110.159:443 
+  - Proto: 6（TCP）
+  - Rule: Source sent packets but received 0 response packets
+  - Data Field: nfstream.src2dst_packets, nfstream.dst2src_packets
+  - Evidence: {"s2d_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION、NO_RESPONSE(hit)]
+    - PortScan: [MANY_PACKETS_SHORT_TIME、PROTOCOL_MISMATCH、NON_STANDARD_PORT、NO_RESPONSE(hit)]
+    - PortKnocking: [NON_STANDARD_PORT、MANY_PACKETS_SHORT_TIME、NO_RESPONSE(hit)]
+    - ApplicationExhaustion: [MANY_PACKETS_SHORT_TIME、SMALL_PAYLOAD、NO_RESPONSE(hit)]
+
+- [NO_RESPONSE] 
+  - src -> dst: 192.168.2.3:41424 -> 20.214.108.227:443 
+  - Proto: 6（TCP）
+  - Rule: Source sent packets but received 0 response packets
+  - Data Field: nfstream.src2dst_packets, nfstream.dst2src_packets
+  - Evidence: {"s2d_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION、NO_RESPONSE(hit)]
+    - PortScan: [MANY_PACKETS_SHORT_TIME、PROTOCOL_MISMATCH、NON_STANDARD_PORT、NO_RESPONSE(hit)]
+    - PortKnocking: [NON_STANDARD_PORT、MANY_PACKETS_SHORT_TIME、NO_RESPONSE(hit)]
+    - ApplicationExhaustion: [MANY_PACKETS_SHORT_TIME、SMALL_PAYLOAD、NO_RESPONSE(hit)]
+
+- [NO_RESPONSE] 
+  - src -> dst: 192.168.2.3:41370 -> 20.214.108.227:443 
+  - Proto: 6（TCP）
+  - Rule: Source sent packets but received 0 response packets
+  - Data Field: nfstream.src2dst_packets, nfstream.dst2src_packets
+  - Evidence: {"s2d_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION、NO_RESPONSE(hit)]
+    - PortScan: [MANY_PACKETS_SHORT_TIME、PROTOCOL_MISMATCH、NON_STANDARD_PORT、NO_RESPONSE(hit)]
+    - PortKnocking: [NON_STANDARD_PORT、MANY_PACKETS_SHORT_TIME、NO_RESPONSE(hit)]
+    - ApplicationExhaustion: [MANY_PACKETS_SHORT_TIME、SMALL_PAYLOAD、NO_RESPONSE(hit)]
+
+- [NO_RESPONSE] 
+  - src -> dst: 192.168.2.3:44948 -> 20.214.110.159:443 
+  - Proto: 6（TCP）
+  - Rule: Source sent packets but received 0 response packets
+  - Data Field: nfstream.src2dst_packets, nfstream.dst2src_packets
+  - Evidence: {"s2d_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION、NO_RESPONSE(hit)]
+    - PortScan: [MANY_PACKETS_SHORT_TIME、PROTOCOL_MISMATCH、NON_STANDARD_PORT、NO_RESPONSE(hit)]
+    - PortKnocking: [NON_STANDARD_PORT、MANY_PACKETS_SHORT_TIME、NO_RESPONSE(hit)]
+    - ApplicationExhaustion: [MANY_PACKETS_SHORT_TIME、SMALL_PAYLOAD、NO_RESPONSE(hit)]
+
+- [NO_RESPONSE] 
+  - src -> dst: 192.168.2.3:45860 -> 4.194.51.51:443 
+  - Proto: 6（TCP）
+  - Rule: Source sent packets but received 0 response packets
+  - Data Field: nfstream.src2dst_packets, nfstream.dst2src_packets
+  - Evidence: {"s2d_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION、NO_RESPONSE(hit)]
+    - PortScan: [MANY_PACKETS_SHORT_TIME、PROTOCOL_MISMATCH、NON_STANDARD_PORT、NO_RESPONSE(hit)]
+    - PortKnocking: [NON_STANDARD_PORT、MANY_PACKETS_SHORT_TIME、NO_RESPONSE(hit)]
+    - ApplicationExhaustion: [MANY_PACKETS_SHORT_TIME、SMALL_PAYLOAD、NO_RESPONSE(hit)]
+
+- [NO_RESPONSE] 
+  - src -> dst: 192.168.2.3:45856 -> 4.194.51.51:443 
+  - Proto: 6（TCP）
+  - Rule: Source sent packets but received 0 response packets
+  - Data Field: nfstream.src2dst_packets, nfstream.dst2src_packets
+  - Evidence: {"s2d_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION、NO_RESPONSE(hit)]
+    - PortScan: [MANY_PACKETS_SHORT_TIME、PROTOCOL_MISMATCH、NON_STANDARD_PORT、NO_RESPONSE(hit)]
+    - PortKnocking: [NON_STANDARD_PORT、MANY_PACKETS_SHORT_TIME、NO_RESPONSE(hit)]
+    - ApplicationExhaustion: [MANY_PACKETS_SHORT_TIME、SMALL_PAYLOAD、NO_RESPONSE(hit)]
+
+- [NO_RESPONSE] 
+  - src -> dst: 192.168.2.3:45520 -> 4.194.51.51:443 
+  - Proto: 6（TCP）
+  - Rule: Source sent packets but received 0 response packets
+  - Data Field: nfstream.src2dst_packets, nfstream.dst2src_packets
+  - Evidence: {"s2d_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION、NO_RESPONSE(hit)]
+    - PortScan: [MANY_PACKETS_SHORT_TIME、PROTOCOL_MISMATCH、NON_STANDARD_PORT、NO_RESPONSE(hit)]
+    - PortKnocking: [NON_STANDARD_PORT、MANY_PACKETS_SHORT_TIME、NO_RESPONSE(hit)]
+    - ApplicationExhaustion: [MANY_PACKETS_SHORT_TIME、SMALL_PAYLOAD、NO_RESPONSE(hit)]
+
+- [NO_RESPONSE] 
+  - src -> dst: 192.168.2.3:41420 -> 20.214.108.227:443 
+  - Proto: 6（TCP）
+  - Rule: Source sent packets but received 0 response packets
+  - Data Field: nfstream.src2dst_packets, nfstream.dst2src_packets
+  - Evidence: {"s2d_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION、NO_RESPONSE(hit)]
+    - PortScan: [MANY_PACKETS_SHORT_TIME、PROTOCOL_MISMATCH、NON_STANDARD_PORT、NO_RESPONSE(hit)]
+    - PortKnocking: [NON_STANDARD_PORT、MANY_PACKETS_SHORT_TIME、NO_RESPONSE(hit)]
+    - ApplicationExhaustion: [MANY_PACKETS_SHORT_TIME、SMALL_PAYLOAD、NO_RESPONSE(hit)]
+
+- [NO_RESPONSE] 
+  - src -> dst: 192.168.2.3:45298 -> 20.214.110.159:443 
+  - Proto: 6（TCP）
+  - Rule: Source sent packets but received 0 response packets
+  - Data Field: nfstream.src2dst_packets, nfstream.dst2src_packets
+  - Evidence: {"s2d_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION、NO_RESPONSE(hit)]
+    - PortScan: [MANY_PACKETS_SHORT_TIME、PROTOCOL_MISMATCH、NON_STANDARD_PORT、NO_RESPONSE(hit)]
+    - PortKnocking: [NON_STANDARD_PORT、MANY_PACKETS_SHORT_TIME、NO_RESPONSE(hit)]
+    - ApplicationExhaustion: [MANY_PACKETS_SHORT_TIME、SMALL_PAYLOAD、NO_RESPONSE(hit)]
+
+- [NO_RESPONSE] 
+  - src -> dst: 192.168.2.3:41432 -> 20.214.108.227:443 
+  - Proto: 6（TCP）
+  - Rule: Source sent packets but received 0 response packets
+  - Data Field: nfstream.src2dst_packets, nfstream.dst2src_packets
+  - Evidence: {"s2d_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION、NO_RESPONSE(hit)]
+    - PortScan: [MANY_PACKETS_SHORT_TIME、PROTOCOL_MISMATCH、NON_STANDARD_PORT、NO_RESPONSE(hit)]
+    - PortKnocking: [NON_STANDARD_PORT、MANY_PACKETS_SHORT_TIME、NO_RESPONSE(hit)]
+    - ApplicationExhaustion: [MANY_PACKETS_SHORT_TIME、SMALL_PAYLOAD、NO_RESPONSE(hit)]
+
+- [NO_RESPONSE] 
+  - src -> dst: 192.168.2.3:45310 -> 20.214.110.159:443 
+  - Proto: 6（TCP）
+  - Rule: Source sent packets but received 0 response packets
+  - Data Field: nfstream.src2dst_packets, nfstream.dst2src_packets
+  - Evidence: {"s2d_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION、NO_RESPONSE(hit)]
+    - PortScan: [MANY_PACKETS_SHORT_TIME、PROTOCOL_MISMATCH、NON_STANDARD_PORT、NO_RESPONSE(hit)]
+    - PortKnocking: [NON_STANDARD_PORT、MANY_PACKETS_SHORT_TIME、NO_RESPONSE(hit)]
+    - ApplicationExhaustion: [MANY_PACKETS_SHORT_TIME、SMALL_PAYLOAD、NO_RESPONSE(hit)]
+
+- [NO_RESPONSE] 
+  - src -> dst: 192.168.2.3:45010 -> 20.214.110.159:443 
+  - Proto: 6（TCP）
+  - Rule: Source sent packets but received 0 response packets
+  - Data Field: nfstream.src2dst_packets, nfstream.dst2src_packets
+  - Evidence: {"s2d_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION、NO_RESPONSE(hit)]
+    - PortScan: [MANY_PACKETS_SHORT_TIME、PROTOCOL_MISMATCH、NON_STANDARD_PORT、NO_RESPONSE(hit)]
+    - PortKnocking: [NON_STANDARD_PORT、MANY_PACKETS_SHORT_TIME、NO_RESPONSE(hit)]
+    - ApplicationExhaustion: [MANY_PACKETS_SHORT_TIME、SMALL_PAYLOAD、NO_RESPONSE(hit)]
+
+- [NO_RESPONSE] 
+  - src -> dst: 192.168.2.3:45294 -> 20.214.110.159:443 
+  - Proto: 6（TCP）
+  - Rule: Source sent packets but received 0 response packets
+  - Data Field: nfstream.src2dst_packets, nfstream.dst2src_packets
+  - Evidence: {"s2d_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION、NO_RESPONSE(hit)]
+    - PortScan: [MANY_PACKETS_SHORT_TIME、PROTOCOL_MISMATCH、NON_STANDARD_PORT、NO_RESPONSE(hit)]
+    - PortKnocking: [NON_STANDARD_PORT、MANY_PACKETS_SHORT_TIME、NO_RESPONSE(hit)]
+    - ApplicationExhaustion: [MANY_PACKETS_SHORT_TIME、SMALL_PAYLOAD、NO_RESPONSE(hit)]
+
+- [NO_RESPONSE] 
+  - src -> dst: 192.168.2.3:41118 -> 20.214.108.227:443 
+  - Proto: 6（TCP）
+  - Rule: Source sent packets but received 0 response packets
+  - Data Field: nfstream.src2dst_packets, nfstream.dst2src_packets
+  - Evidence: {"s2d_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION、NO_RESPONSE(hit)]
+    - PortScan: [MANY_PACKETS_SHORT_TIME、PROTOCOL_MISMATCH、NON_STANDARD_PORT、NO_RESPONSE(hit)]
+    - PortKnocking: [NON_STANDARD_PORT、MANY_PACKETS_SHORT_TIME、NO_RESPONSE(hit)]
+    - ApplicationExhaustion: [MANY_PACKETS_SHORT_TIME、SMALL_PAYLOAD、NO_RESPONSE(hit)]
+
+- [NO_RESPONSE] 
+  - src -> dst: 192.168.2.3:41416 -> 20.214.108.227:443 
+  - Proto: 6（TCP）
+  - Rule: Source sent packets but received 0 response packets
+  - Data Field: nfstream.src2dst_packets, nfstream.dst2src_packets
+  - Evidence: {"s2d_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION、NO_RESPONSE(hit)]
+    - PortScan: [MANY_PACKETS_SHORT_TIME、PROTOCOL_MISMATCH、NON_STANDARD_PORT、NO_RESPONSE(hit)]
+    - PortKnocking: [NON_STANDARD_PORT、MANY_PACKETS_SHORT_TIME、NO_RESPONSE(hit)]
+    - ApplicationExhaustion: [MANY_PACKETS_SHORT_TIME、SMALL_PAYLOAD、NO_RESPONSE(hit)]
+
+- [NO_RESPONSE] 
+  - src -> dst: 192.168.2.3:45816 -> 4.194.51.51:443 
+  - Proto: 6（TCP）
+  - Rule: Source sent packets but received 0 response packets
+  - Data Field: nfstream.src2dst_packets, nfstream.dst2src_packets
+  - Evidence: {"s2d_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION、NO_RESPONSE(hit)]
+    - PortScan: [MANY_PACKETS_SHORT_TIME、PROTOCOL_MISMATCH、NON_STANDARD_PORT、NO_RESPONSE(hit)]
+    - PortKnocking: [NON_STANDARD_PORT、MANY_PACKETS_SHORT_TIME、NO_RESPONSE(hit)]
+    - ApplicationExhaustion: [MANY_PACKETS_SHORT_TIME、SMALL_PAYLOAD、NO_RESPONSE(hit)]
+
+- [NO_RESPONSE] 
+  - src -> dst: 192.168.2.3:41240 -> 20.214.108.227:443 
+  - Proto: 6（TCP）
+  - Rule: Source sent packets but received 0 response packets
+  - Data Field: nfstream.src2dst_packets, nfstream.dst2src_packets
+  - Evidence: {"s2d_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION、NO_RESPONSE(hit)]
+    - PortScan: [MANY_PACKETS_SHORT_TIME、PROTOCOL_MISMATCH、NON_STANDARD_PORT、NO_RESPONSE(hit)]
+    - PortKnocking: [NON_STANDARD_PORT、MANY_PACKETS_SHORT_TIME、NO_RESPONSE(hit)]
+    - ApplicationExhaustion: [MANY_PACKETS_SHORT_TIME、SMALL_PAYLOAD、NO_RESPONSE(hit)]
+
+- [NO_RESPONSE] 
+  - src -> dst: 192.168.2.3:45306 -> 20.214.110.159:443 
+  - Proto: 6（TCP）
+  - Rule: Source sent packets but received 0 response packets
+  - Data Field: nfstream.src2dst_packets, nfstream.dst2src_packets
+  - Evidence: {"s2d_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION、NO_RESPONSE(hit)]
+    - PortScan: [MANY_PACKETS_SHORT_TIME、PROTOCOL_MISMATCH、NON_STANDARD_PORT、NO_RESPONSE(hit)]
+    - PortKnocking: [NON_STANDARD_PORT、MANY_PACKETS_SHORT_TIME、NO_RESPONSE(hit)]
+    - ApplicationExhaustion: [MANY_PACKETS_SHORT_TIME、SMALL_PAYLOAD、NO_RESPONSE(hit)]
+
+- [NO_RESPONSE] 
+  - src -> dst: 192.168.2.3:45532 -> 4.194.51.51:443 
+  - Proto: 6（TCP）
+  - Rule: Source sent packets but received 0 response packets
+  - Data Field: nfstream.src2dst_packets, nfstream.dst2src_packets
+  - Evidence: {"s2d_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION、NO_RESPONSE(hit)]
+    - PortScan: [MANY_PACKETS_SHORT_TIME、PROTOCOL_MISMATCH、NON_STANDARD_PORT、NO_RESPONSE(hit)]
+    - PortKnocking: [NON_STANDARD_PORT、MANY_PACKETS_SHORT_TIME、NO_RESPONSE(hit)]
+    - ApplicationExhaustion: [MANY_PACKETS_SHORT_TIME、SMALL_PAYLOAD、NO_RESPONSE(hit)]
+
+- [NO_RESPONSE] 
+  - src -> dst: 192.168.2.3:45290 -> 20.214.110.159:443 
+  - Proto: 6（TCP）
+  - Rule: Source sent packets but received 0 response packets
+  - Data Field: nfstream.src2dst_packets, nfstream.dst2src_packets
+  - Evidence: {"s2d_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION、NO_RESPONSE(hit)]
+    - PortScan: [MANY_PACKETS_SHORT_TIME、PROTOCOL_MISMATCH、NON_STANDARD_PORT、NO_RESPONSE(hit)]
+    - PortKnocking: [NON_STANDARD_PORT、MANY_PACKETS_SHORT_TIME、NO_RESPONSE(hit)]
+    - ApplicationExhaustion: [MANY_PACKETS_SHORT_TIME、SMALL_PAYLOAD、NO_RESPONSE(hit)]
+
+- [NO_RESPONSE] 
+  - src -> dst: 192.168.2.3:45282 -> 20.214.110.159:443 
+  - Proto: 6（TCP）
+  - Rule: Source sent packets but received 0 response packets
+  - Data Field: nfstream.src2dst_packets, nfstream.dst2src_packets
+  - Evidence: {"s2d_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION、NO_RESPONSE(hit)]
+    - PortScan: [MANY_PACKETS_SHORT_TIME、PROTOCOL_MISMATCH、NON_STANDARD_PORT、NO_RESPONSE(hit)]
+    - PortKnocking: [NON_STANDARD_PORT、MANY_PACKETS_SHORT_TIME、NO_RESPONSE(hit)]
+    - ApplicationExhaustion: [MANY_PACKETS_SHORT_TIME、SMALL_PAYLOAD、NO_RESPONSE(hit)]
+
+- [NO_RESPONSE] 
+  - src -> dst: 192.168.2.3:41256 -> 20.214.108.227:443 
+  - Proto: 6（TCP）
+  - Rule: Source sent packets but received 0 response packets
+  - Data Field: nfstream.src2dst_packets, nfstream.dst2src_packets
+  - Evidence: {"s2d_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION、NO_RESPONSE(hit)]
+    - PortScan: [MANY_PACKETS_SHORT_TIME、PROTOCOL_MISMATCH、NON_STANDARD_PORT、NO_RESPONSE(hit)]
+    - PortKnocking: [NON_STANDARD_PORT、MANY_PACKETS_SHORT_TIME、NO_RESPONSE(hit)]
+    - ApplicationExhaustion: [MANY_PACKETS_SHORT_TIME、SMALL_PAYLOAD、NO_RESPONSE(hit)]
+
+- [NO_RESPONSE] 
+  - src -> dst: 192.168.2.3:45734 -> 4.194.51.51:443 
+  - Proto: 6（TCP）
+  - Rule: Source sent packets but received 0 response packets
+  - Data Field: nfstream.src2dst_packets, nfstream.dst2src_packets
+  - Evidence: {"s2d_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION、NO_RESPONSE(hit)]
+    - PortScan: [MANY_PACKETS_SHORT_TIME、PROTOCOL_MISMATCH、NON_STANDARD_PORT、NO_RESPONSE(hit)]
+    - PortKnocking: [NON_STANDARD_PORT、MANY_PACKETS_SHORT_TIME、NO_RESPONSE(hit)]
+    - ApplicationExhaustion: [MANY_PACKETS_SHORT_TIME、SMALL_PAYLOAD、NO_RESPONSE(hit)]
+
+- [NO_RESPONSE] 
+  - src -> dst: 192.168.2.3:41384 -> 20.214.108.227:443 
+  - Proto: 6（TCP）
+  - Rule: Source sent packets but received 0 response packets
+  - Data Field: nfstream.src2dst_packets, nfstream.dst2src_packets
+  - Evidence: {"s2d_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION、NO_RESPONSE(hit)]
+    - PortScan: [MANY_PACKETS_SHORT_TIME、PROTOCOL_MISMATCH、NON_STANDARD_PORT、NO_RESPONSE(hit)]
+    - PortKnocking: [NON_STANDARD_PORT、MANY_PACKETS_SHORT_TIME、NO_RESPONSE(hit)]
+    - ApplicationExhaustion: [MANY_PACKETS_SHORT_TIME、SMALL_PAYLOAD、NO_RESPONSE(hit)]
+
+- [NO_RESPONSE] 
+  - src -> dst: 192.168.2.3:41368 -> 20.214.108.227:443 
+  - Proto: 6（TCP）
+  - Rule: Source sent packets but received 0 response packets
+  - Data Field: nfstream.src2dst_packets, nfstream.dst2src_packets
+  - Evidence: {"s2d_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION、NO_RESPONSE(hit)]
+    - PortScan: [MANY_PACKETS_SHORT_TIME、PROTOCOL_MISMATCH、NON_STANDARD_PORT、NO_RESPONSE(hit)]
+    - PortKnocking: [NON_STANDARD_PORT、MANY_PACKETS_SHORT_TIME、NO_RESPONSE(hit)]
+    - ApplicationExhaustion: [MANY_PACKETS_SHORT_TIME、SMALL_PAYLOAD、NO_RESPONSE(hit)]
+
+- [NO_RESPONSE] 
+  - src -> dst: 192.168.2.3:41428 -> 20.214.108.227:443 
+  - Proto: 6（TCP）
+  - Rule: Source sent packets but received 0 response packets
+  - Data Field: nfstream.src2dst_packets, nfstream.dst2src_packets
+  - Evidence: {"s2d_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION、NO_RESPONSE(hit)]
+    - PortScan: [MANY_PACKETS_SHORT_TIME、PROTOCOL_MISMATCH、NON_STANDARD_PORT、NO_RESPONSE(hit)]
+    - PortKnocking: [NON_STANDARD_PORT、MANY_PACKETS_SHORT_TIME、NO_RESPONSE(hit)]
+    - ApplicationExhaustion: [MANY_PACKETS_SHORT_TIME、SMALL_PAYLOAD、NO_RESPONSE(hit)]
+
+- [LOW_INTERACTION] 
+  - src -> dst: 192.168.2.3:44962 -> 20.214.110.159:443 
+  - Proto: 6（TCP）
+  - Rule: Total bidirectional packets <= 3
+  - Data Field: nfstream.bidirectional_packets
+  - Evidence: {"total_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION(hit)、NO_RESPONSE]
+
+- [LOW_INTERACTION] 
+  - src -> dst: 192.168.2.3:45556 -> 4.194.51.51:443 
+  - Proto: 6（TCP）
+  - Rule: Total bidirectional packets <= 3
+  - Data Field: nfstream.bidirectional_packets
+  - Evidence: {"total_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION(hit)、NO_RESPONSE]
+
+- [LOW_INTERACTION] 
+  - src -> dst: 192.168.2.3:48127 -> 119.29.29.29:53 
+  - Proto: 17（UDP）
+  - Rule: Total bidirectional packets <= 3
+  - Data Field: nfstream.bidirectional_packets
+  - Evidence: {"total_pkts": 2.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION(hit)、NO_RESPONSE]
+
+- [LOW_INTERACTION] 
+  - src -> dst: 192.168.2.3:45022 -> 20.214.110.159:443 
+  - Proto: 6（TCP）
+  - Rule: Total bidirectional packets <= 3
+  - Data Field: nfstream.bidirectional_packets
+  - Evidence: {"total_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION(hit)、NO_RESPONSE]
+
+- [LOW_INTERACTION] 
+  - src -> dst: 192.168.2.3:45724 -> 4.194.51.51:443 
+  - Proto: 6（TCP）
+  - Rule: Total bidirectional packets <= 3
+  - Data Field: nfstream.bidirectional_packets
+  - Evidence: {"total_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION(hit)、NO_RESPONSE]
+
+- [LOW_INTERACTION] 
+  - src -> dst: 192.168.2.3:45804 -> 4.194.51.51:443 
+  - Proto: 6（TCP）
+  - Rule: Total bidirectional packets <= 3
+  - Data Field: nfstream.bidirectional_packets
+  - Evidence: {"total_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION(hit)、NO_RESPONSE]
+
+- [LOW_INTERACTION] 
+  - src -> dst: 192.168.2.3:41440 -> 20.214.108.227:443 
+  - Proto: 6（TCP）
+  - Rule: Total bidirectional packets <= 3
+  - Data Field: nfstream.bidirectional_packets
+  - Evidence: {"total_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION(hit)、NO_RESPONSE]
+
+- [LOW_INTERACTION] 
+  - src -> dst: 192.168.2.3:41460 -> 20.214.108.227:443 
+  - Proto: 6（TCP）
+  - Rule: Total bidirectional packets <= 3
+  - Data Field: nfstream.bidirectional_packets
+  - Evidence: {"total_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION(hit)、NO_RESPONSE]
+
+- [LOW_INTERACTION] 
+  - src -> dst: 192.168.2.3:42957 -> 223.5.5.5:53 
+  - Proto: 17（UDP）
+  - Rule: Total bidirectional packets <= 3
+  - Data Field: nfstream.bidirectional_packets
+  - Evidence: {"total_pkts": 2.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION(hit)、NO_RESPONSE]
+
+- [LOW_INTERACTION] 
+  - src -> dst: 192.168.2.3:45448 -> 4.194.51.51:443 
+  - Proto: 6（TCP）
+  - Rule: Total bidirectional packets <= 3
+  - Data Field: nfstream.bidirectional_packets
+  - Evidence: {"total_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION(hit)、NO_RESPONSE]
+
+- [LOW_INTERACTION] 
+  - src -> dst: 192.168.2.3:41164 -> 20.214.108.227:443 
+  - Proto: 6（TCP）
+  - Rule: Total bidirectional packets <= 3
+  - Data Field: nfstream.bidirectional_packets
+  - Evidence: {"total_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION(hit)、NO_RESPONSE]
+
+- [LOW_INTERACTION] 
+  - src -> dst: 192.168.2.3:45696 -> 4.194.51.51:443 
+  - Proto: 6（TCP）
+  - Rule: Total bidirectional packets <= 3
+  - Data Field: nfstream.bidirectional_packets
+  - Evidence: {"total_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION(hit)、NO_RESPONSE]
+
+- [LOW_INTERACTION] 
+  - src -> dst: 192.168.2.3:41412 -> 20.214.108.227:443 
+  - Proto: 6（TCP）
+  - Rule: Total bidirectional packets <= 3
+  - Data Field: nfstream.bidirectional_packets
+  - Evidence: {"total_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION(hit)、NO_RESPONSE]
+
+- [LOW_INTERACTION] 
+  - src -> dst: 192.168.2.3:45760 -> 4.194.51.51:443 
+  - Proto: 6（TCP）
+  - Rule: Total bidirectional packets <= 3
+  - Data Field: nfstream.bidirectional_packets
+  - Evidence: {"total_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION(hit)、NO_RESPONSE]
+
+- [LOW_INTERACTION] 
+  - src -> dst: 192.168.2.3:41152 -> 20.214.108.227:443 
+  - Proto: 6（TCP）
+  - Rule: Total bidirectional packets <= 3
+  - Data Field: nfstream.bidirectional_packets
+  - Evidence: {"total_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION(hit)、NO_RESPONSE]
+
+- [LOW_INTERACTION] 
+  - src -> dst: 192.168.2.3:48607 -> 1.0.0.1:53 
+  - Proto: 17（UDP）
+  - Rule: Total bidirectional packets <= 3
+  - Data Field: nfstream.bidirectional_packets
+  - Evidence: {"total_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION(hit)、NO_RESPONSE]
+
+- [LOW_INTERACTION] 
+  - src -> dst: 192.168.2.3:45684 -> 4.194.51.51:443 
+  - Proto: 6（TCP）
+  - Rule: Total bidirectional packets <= 3
+  - Data Field: nfstream.bidirectional_packets
+  - Evidence: {"total_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION(hit)、NO_RESPONSE]
+
+- [LOW_INTERACTION] 
+  - src -> dst: 192.168.2.3:45206 -> 20.214.110.159:443 
+  - Proto: 6（TCP）
+  - Rule: Total bidirectional packets <= 3
+  - Data Field: nfstream.bidirectional_packets
+  - Evidence: {"total_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION(hit)、NO_RESPONSE]
+
+- [LOW_INTERACTION] 
+  - src -> dst: 192.168.2.3:48629 -> 119.29.29.29:53 
+  - Proto: 17（UDP）
+  - Rule: Total bidirectional packets <= 3
+  - Data Field: nfstream.bidirectional_packets
+  - Evidence: {"total_pkts": 2.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION(hit)、NO_RESPONSE]
+
+- [LOW_INTERACTION] 
+  - src -> dst: 192.168.2.3:44878 -> 20.214.110.159:443 
+  - Proto: 6（TCP）
+  - Rule: Total bidirectional packets <= 3
+  - Data Field: nfstream.bidirectional_packets
+  - Evidence: {"total_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION(hit)、NO_RESPONSE]
+
+- [LOW_INTERACTION] 
+  - src -> dst: 192.168.2.3:45484 -> 4.194.51.51:443 
+  - Proto: 6（TCP）
+  - Rule: Total bidirectional packets <= 3
+  - Data Field: nfstream.bidirectional_packets
+  - Evidence: {"total_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION(hit)、NO_RESPONSE]
+
+- [LOW_INTERACTION] 
+  - src -> dst: 192.168.2.3:41030 -> 20.214.108.227:443 
+  - Proto: 6（TCP）
+  - Rule: Total bidirectional packets <= 3
+  - Data Field: nfstream.bidirectional_packets
+  - Evidence: {"total_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION(hit)、NO_RESPONSE]
+
+- [LOW_INTERACTION] 
+  - src -> dst: 192.168.2.3:44934 -> 20.214.110.159:443 
+  - Proto: 6（TCP）
+  - Rule: Total bidirectional packets <= 3
+  - Data Field: nfstream.bidirectional_packets
+  - Evidence: {"total_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION(hit)、NO_RESPONSE]
+
+- [LOW_INTERACTION] 
+  - src -> dst: 192.168.2.3:44850 -> 20.214.110.159:443 
+  - Proto: 6（TCP）
+  - Rule: Total bidirectional packets <= 3
+  - Data Field: nfstream.bidirectional_packets
+  - Evidence: {"total_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION(hit)、NO_RESPONSE]
+
+- [LOW_INTERACTION] 
+  - src -> dst: 192.168.2.3:44861 -> 20.214.110.159:443 
+  - Proto: 6（TCP）
+  - Rule: Total bidirectional packets <= 3
+  - Data Field: nfstream.bidirectional_packets
+  - Evidence: {"total_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION(hit)、NO_RESPONSE]
+
+- [LOW_INTERACTION] 
+  - src -> dst: 192.168.2.3:44860 -> 20.214.110.159:443 
+  - Proto: 6（TCP）
+  - Rule: Total bidirectional packets <= 3
+  - Data Field: nfstream.bidirectional_packets
+  - Evidence: {"total_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION(hit)、NO_RESPONSE]
+
+- [LOW_INTERACTION] 
+  - src -> dst: 192.168.2.3:41156 -> 20.214.108.227:443 
+  - Proto: 6（TCP）
+  - Rule: Total bidirectional packets <= 3
+  - Data Field: nfstream.bidirectional_packets
+  - Evidence: {"total_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION(hit)、NO_RESPONSE]
+
+- [LOW_INTERACTION] 
+  - src -> dst: 192.168.2.3:46107 -> 8.8.4.4:53 
+  - Proto: 17（UDP）
+  - Rule: Total bidirectional packets <= 3
+  - Data Field: nfstream.bidirectional_packets
+  - Evidence: {"total_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION(hit)、NO_RESPONSE]
+
+- [LOW_INTERACTION] 
+  - src -> dst: 192.168.2.3:41200 -> 20.214.108.227:443 
+  - Proto: 6（TCP）
+  - Rule: Total bidirectional packets <= 3
+  - Data Field: nfstream.bidirectional_packets
+  - Evidence: {"total_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION(hit)、NO_RESPONSE]
+
+- [LOW_INTERACTION] 
+  - src -> dst: 192.168.2.3:41020 -> 20.214.108.227:443 
+  - Proto: 6（TCP）
+  - Rule: Total bidirectional packets <= 3
+  - Data Field: nfstream.bidirectional_packets
+  - Evidence: {"total_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION(hit)、NO_RESPONSE]
+
+- [LOW_INTERACTION] 
+  - src -> dst: 192.168.2.3:45438 -> 4.194.51.51:443 
+  - Proto: 6（TCP）
+  - Rule: Total bidirectional packets <= 3
+  - Data Field: nfstream.bidirectional_packets
+  - Evidence: {"total_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION(hit)、NO_RESPONSE]
+
+- [LOW_INTERACTION] 
+  - src -> dst: 192.168.2.3:45596 -> 4.194.51.51:443 
+  - Proto: 6（TCP）
+  - Rule: Total bidirectional packets <= 3
+  - Data Field: nfstream.bidirectional_packets
+  - Evidence: {"total_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION(hit)、NO_RESPONSE]
+
+- [LOW_INTERACTION] 
+  - src -> dst: 192.168.2.3:41184 -> 20.214.108.227:443 
+  - Proto: 6（TCP）
+  - Rule: Total bidirectional packets <= 3
+  - Data Field: nfstream.bidirectional_packets
+  - Evidence: {"total_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION(hit)、NO_RESPONSE]
+
+- [LOW_INTERACTION] 
+  - src -> dst: 192.168.2.3:45036 -> 20.214.110.159:443 
+  - Proto: 6（TCP）
+  - Rule: Total bidirectional packets <= 3
+  - Data Field: nfstream.bidirectional_packets
+  - Evidence: {"total_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION(hit)、NO_RESPONSE]
+
+- [LOW_INTERACTION] 
+  - src -> dst: 192.168.2.3:44890 -> 20.214.110.159:443 
+  - Proto: 6（TCP）
+  - Rule: Total bidirectional packets <= 3
+  - Data Field: nfstream.bidirectional_packets
+  - Evidence: {"total_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION(hit)、NO_RESPONSE]
+
+- [LOW_INTERACTION] 
+  - src -> dst: 192.168.2.3:45046 -> 20.214.110.159:443 
+  - Proto: 6（TCP）
+  - Rule: Total bidirectional packets <= 3
+  - Data Field: nfstream.bidirectional_packets
+  - Evidence: {"total_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION(hit)、NO_RESPONSE]
+
+- [LOW_INTERACTION] 
+  - src -> dst: 192.168.2.3:45444 -> 4.194.51.51:443 
+  - Proto: 6（TCP）
+  - Rule: Total bidirectional packets <= 3
+  - Data Field: nfstream.bidirectional_packets
+  - Evidence: {"total_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION(hit)、NO_RESPONSE]
+
+- [LOW_INTERACTION] 
+  - src -> dst: 192.168.2.3:39437 -> 223.5.5.5:53 
+  - Proto: 17（UDP）
+  - Rule: Total bidirectional packets <= 3
+  - Data Field: nfstream.bidirectional_packets
+  - Evidence: {"total_pkts": 2.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION(hit)、NO_RESPONSE]
+
+- [LOW_INTERACTION] 
+  - src -> dst: 192.168.2.3:45428 -> 4.194.51.51:443 
+  - Proto: 6（TCP）
+  - Rule: Total bidirectional packets <= 3
+  - Data Field: nfstream.bidirectional_packets
+  - Evidence: {"total_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION(hit)、NO_RESPONSE]
+
+- [LOW_INTERACTION] 
+  - src -> dst: 192.168.2.3:44820 -> 20.214.110.159:443 
+  - Proto: 6（TCP）
+  - Rule: Total bidirectional packets <= 3
+  - Data Field: nfstream.bidirectional_packets
+  - Evidence: {"total_pkts": 2.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION(hit)、NO_RESPONSE]
+
+- [LOW_INTERACTION] 
+  - src -> dst: 192.168.2.3:45608 -> 4.194.51.51:443 
+  - Proto: 6（TCP）
+  - Rule: Total bidirectional packets <= 3
+  - Data Field: nfstream.bidirectional_packets
+  - Evidence: {"total_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION(hit)、NO_RESPONSE]
+
+- [LOW_INTERACTION] 
+  - src -> dst: 192.168.2.3:45042 -> 20.214.110.159:443 
+  - Proto: 6（TCP）
+  - Rule: Total bidirectional packets <= 3
+  - Data Field: nfstream.bidirectional_packets
+  - Evidence: {"total_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION(hit)、NO_RESPONSE]
+
+- [LOW_INTERACTION] 
+  - src -> dst: 192.168.2.3:44866 -> 20.214.110.159:443 
+  - Proto: 6（TCP）
+  - Rule: Total bidirectional packets <= 3
+  - Data Field: nfstream.bidirectional_packets
+  - Evidence: {"total_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION(hit)、NO_RESPONSE]
+
+- [LOW_INTERACTION] 
+  - src -> dst: 192.168.2.3:41424 -> 20.214.108.227:443 
+  - Proto: 6（TCP）
+  - Rule: Total bidirectional packets <= 3
+  - Data Field: nfstream.bidirectional_packets
+  - Evidence: {"total_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION(hit)、NO_RESPONSE]
+
+- [LOW_INTERACTION] 
+  - src -> dst: 192.168.2.3:41370 -> 20.214.108.227:443 
+  - Proto: 6（TCP）
+  - Rule: Total bidirectional packets <= 3
+  - Data Field: nfstream.bidirectional_packets
+  - Evidence: {"total_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION(hit)、NO_RESPONSE]
+
+- [LOW_INTERACTION] 
+  - src -> dst: 192.168.2.3:44948 -> 20.214.110.159:443 
+  - Proto: 6（TCP）
+  - Rule: Total bidirectional packets <= 3
+  - Data Field: nfstream.bidirectional_packets
+  - Evidence: {"total_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION(hit)、NO_RESPONSE]
+
+- [LOW_INTERACTION] 
+  - src -> dst: 192.168.2.3:45860 -> 4.194.51.51:443 
+  - Proto: 6（TCP）
+  - Rule: Total bidirectional packets <= 3
+  - Data Field: nfstream.bidirectional_packets
+  - Evidence: {"total_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION(hit)、NO_RESPONSE]
+
+- [LOW_INTERACTION] 
+  - src -> dst: 192.168.2.3:45856 -> 4.194.51.51:443 
+  - Proto: 6（TCP）
+  - Rule: Total bidirectional packets <= 3
+  - Data Field: nfstream.bidirectional_packets
+  - Evidence: {"total_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION(hit)、NO_RESPONSE]
+
+- [LOW_INTERACTION] 
+  - src -> dst: 192.168.2.3:45520 -> 4.194.51.51:443 
+  - Proto: 6（TCP）
+  - Rule: Total bidirectional packets <= 3
+  - Data Field: nfstream.bidirectional_packets
+  - Evidence: {"total_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION(hit)、NO_RESPONSE]
+
+- [LOW_INTERACTION] 
+  - src -> dst: 192.168.2.3:41420 -> 20.214.108.227:443 
+  - Proto: 6（TCP）
+  - Rule: Total bidirectional packets <= 3
+  - Data Field: nfstream.bidirectional_packets
+  - Evidence: {"total_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION(hit)、NO_RESPONSE]
+
+- [LOW_INTERACTION] 
+  - src -> dst: 192.168.2.3:45298 -> 20.214.110.159:443 
+  - Proto: 6（TCP）
+  - Rule: Total bidirectional packets <= 3
+  - Data Field: nfstream.bidirectional_packets
+  - Evidence: {"total_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION(hit)、NO_RESPONSE]
+
+- [LOW_INTERACTION] 
+  - src -> dst: 192.168.2.3:41432 -> 20.214.108.227:443 
+  - Proto: 6（TCP）
+  - Rule: Total bidirectional packets <= 3
+  - Data Field: nfstream.bidirectional_packets
+  - Evidence: {"total_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION(hit)、NO_RESPONSE]
+
+- [LOW_INTERACTION] 
+  - src -> dst: 192.168.2.3:45310 -> 20.214.110.159:443 
+  - Proto: 6（TCP）
+  - Rule: Total bidirectional packets <= 3
+  - Data Field: nfstream.bidirectional_packets
+  - Evidence: {"total_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION(hit)、NO_RESPONSE]
+
+- [LOW_INTERACTION] 
+  - src -> dst: 192.168.2.3:45010 -> 20.214.110.159:443 
+  - Proto: 6（TCP）
+  - Rule: Total bidirectional packets <= 3
+  - Data Field: nfstream.bidirectional_packets
+  - Evidence: {"total_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION(hit)、NO_RESPONSE]
+
+- [LOW_INTERACTION] 
+  - src -> dst: 192.168.2.3:43404 -> 1.0.0.1:53 
+  - Proto: 17（UDP）
+  - Rule: Total bidirectional packets <= 3
+  - Data Field: nfstream.bidirectional_packets
+  - Evidence: {"total_pkts": 2.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION(hit)、NO_RESPONSE]
+
+- [LOW_INTERACTION] 
+  - src -> dst: 192.168.2.3:45294 -> 20.214.110.159:443 
+  - Proto: 6（TCP）
+  - Rule: Total bidirectional packets <= 3
+  - Data Field: nfstream.bidirectional_packets
+  - Evidence: {"total_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION(hit)、NO_RESPONSE]
+
+- [LOW_INTERACTION] 
+  - src -> dst: 192.168.2.3:41118 -> 20.214.108.227:443 
+  - Proto: 6（TCP）
+  - Rule: Total bidirectional packets <= 3
+  - Data Field: nfstream.bidirectional_packets
+  - Evidence: {"total_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION(hit)、NO_RESPONSE]
+
+- [LOW_INTERACTION] 
+  - src -> dst: 192.168.2.3:41416 -> 20.214.108.227:443 
+  - Proto: 6（TCP）
+  - Rule: Total bidirectional packets <= 3
+  - Data Field: nfstream.bidirectional_packets
+  - Evidence: {"total_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION(hit)、NO_RESPONSE]
+
+- [LOW_INTERACTION] 
+  - src -> dst: 192.168.2.3:45816 -> 4.194.51.51:443 
+  - Proto: 6（TCP）
+  - Rule: Total bidirectional packets <= 3
+  - Data Field: nfstream.bidirectional_packets
+  - Evidence: {"total_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION(hit)、NO_RESPONSE]
+
+- [LOW_INTERACTION] 
+  - src -> dst: 192.168.2.3:41240 -> 20.214.108.227:443 
+  - Proto: 6（TCP）
+  - Rule: Total bidirectional packets <= 3
+  - Data Field: nfstream.bidirectional_packets
+  - Evidence: {"total_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION(hit)、NO_RESPONSE]
+
+- [LOW_INTERACTION] 
+  - src -> dst: 192.168.2.3:45306 -> 20.214.110.159:443 
+  - Proto: 6（TCP）
+  - Rule: Total bidirectional packets <= 3
+  - Data Field: nfstream.bidirectional_packets
+  - Evidence: {"total_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION(hit)、NO_RESPONSE]
+
+- [LOW_INTERACTION] 
+  - src -> dst: 192.168.2.3:38674 -> 8.8.4.4:53 
+  - Proto: 17（UDP）
+  - Rule: Total bidirectional packets <= 3
+  - Data Field: nfstream.bidirectional_packets
+  - Evidence: {"total_pkts": 2.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION(hit)、NO_RESPONSE]
+
+- [LOW_INTERACTION] 
+  - src -> dst: 192.168.2.3:45532 -> 4.194.51.51:443 
+  - Proto: 6（TCP）
+  - Rule: Total bidirectional packets <= 3
+  - Data Field: nfstream.bidirectional_packets
+  - Evidence: {"total_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION(hit)、NO_RESPONSE]
+
+- [LOW_INTERACTION] 
+  - src -> dst: 192.168.2.3:45290 -> 20.214.110.159:443 
+  - Proto: 6（TCP）
+  - Rule: Total bidirectional packets <= 3
+  - Data Field: nfstream.bidirectional_packets
+  - Evidence: {"total_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION(hit)、NO_RESPONSE]
+
+- [LOW_INTERACTION] 
+  - src -> dst: 192.168.2.3:45282 -> 20.214.110.159:443 
+  - Proto: 6（TCP）
+  - Rule: Total bidirectional packets <= 3
+  - Data Field: nfstream.bidirectional_packets
+  - Evidence: {"total_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION(hit)、NO_RESPONSE]
+
+- [LOW_INTERACTION] 
+  - src -> dst: 192.168.2.3:41256 -> 20.214.108.227:443 
+  - Proto: 6（TCP）
+  - Rule: Total bidirectional packets <= 3
+  - Data Field: nfstream.bidirectional_packets
+  - Evidence: {"total_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION(hit)、NO_RESPONSE]
+
+- [LOW_INTERACTION] 
+  - src -> dst: 192.168.2.3:45734 -> 4.194.51.51:443 
+  - Proto: 6（TCP）
+  - Rule: Total bidirectional packets <= 3
+  - Data Field: nfstream.bidirectional_packets
+  - Evidence: {"total_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION(hit)、NO_RESPONSE]
+
+- [LOW_INTERACTION] 
+  - src -> dst: 192.168.2.3:41384 -> 20.214.108.227:443 
+  - Proto: 6（TCP）
+  - Rule: Total bidirectional packets <= 3
+  - Data Field: nfstream.bidirectional_packets
+  - Evidence: {"total_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION(hit)、NO_RESPONSE]
+
+- [LOW_INTERACTION] 
+  - src -> dst: 192.168.2.3:41368 -> 20.214.108.227:443 
+  - Proto: 6（TCP）
+  - Rule: Total bidirectional packets <= 3
+  - Data Field: nfstream.bidirectional_packets
+  - Evidence: {"total_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION(hit)、NO_RESPONSE]
+
+- [LOW_INTERACTION] 
+  - src -> dst: 192.168.2.3:41428 -> 20.214.108.227:443 
+  - Proto: 6（TCP）
+  - Rule: Total bidirectional packets <= 3
+  - Data Field: nfstream.bidirectional_packets
+  - Evidence: {"total_pkts": 3.0}
+  - Potential Stages:
+    - IPBlockScan: [MANY_PACKETS_SHORT_TIME、LOW_INTERACTION(hit)、NO_RESPONSE]
+
