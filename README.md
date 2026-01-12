@@ -100,3 +100,74 @@ python analyze.py data/features/sample.json
 - `nfstream.src2dst_packets` -> `src2dst_packets`
 - `zeekflowmeter.active.max` -> `active_max`
 - (以及更多 40+ 关键特征字段)
+
+## 数据字段全量手册 (Full Data Field Glossary)
+
+本项目支持从高维度数据源提取 300+ 个细粒度字段。以下为核心分类手册：
+
+### 1. Tshark 报文序列特征 (`tshark.*`)
+
+记录会话中前 13 个 (`_00` 到 `_12`) 和最后 6 个 (`_00` 到 `_05`) 报文的精确属性。
+
+| 字段模式                                           | 功能描述                                |
+| :------------------------------------------------- | :-------------------------------------- |
+| `tshark.frame.len_[first/last]_pkt_NN`             | 报文帧长度 (用于识别特定工具的握手大小) |
+| `tshark.frame.time_epoch_[first/last]_pkt_NN`      | 精确到微秒的报文到达纪元时间戳          |
+| `tshark.ip.ttl_[first/last]_pkt_NN`                | IP 生存时间 (识别操作系统或跳数)        |
+| `tshark.tcp.flags.str_[first/last]_pkt_NN`         | TCP 标志位组合 (如 `[SYN, ACK]`)        |
+| `tshark.tcp.window_size_value_[first/last]_pkt_NN` | TCP 滑动窗口值 (识别扫描器的关键指纹)   |
+| `tshark.tcp.hdr_len_[first/last]_pkt_NN`           | TCP 头部长度                            |
+| `tshark.ip.hdr_len_[first/last]_pkt_NN`            | IP 头部长度                             |
+| `tshark.ip.flags_[first/last]_pkt_NN`              | IP 层标志位                             |
+| `tshark.udp.length_first_pkt_NN`                   | UDP 数据长度                            |
+| `tshark.eth.type_[first/last]_pkt_NN`              | 以太网协议类型                          |
+
+### 2. Zeek 深度协议分析 (`zeek.*`)
+
+基于 Zeek 协议解析引擎提取的语义化元数据。
+
+| 字段名                             | 功能描述                                  |
+| :--------------------------------- | :---------------------------------------- |
+| `zeek.query / zeek.qtype_name`     | DNS 查询内容及记录类型 (A, AAAA, TXT 等)  |
+| `zeek.rcode_name`                  | DNS 响应代码 (NOERROR, NXDOMAIN 等)       |
+| `zeek.AA / TC / RD / RA / Z`       | DNS 标志位 (权威/截断/递归等控制位)       |
+| `zeek.name`                        | 协议服务的具体子名称                      |
+| `zeek.cipher / zeek.version`       | TLS 加密套件与协议版本 (TLSv1.2, TLSv1.3) |
+| `zeek.curve`                       | TLS 密钥交换使用的椭圆曲线                |
+| `zeek.cert_chain_fps`              | SSL 证书链指纹序列                        |
+| `zeek.notice`                      | Zeek 引擎检测到的安全性备注               |
+| `zeek.established / zeek.rejected` | 连接是否建立成功或被拒绝                  |
+| `zeek.resumed`                     | TLS 会话是否重用                          |
+| `zeek.duration`                    | Zeek 视角的连接持续时间                   |
+
+### 3. NFStream 统计与识别 (`nfstream.*`)
+
+包含基础流量统计、应用识别及其置信度。
+
+| 字段名                               | 功能描述                                           |
+| :----------------------------------- | :------------------------------------------------- |
+| `nfstream.requested_server_name`     | TLS SNI / HTTP Host 请求域名                       |
+| `nfstream.user_agent`                | 客户端 User-Agent 字符串                           |
+| `nfstream.splt_ps / splt_piat_ms`    | **SPLT (序列长度/间隔)**: 指纹识别的核心           |
+| `nfstream.application_name`          | 识别出的应用协议名称 (如 WeChat, BitTorrent)       |
+| `nfstream.application_category_name` | 应用分类 (Web, Mail, P2P 等)                       |
+| `nfstream.application_confidence`    | 识别结果的置信度 (0-100)                           |
+| `nfstream.application_is_guessed`    | 识别是否基于猜测（无特征命中）                     |
+| `nfstream.client_fingerprint`        | JA3 客户端指纹                                     |
+| `nfstream.server_fingerprint`        | JA3S 服务端指纹                                    |
+| `nfstream.bidirectional_*`           | 双向报文数、字节数、各标志位 (SYN/ACK/RST 等) 统计 |
+
+### 4. ZeekFlowMeter 流量计 (`zeekflowmeter.*`)
+
+提供更精细的流特征时间分布。
+
+| 字段名                                   | 功能描述               |
+| :--------------------------------------- | :--------------------- |
+| `zeekflowmeter.fwd/bwd_init_window_size` | 前向/后向初始窗口大小  |
+| `zeekflowmeter.fwd/bwd_data_pkts_tot`    | 含载荷的有效数据包总数 |
+| `zeekflowmeter.active.avg/max/min`       | 会话活跃状态时间分布   |
+| `zeekflowmeter.idle.avg/max/min`         | 会话空闲状态时间分布   |
+
+---
+
+_注：NN 代表索引号，如 `_00` 到 `_12`。完整 JSON 包含 300+ 离散表项。_

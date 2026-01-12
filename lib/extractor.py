@@ -33,6 +33,11 @@ class PrimitiveExtractor:
 
     def add_primitive(self, row, p_type: str, evidence: dict, rule: str, fields: str):
         # 回调方法
+        meta_fields = ["app_name", "app_category", "sni", "user_agent", "client_fp",
+                       "server_fp", "dns_query", "dns_qtype", "tls_cipher", "tls_version"]
+        metadata = {f: row[f]
+                    for f in meta_fields if f in row and pd.notna(row[f])}
+
         self.primitives.append({
             "type": p_type,
             "src_ip": row.get('src_ip'),
@@ -42,7 +47,8 @@ class PrimitiveExtractor:
             "protocol": row.get('protocol'),
             "rule": rule,
             "source": fields,
-            "evidence": evidence
+            "evidence": evidence,
+            "metadata": metadata
         })
 
     def run_analysis(self, filter_subtech: str = None):

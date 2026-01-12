@@ -1,0 +1,6 @@
+data/results/
+data/features/
+*.pyc
+__pycache__/
+.venv/
+.DS_Store

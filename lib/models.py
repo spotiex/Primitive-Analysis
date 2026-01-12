@@ -29,6 +29,24 @@ COLUMN_MAP = {
     "nfstream.application_category": "app_category",  # 应用类别
     "nfstream.application_is_guessed": "app_is_guessed",  # 应用猜测
     "nfstream.application_confidence": "app_confidence",  # 应用置信度
+    "nfstream.requested_server_name": "sni",  # SNI / 请求服务器名称
+    "nfstream.user_agent": "user_agent",  # 用户代理
+    "nfstream.client_fingerprint": "client_fp",  # 客户端指纹
+    "nfstream.server_fingerprint": "server_fp",  # 服务端指纹
+    "nfstream.splt_ps": "splt_ps",  # SPLT 包序列长度
+    "nfstream.splt_direction": "splt_direction",  # SPLT 包序列方向
+    "nfstream.splt_piat_ms": "splt_piat_ms",  # SPLT 包序列间隔时间
+    "zeek.query": "dns_query",  # DNS 查询内容
+    "zeek.qtype_name": "dns_qtype",  # DNS 查询类型
+    "zeek.rcode_name": "dns_rcode",  # DNS 响应状态
+    "zeek.cipher": "tls_cipher",  # TLS 加密算法
+    "zeek.version": "tls_version",  # TLS 版本
+    "zeek.cert_chain_fps": "cert_fps",  # 证书链指纹
+    "zeek.notice": "zeek_notice",  # Zeek 告警
+    "zeekflowmeter.fwd_init_window_size": "fwd_init_win",  # 前向初始窗口大小
+    "zeekflowmeter.bwd_init_window_size": "bwd_init_win",  # 后向初始窗口大小
+    "zeekflowmeter.fwd_header_size_tot": "fwd_header_size",  # 前向头部总大小
+    "zeekflowmeter.bwd_header_size_tot": "bwd_header_size",  # 后向头部总大小
     "nfstream.bidirectional_syn_packets": "syn_pkts",  # SYN包数量
     "nfstream.bidirectional_cwr_packets": "cwr_pkts",  # CWR包数量
     "nfstream.bidirectional_ece_packets": "ece_pkts",  # ECE包数量
